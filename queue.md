@@ -6,16 +6,31 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLIS
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
-| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+
+## Weekly plan (agreed Dec 24, 2026)
+
+Only items in the table above are ready to post. This is the plan for what comes next.
+
+| Day | What | Networks | Time |
+|---|---|---|---|
+| Wednesday | Second clip from last Sunday's long video | all four | 20:30 |
+| Thursday | Short, full story | all four | 20:30 |
+| Friday | Short, full story | all four | 20:30 |
+| Saturday | Short, full story | all four | 20:30 |
+| Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
+| Sunday | First clip from it, leads to the long video | all four | 20:30 |
+
+First weeks: shorts on Dec 30, Jan 1, Jan 2, Jan 7, Jan 8 and Jan 9. First long video and first clip on Jan 10. Full plan from Jan 13.
 
 ---
 
 ## 1. Would You Sleep in This Medieval Inn?
 
 - File: `medieval-inn.mp4` (44 s, vertical 1080x1920, 16 MB)
-- Day: Thursday, December 24, 2026, 18:00
+- Day: Thursday, December 24, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 3000 ms
@@ -93,7 +108,7 @@ Narrated with an AI voice.
 ## 2. The Year Christmas Was Banned
 
 - File: `christmas-banned.mp4` (41 s, vertical 1080x1920, 23 MB)
-- Day: Friday, December 25, 2026, 18:00
+- Day: Friday, December 25, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 2500 ms
@@ -170,7 +185,7 @@ Narrated with an AI voice.
 ## 3. What Romans Used Instead of Toilet Paper
 
 - File: `roman-toilet.mp4` (43 s, vertical 1080x1920, 17 MB)
-- Day: Saturday, December 26, 2026, 18:00
+- Day: Saturday, December 26, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 3500 ms
