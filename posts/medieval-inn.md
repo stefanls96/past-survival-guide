@@ -3,7 +3,9 @@
 **Status: WAITING for Stefan's approval. Do not schedule yet.**
 
 - File: `medieval-inn.mp4` (44 s, 1080x1920)
-- Proposed time: Saturday, December 26, 2026, 18:00 Europe/Belgrade, all four networks
+- Proposed time: Thursday, December 24, 2026, 18:00 Europe/Belgrade, all four networks (first Buffer test)
+- Buffer asset id: `6b2d02806d3bd61a11274139` (already uploaded, attach it by id)
+- Metricool media link (works with a private repo): https://buffer-media-uploads.s3.amazonaws.com/6b2cfa8ba1a6cfcc62840c94/6b2d02806d3bd61a11274139
 - Cover frame: 3000 ms
 
 ## YouTube (Metricool, Short, public, not made for kids)
