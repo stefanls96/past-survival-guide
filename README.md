@@ -3,14 +3,18 @@
 Animated videos about everyday history.
 
 - `*.mp4`: finished videos
-- `posts/`: title, captions, settings and **approval status** for each video
+- `queue.md`: what to post, when and where, with all titles, captions and hashtags
 - `code/`: the scripts that make the videos
 
 ## Who does what
 
-- Claude chat: script, sources, animation, voice, music, captions. Puts everything here.
-- Claude Duet: schedules through Buffer and Metricool, checks that posts went out, tracks views.
-- Stefan approves each video. Nothing is scheduled while its file in `posts/` says WAITING.
+- **Claude chat** makes the videos: topic, sources, script, voice, animation, editing. Puts each mp4 on `main` and keeps `queue.md` correct. Does not schedule or publish, and does not touch Buffer or Metricool.
+- **Claude Duet** posts: reads `queue.md`, sends the video to Buffer, shows Stefan the schedule and schedules only after he approves. Tracks views.
+- **Stefan** approves.
+
+Parts of one story are separate items in the queue, marked to go out the same day.
+
+Never put API keys, passwords or tokens here. No file over 100 MB.
 
 ## How to make a video
 
