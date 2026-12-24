@@ -2,18 +2,20 @@
 
 The only source for posting. Claude chat keeps it up to date. Claude Duet reads it, shows Stefan the schedule and schedules only after he approves. All times are Europe/Belgrade.
 
-Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again.
+Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again. `HOLD` = do not schedule yet.
+
+New drawings (Dec 25, 2026): items 2 to 6 were redrawn in a new style, with the same names, words and sound. They are not in this repo yet; Stefan is reviewing them. Until he approves, the old files stay here, items 2 and 3 stay scheduled as they are, and items 4 to 6 are on HOLD. After approval this file will say which files were replaced.
 
 Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28).
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
-| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
-| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
+| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
+| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -27,7 +29,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item 5, ready), Jan 1 (ship disguised as an island, item 6, ready), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+First weeks: shorts on Dec 30 (spy, item 4), Dec 31 (man in a crate, item 5), Jan 1 (ship disguised as an island, item 6), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ### Next three shorts (stories agreed Dec 24, nothing made yet, do not schedule)
 
