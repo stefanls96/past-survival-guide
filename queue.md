@@ -23,7 +23,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | First clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30, Jan 1, Jan 2, Jan 7, Jan 8 and Jan 9. First long video and first clip on Jan 10. Full plan from Jan 13.
+First weeks: shorts on Dec 30 (spy), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. These videos are not finished yet; do not schedule them until they appear in the table above as READY. First long video and first clip on Jan 10. Full plan from Jan 13.
 
 ---
 
