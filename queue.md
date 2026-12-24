@@ -173,7 +173,7 @@ Narrated with an AI voice.
 - Day: Saturday, December 26, 2026, 18:00
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
-- Cover: frame at 13500 ms
+- Cover: frame at 3500 ms
 
 ### YouTube
 
