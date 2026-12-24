@@ -6,14 +6,16 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLIS
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
-| 1 | `medieval-inn.mp4` | Sat, Dec 26, 2026, 18:00 (proposed) | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 18:00 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ---
 
 ## 1. Would You Sleep in This Medieval Inn?
 
 - File: `medieval-inn.mp4` (44 s, vertical 1080x1920, 16 MB)
-- Day: Saturday, December 26, 2026, 18:00 (proposed)
+- Day: Thursday, December 24, 2026, 18:00
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 3000 ms
@@ -85,6 +87,160 @@ Narrated with an AI voice.
 - La Manière de langage, 1396 (innkeeper, mice, rats, traps): https://txm-bfm.huma-num.fr/txm/pdf/maniere1396.pdf
 - An Anglo-Norman Reader, ch. 5 (fleas, washing legs, rushes): https://books.openbookpublishers.com/10.11647/obp.0110/ch5.xhtml
 - Shared beds, notes on Ian Mortimer: https://blogs.valpo.edu/ellenfoster/?p=774
+
+---
+
+## 2. The Year Christmas Was Banned
+
+- File: `christmas-banned.mp4` (41 s, vertical 1080x1920, 23 MB)
+- Day: Friday, December 25, 2026, 18:00
+- Networks: YouTube, Instagram, TikTok, Facebook
+- Story: single video, no other parts
+- Cover: frame at 2500 ms
+
+### YouTube
+
+- Type: Short, public, not made for kids, category Education
+- Title: The Year Christmas Was Banned #shorts
+- Description:
+
+```
+England, 1647. Parliament cancels Christmas, shops must stay open, and holly is not allowed. Then somebody in Canterbury brings out a football.
+
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #christmas #england
+- First comment: Open your shop, or join the football? Be honest.
+
+### Instagram
+
+- Type: Reel, also shown in feed, AI label on
+- Title: none
+- Description:
+
+```
+Merry Christmas! In 1647, this was against the law. 🎄
+
+Would you open your shop, or play football?
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #christmas #england #historyfacts
+- First comment: none
+
+### TikTok
+
+- AI label on, public
+- Title: The Year Christmas Was Banned
+- Description:
+
+```
+Merry Christmas! In 1647, this was against the law. 🎄 Would you open your shop, or play football? Narrated with an AI voice.
+```
+
+- Hashtags: #history #christmas #england #historyfacts
+- First comment: none
+
+### Facebook
+
+- Type: Reel
+- Title: The Year Christmas Was Banned
+- Description:
+
+```
+Merry Christmas! In 1647, this was against the law. 🎄
+
+Would you open your shop, or play football?
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #christmas #england
+- First comment: none
+
+### Sources
+
+- National Geographic: https://www.nationalgeographic.com/premium/article/christmas-ban-england-puritans-cromwell
+- RTE Brainstorm, Martyn Bennett: https://www.rte.ie/brainstorm/2020/1118/1178881-christmas-banned-cancelled-ireland-britain-1647
+- Canterbury Christ Church University (football, riot): https://blogs.canterbury.ac.uk/expertcomment/?p=12282
+- University of Portsmouth (ban widely ignored): https://history.port.ac.uk/?p=3026
+
+---
+
+## 3. What Romans Used Instead of Toilet Paper
+
+- File: `roman-toilet.mp4` (43 s, vertical 1080x1920, 17 MB)
+- Day: Saturday, December 26, 2026, 18:00
+- Networks: YouTube, Instagram, TikTok, Facebook
+- Story: single video, no other parts
+- Cover: frame at 13500 ms
+
+### YouTube
+
+- Type: Short, public, not made for kids, category Education
+- Title: What Romans Used Instead of Toilet Paper #shorts
+- Description:
+
+```
+Twenty seats, no walls, and a sponge on a stick. But did Romans really wipe with it? The evidence is not so clear.
+
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ancientrome #romans
+- First comment: Sponge on a stick, or a piece of broken pot? Choose one.
+
+### Instagram
+
+- Type: Reel, also shown in feed, AI label on
+- Title: none
+- Description:
+
+```
+Twenty seats. No walls. One sponge on a stick. 🧽
+
+Sponge or broken pot: what would you choose?
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ancientrome #romans #historyfacts
+- First comment: none
+
+### TikTok
+
+- AI label on, public
+- Title: What Romans Used Instead of Toilet Paper
+- Description:
+
+```
+Twenty seats. No walls. One sponge on a stick. 🧽 Sponge or broken pot: what would you choose? Narrated with an AI voice.
+```
+
+- Hashtags: #history #ancientrome #romans #historyfacts
+- First comment: none
+
+### Facebook
+
+- Type: Reel
+- Title: What Romans Used Instead of Toilet Paper
+- Description:
+
+```
+Twenty seats. No walls. One sponge on a stick. 🧽
+
+Sponge or broken pot: what would you choose?
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ancientrome #romans
+- First comment: none
+
+### Sources
+
+- National Geographic (sponge debate, pottery pieces): https://www.nationalgeographic.com/history/article/what-people-do-before-toilet-paper
+- Popular Science (20 seats in Ostia): https://www.popsci.com/science/ancient-roman-toilets/
+- Brandeis Magazine, Ann Olga Koloski-Ostrow (sewers, flames): https://www.brandeis.edu/magazine/2013/spring/arts-and-culture/roman%20smells.html
+- Nature (rats and sewers): https://www.nature.com/articles/533456a
 
 ---
 
