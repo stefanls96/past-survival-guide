@@ -29,6 +29,22 @@ Only items in the table above are ready to post. This is the plan for what comes
 
 First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item 5, ready), Jan 1 (ship disguised as an island, item 6, ready), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
+### Next three shorts (stories agreed Dec 24, nothing made yet, do not schedule)
+
+| Day | Story | Style |
+|---|---|---|
+| Thu, Jan 7 | The king's food taster | funny "you" video with the hooded man |
+| Fri, Jan 8 | Switzerland invades Liechtenstein by accident (2007) | map |
+| Sat, Jan 9 | The Polish doctor and the fake epidemic | dark and glowing |
+
+Rules for videos from Jan 7 on:
+
+- Before writing, study how the most viewed video on the same story is built. Use the principle, never its words or pictures.
+- Write ten openings, keep the best three, Stefan chooses.
+- Check every fact first (the "8,000 saved" number in the epidemic story is not confirmed).
+- Small on-screen text near the end: "Follow for more true stories". Not spoken, so the loop stays clean.
+- Stefan approves the text before any video is made.
+
 ---
 
 ## 1. Would You Sleep in This Medieval Inn?
