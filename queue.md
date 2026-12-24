@@ -11,6 +11,7 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLIS
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -24,7 +25,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item 5, ready), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item 5, ready), Jan 1 (ship disguised as an island, item 6, ready), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ---
 
@@ -411,6 +412,83 @@ Narrated with an AI voice.
 - Paying to keep the family together: https://www.worldhistory.org/Henry_Box_Brown/
 - The two men who sat on the box: https://www.historynet.com/henry-box-brown-a-slave-signed-sealed-and-delivered
 - William Still, The Underground Rail Road, 1872 (opening the box, first words): https://hd.housedivided.dickinson.edu/node/22492
+
+---
+
+## 6. This Island Is a Warship
+
+- File: `island-warship.mp4` (57 s, vertical 1080x1920, 20 MB)
+- Day: Friday, January 1, 2027, 20:30
+- Networks: YouTube, Instagram, TikTok, Facebook
+- Story: single video, no other parts. The end runs into the start, so do not trim it.
+- Cover: frame at 2600 ms
+
+### YouTube
+
+- Type: Short, public, not made for kids, category Education
+- Title: This Island Is Actually a Warship #shorts
+- Description:
+
+```
+In 1942, the crew of the Dutch minesweeper Abraham Crijnssen covered their ship in trees and escaped to Australia as an island.
+
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #navy
+- First comment: Would you have stayed on board, or gone when the captain said you could?
+
+### Instagram
+
+- Type: Reel, also shown in feed, AI label on
+- Title: none
+- Description:
+
+```
+Four ships tried to escape. Only the one dressed as an island made it. 🏝️
+
+The true story of the Abraham Crijnssen, 1942.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #navy #historyfacts
+- First comment: none
+
+### TikTok
+
+- AI label on, public
+- Title: This island is a warship
+- Description:
+
+```
+Four ships tried to escape. Only the one dressed as an island made it. 🏝️ The true story of the Abraham Crijnssen, 1942. Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #navy #historyfacts
+- First comment: none
+
+### Facebook
+
+- Type: Reel
+- Title: This Island Is Actually a Warship
+- Description:
+
+```
+The captain gave the craziest order of the war: cut down trees. Eight days later, an island arrived in Australia. 🏝️
+
+The true story of the Dutch minesweeper Abraham Crijnssen, 1942.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #navy
+- First comment: none
+
+### Sources
+
+- Royal Australian Navy (hiding by day, moving at night, fate of the other three ships): https://seapower.navy.gov.au/hmas-abraham-crijnssen
+- Australian Register of Historic Vessels (Captain Van Miert let men leave, arrival on March 15): https://arhv.sea.museum/en/objects/147219/abraham-crijnssen
+- Australian War Memorial: https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen
+- The escape in detail: https://tracesofwar.com/articles/2728/Escape-of-Hr-Ms-Abraham-Crijnssen.htm
 
 ---
 
