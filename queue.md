@@ -2,13 +2,15 @@
 
 The only source for posting. Claude chat keeps it up to date. Claude Duet reads it, shows Stefan the schedule and schedules only after he approves. All times are Europe/Belgrade.
 
-Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLISHED` = already live, do not post again.
+Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again.
+
+Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28).
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
-| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
@@ -36,7 +38,6 @@ First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 3000 ms
-- Already in Buffer: asset id `6b2d02806d3bd61a11274139` (attach by id, no new upload needed)
 
 ### YouTube
 
