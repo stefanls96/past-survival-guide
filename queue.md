@@ -9,6 +9,7 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLIS
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -22,7 +23,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. These videos are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ---
 
@@ -255,6 +256,82 @@ Narrated with an AI voice.
 - Popular Science (20 seats in Ostia): https://www.popsci.com/science/ancient-roman-toilets/
 - Brandeis Magazine, Ann Olga Koloski-Ostrow (sewers, flames): https://www.brandeis.edu/magazine/2013/spring/arts-and-culture/roman%20smells.html
 - Nature (rats and sewers): https://www.nature.com/articles/533456a
+
+---
+
+## 4. He Invented 27 Spies. Germany Paid Them All.
+
+- File: `fake-spies.mp4` (59 s, vertical 1080x1920, 20 MB)
+- Day: Wednesday, December 30, 2026, 20:30
+- Networks: YouTube, Instagram, TikTok, Facebook
+- Story: single video, no other parts
+- Cover: frame at 4300 ms
+
+### YouTube
+
+- Type: Short, public, not made for kids, category Education
+- Title: He Invented 27 Spies. Germany Paid Them All. #shorts
+- Description:
+
+```
+Juan Pujol García, codename Garbo, spied on London without ever being there. He made it all up, and got a medal from both sides.
+
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #spy
+- First comment: Which lie would you never have believed: the wine in Glasgow, or the widow's pension?
+
+### Instagram
+
+- Type: Reel, also shown in feed, AI label on
+- Title: none
+- Description:
+
+```
+27 spies. Not one of them was real. And he still got paid for all of them. 🕵️
+
+The true story of Juan Pujol García, codename Garbo.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #spy #historyfacts
+- First comment: none
+
+### TikTok
+
+- AI label on, public
+- Title: He invented 27 spies and Germany paid them all
+- Description:
+
+```
+27 spies. Not one was real. 🕵️ The true story of Juan Pujol García, codename Garbo. Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #spy #historyfacts
+- First comment: none
+
+### Facebook
+
+- Type: Reel
+- Title: He Invented 27 Spies. Germany Paid Them All.
+- Description:
+
+```
+He never went to London. He never met his 27 agents, because they did not exist. And he got a medal from both sides. 🕵️
+
+The true story of Juan Pujol García, codename Garbo.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #ww2 #spy
+- First comment: none
+
+### Sources
+
+- MI5, Agent Garbo (three refusals, Lisbon, guidebook, Glasgow wine, D-Day, both medals): https://www.mi5.gov.uk/agent-garbo
+- English Heritage (27 invented agents, all paid for by the Germans): https://english-heritage.org.uk/visit/blue-plaques/juan-pujol-garcia
+- The agent who "died" and the widow's pension: https://www.barcelona-metropolitan.com/features/a-master-of-disguise/
 
 ---
 
