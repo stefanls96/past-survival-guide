@@ -1,0 +1,8 @@
+numpy
+scipy
+cairocffi
+opencv-python-headless
+soundfile
+librosa
+supertonic
+faster-whisper

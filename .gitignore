@@ -1,0 +1,5 @@
+__pycache__/
+*.npy
+out.mp4
+tmp_*
+st*.jpg
