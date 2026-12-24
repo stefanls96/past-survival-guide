@@ -6,3 +6,5 @@ soundfile
 librosa
 supertonic
 faster-whisper
+
+kokoro-onnx

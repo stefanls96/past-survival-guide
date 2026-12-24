@@ -29,12 +29,12 @@ About 1 minute for the picture on 2 CPU cores. `voice` downloads the speech mode
 
 | File | What it does |
 |---|---|
-| `vo.py` | Narration (Supertonic, voice M5) and the time of each word |
+| `vo.py` | Narration and the time of each word. Supertonic, voice M5; `man-in-a-box` uses Kokoro, voice am_michael (set `KOKORO` to the folder with the two model files) |
 | `mus.py` | Music and sound effects, mixed with the narration |
 | `render.py` | Scenes, light and captions. `python3 render.py s 3 10 20` draws test stills at those seconds |
 | `film.py` | Shared characters and shapes |
 
-The newer videos (`christmas-banned`, `roman-toilet`, `fake-spies`) share `code/eng.py` and `code/film.py`. Build them the same way, for example `./code/roman-toilet/build.sh`.
+The newer videos (`christmas-banned`, `roman-toilet`, `fake-spies`, `man-in-a-box`) share `code/eng.py` and `code/film.py`. Build them the same way, for example `./code/roman-toilet/build.sh`.
 
 For a new video, copy the newest folder, then change the lines in `vo.py`, the matching `TXT`, `SH` and `scene()` in `render.py`, and the effect times in `mus.py`. If the narration is remade, check that the word list in `vo.json` still matches `TXT`.
 

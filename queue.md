@@ -10,6 +10,7 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `PUBLIS
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -23,7 +24,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+First weeks: shorts on Dec 30 (spy, item 4, ready), Dec 31 (man in a crate, item 5, ready), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ---
 
@@ -332,6 +333,84 @@ Narrated with an AI voice.
 - MI5, Agent Garbo (three refusals, Lisbon, guidebook, Glasgow wine, D-Day, both medals): https://www.mi5.gov.uk/agent-garbo
 - English Heritage (27 invented agents, all paid for by the Germans): https://english-heritage.org.uk/visit/blue-plaques/juan-pujol-garcia
 - The agent who "died" and the widow's pension: https://www.barcelona-metropolitan.com/features/a-master-of-disguise/
+
+---
+
+## 5. He Mailed Himself to Freedom in a Wooden Box
+
+- File: `man-in-a-box.mp4` (58 s, vertical 1080x1920, 20 MB)
+- Day: Thursday, December 31, 2026, 20:30
+- Networks: YouTube, Instagram, TikTok, Facebook
+- Story: single video, no other parts. The end runs into the start, so do not trim it.
+- Cover: frame at 3000 ms
+
+### YouTube
+
+- Type: Short, public, not made for kids, category Education
+- Title: He Mailed Himself to Freedom in a Wooden Box #shorts
+- Description:
+
+```
+In 1849, Henry Brown shipped himself from slavery in Virginia to freedom in Philadelphia. 27 hours in a box marked "this side up".
+
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #blackhistory #truestory
+- First comment: 27 hours in a three-foot box, and you cannot make a sound. Would you have dared?
+
+### Instagram
+
+- Type: Reel, also shown in feed, AI label on
+- Title: none
+- Description:
+
+```
+The box said "this side up". Nobody read it. 📦
+
+The true story of Henry "Box" Brown, 1849.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #blackhistory #truestory #historyfacts
+- First comment: none
+
+### TikTok
+
+- AI label on, public
+- Title: He mailed himself to freedom
+- Description:
+
+```
+The box said "this side up". Nobody read it. 📦 The true story of Henry "Box" Brown, 1849. Narrated with an AI voice.
+```
+
+- Hashtags: #history #blackhistory #truestory #historyfacts
+- First comment: none
+
+### Facebook
+
+- Type: Reel
+- Title: He Mailed Himself to Freedom in a Wooden Box
+- Description:
+
+```
+His wife and children were sold away. So Henry Brown had himself nailed into a box and mailed to freedom. 📦
+
+Virginia to Philadelphia, 1849. 27 hours.
+Narrated with an AI voice.
+```
+
+- Hashtags: #history #blackhistory #truestory
+- First comment: none
+
+### Sources
+
+- US National Park Service (box size, three air holes, water, "this side up", 27 hours): https://www.nps.gov/nebe/learn/historyculture/henryboxbrown.htm
+- National Geographic (family sold in 1848, the knock and the answer): https://www.nationalgeographic.com/culture/article/this-magician-escaped-slavery-by-mailing-himself-to-freedom
+- Paying to keep the family together: https://www.worldhistory.org/Henry_Box_Brown/
+- The two men who sat on the box: https://www.historynet.com/henry-box-brown-a-slave-signed-sealed-and-delivered
+- William Still, The Underground Rail Road, 1872 (opening the box, first words): https://hd.housedivided.dickinson.edu/node/22492
 
 ---
 
