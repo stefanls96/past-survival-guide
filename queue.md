@@ -16,14 +16,13 @@ Only items in the table above are ready to post. This is the plan for what comes
 
 | Day | What | Networks | Time |
 |---|---|---|---|
-| Wednesday | Second clip from last Sunday's long video | all four | 20:30 |
 | Thursday | Short, full story | all four | 20:30 |
 | Friday | Short, full story | all four | 20:30 |
 | Saturday | Short, full story | all four | 20:30 |
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
-| Sunday | First clip from it, leads to the long video | all four | 20:30 |
+| Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. These videos are not finished yet; do not schedule them until they appear in the table above as READY. First long video and first clip on Jan 10. Full plan from Jan 13.
+First weeks: shorts on Dec 30 (spy), Dec 31 (man in a crate), Jan 1 (ship disguised as an island), Jan 7, Jan 8 and Jan 9. These videos are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ---
 
