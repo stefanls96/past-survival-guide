@@ -8,10 +8,12 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDU
 
 `REPLACE` = the post is already scheduled with an old video. Change only the video file inside the existing post, on all four networks. Do not create new posts (the free Metricool limit for December is used up), and keep the same day, time, titles, descriptions, hashtags and first comment. Then open each post and check that it holds the new video, by its length and first picture.
 
+Both changes below are done: all eight posts hold the new videos. Nothing is left to replace.
+
 | # | File | Goes out | New file | How to tell it is the new one | Stefan approved | Done by Duet |
 |---|---|---|---|---|---|---|
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | no |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/c22c15df70b20d252170c0679aaa6632b9dcc44e/roman-toilet.mp4), 29,165,018 bytes, 43 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 (asked for the change before he saw the finished video) | no |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | yes, checked Dec 25 |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/c22c15df70b20d252170c0679aaa6632b9dcc44e/roman-toilet.mp4), 29,165,018 bytes, 43 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 (asked for the change before he saw the finished video) | yes, checked Dec 25 |
 
 When the change is checked on all four networks, Duet tells Stefan, and Claude chat updates the last column. If that is not done before the time of the post, the old video goes out.
 
@@ -20,8 +22,8 @@ Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28)
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | REPLACE in Metricool |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | REPLACE in Metricool |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
@@ -528,5 +530,6 @@ Narrated with an AI voice.
 |---|---|---|---|
 | `medieval-winter-night-vertical.mp4` | One Medieval Winter Night, Part 1 | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/2-goagGRKOs), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722664387080654086), [Instagram](https://www.instagram.com/reel/DhT8LyZg-OE/), [Facebook](https://facebook.com/reel/40667523266224576) |
 | `medieval-winter-night-part-2.mp4` | One Medieval Winter Night, Part 2 | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/0KXIgoiQ2Zc), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722793597074165010), [Instagram](https://www.instagram.com/reel/DhU1h-JBInB/), [Facebook](https://facebook.com/reel/1828844941734250) |
+| `medieval-inn.mp4` | Would You Sleep in This Medieval Inn? | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/yk8lFbi1pGk), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722955489964854546), [Instagram](https://www.instagram.com/reel/DhV9WHesE9X/), [Facebook](https://facebook.com/reel/1668549915004255) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.
