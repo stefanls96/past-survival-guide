@@ -13,3 +13,5 @@ def sack(c,x,y,a,b):
 def garland(c,x0,x1,y,n=5,k=1):
     P=[(x0+(x1-x0)*i/20,y+46*sin(pi*((i/20*(n-1))%1))) for i in range(21)];tap(c,P,12,hx("3f7a48"),1,1,1)
     for i in range(n):holly(c,x0+(x1-x0)*i/(n-1),y,.62*k,.25*sin(i*2))
+
+for f_ in(mug,scroll):f_.ravno=1   # big things: they cover the hand, only the thumb is on top

@@ -18,8 +18,12 @@ def cap(a,b,r0,r1,bd=0):
     def f(c):
         m=((a[0]+b[0])/2-(b[1]-a[1])*bd,(a[1]+b[1])/2+(b[0]-a[0])*bd);U,V=sides([((1-u)**2*a[0]+2*u*(1-u)*m[0]+u*u*b[0],(1-u)**2*a[1]+2*u*(1-u)*m[1]+u*u*b[1]) for u in[i/8 for i in range(9)]],lambda u:2*(r0+(r1-r0)*u));an_=math.atan2(b[1]-m[1],b[0]-m[0]);c.new_sub_path();[c.line_to(*q) for q in U];c.arc_negative(b[0],b[1],r1,an_+pi/2,an_-pi/2);[c.line_to(*q) for q in V[::-1]];c.close_path()
     return f
+GDE=[None]
 def ruka(c,x,y,rot,kind,sk,s=1,fl=1):
-    """hand; wrist at 0,0 and fingers towards +y"""
+    """hand; wrist at 0,0 and fingers towards +y
+    A hand that carries something is drawn in two passes, the thing goes between them:
+    "drz0" the palm behind it, then "prsti" (fingers around a handle) or "palac" (only the thumb over the edge)"""
+    GDE[0]=(x,y,rot,sk,s,fl)
     L=mx.LW;ln=dkn(mix(sk,(.6,.3,.2),.4),.38);sd=mix(sk,(.70,.32,.34),.34);c.save();c.translate(x,y);c.rotate(rot);c.scale(s*fl,s)
     def nokat(p,r,w=3.6):c.save();c.translate(*p);c.rotate(r);c.new_path();path(c,[(-w,-3),(-w*.9,3.4,w*.9,3.4,w,-3)]);c.set_source_rgba(*mix(sk,(1,1,1),.45),.75);c.set_line_width(L*.5);c.stroke();c.restore()
     def palac(P0,P1,w0,w1,b,r):
@@ -39,6 +43,12 @@ def ruka(c,x,y,rot,kind,sk,s=1,fl=1):
     elif kind=="pok":                                  # pointing: one straight finger, three folded ones
         T_=((-13,8),(9,29),8.8,6.8,-.20);mass(c,[lambda c:(path(c,[(-14,-12),(-20,0,-24,12,-24,28),(-16,38,16,38,23,28),(24,14,20,2,14,-12)]),c.close_path()),cap((-16,26),(-17,84),7.8,6.2,.02),cap(*T_)],sk,ln,L,lambda c:soft(c,24,12,18,34,sd,.6))
         [prst(x*.96,27,x,y1,6.7) for x,y1 in((18.6,41),(6.8,45),(-5,45.5))];palac(*T_,13);nokat((4.5,26),-.9)
+    elif kind=="drz0":                                 # palm behind the thing, finger tips on the far side
+        mass(c,[lambda c:(path(c,[(-14,-12),(-19,-2,-24,8,-24,24),(-18,36,18,36,24,24),(24,10,18,0,14,-12)]),c.close_path())]+[cap((x*.97,24),(x,y1),7.2,6.8,0) for x,y1 in((20,40),(8,45.5),(-4.6,46.5),(-17,43))],sk,ln,L,lambda c:soft(c,14,20,30,34,sd,.7))
+    elif kind=="prsti":                                # fingers and thumb that close around a handle
+        [prst(x*.97,25,x,y1,7.1) for x,y1 in((20.4,40),(8,45.5),(-4.6,46.5),(-17.4,43))];f=cap((-19,13),(8,30),8.6,7.2,-.18);obj(c,lambda:f(c),sk,ln,L*.85,lambda:soft(c,4,38,12,6,sd,.5));nokat((3.2,27),-.9)
+    elif kind=="palac":                                # flat thing: only the thumb lies on it
+        f=cap((-20,4),(3,31),9.2,7.4,-.16);obj(c,lambda:f(c),sk,ln,L*.85,lambda:soft(c,0,38,12,6,sd,.5));nokat((-.6,27),-.75)
     else:                                              # fist around a handle: four fingers side by side, thumb across them
         T_=((-15,8),(8,31),9.6,7.4,-.20);mass(c,[lambda c:(path(c,[(-14,-12),(-19,-2,-24,8,-24,24),(-18,34,18,34,24,24),(24,10,18,0,14,-12)]),c.close_path()),cap(*T_)],sk,ln,L,lambda c:soft(c,24,10,20,30,sd,.6))
         [prst(x*.97,27,x,y1,7.1) for x,y1 in((20.4,40),(8,45.5),(-4.6,46.5),(-17.4,43))];palac(*T_,14);nokat((3.2,27.6),-.9)

@@ -60,6 +60,7 @@ Rules for videos from Jan 7 on:
 - Use the approved drawing style (`code/lik`). Backgrounds can be simple, but everything must make sense.
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
+- Things in the hands are drawn in front of the arm and the palm. Only the fingers go over a handle, and only the thumb over a flat or big thing (`ravno()` in `code/lik/lik3.py`).
 
 ---
 

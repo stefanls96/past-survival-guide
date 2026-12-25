@@ -116,6 +116,9 @@ def monm(c,P,a,b):
     """knitted cap"""
     col=P.get("hcol");L=mx.LW;ln=lin(col);w=P.get("w",1);obj(c,lambda:(path(c,[(-92*w,-52),(-108*w,-118,-66,-170,-10+a*.2,-176),(40+a*.3,-184,104*w,-140,92*w,-54)]),c.close_path()),col,ln,L,lambda:(senka(c,[(-140,-30),(-140,-200),(-30,-200),(-66,-130),(-62,-30)],col,.5),[crta(c,[(-70+q*26,-60),(-54+q*20+a*.1,-120),(-22+q*7+a*.2,-168)],2.6,shc(col,.5),.6) for q in range(6)],soft(c,60,-120,24,36,lic(col,.5),.5)));obj(c,lambda:E(c,-4+a*.35,-180+b*.1,17,16),lic(col,.3),ln,L*.9)
     obj(c,lambda:(path(c,[(-98*w,-66),(-50,-92,50,-94,97*w,-68),(102*w,-50,100*w,-38,95*w,-32),(50,-56,-46,-54,-96*w,-26),(-103*w,-40,-102*w,-54,-98*w,-66)]),c.close_path()),lic(col,.28),ln,L,lambda:[crta(c,[(-88*w+q*18,-74+6*sin(q*.4)),(-88*w+q*18,-34)],2.4,shc(col,.45),.55) for q in range(11)])
+def ravno(fn):
+    """mark a flat or big thing (paper, map, cup): it covers the hand, only the thumb is on top"""
+    g=lambda *a:fn(*a);g.ravno=1;return g
 def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",lean=0,sq=1,seed=1,shad=1,half=0,held=None,air=0,head=0,blink=True,lr=None,rr_=None,nolegs=0,sit=0,kasni=0,heldl=None,sp=1):
     TR=bool(P.get("trous") or P.get("kilt"));K2=P["top"] in("suit","uniform") or (TR and P["top"] in("shirt","vest"))
     p=pos(t) if callable(pos) else pos;a,b=lag(pos,t) if callable(pos) else (0,0);a=a/s*.8*fl;b=b/s*.6;F=dict(F or ex("calm"));P=dict(P,noneck=1);W_=P.get("fat",1)
@@ -160,14 +163,15 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
             else:tg=(side*132*W_,478)
         if tg=="dz":S,El,Wr,Hn=(side*100*W_,204),(side*164,336),(side*96,424),(0,0);k_=None
         else:S,El,Wr,Hn=kos(side,W_,tg);k_=kd(la if side<0 else ra,side)
-        if side>0 and held:held(c,Hn[0],Hn[1],a,b);k_="drz"
-        if side<0 and heldl:heldl(c,Hn[0],Hn[1],a,b);k_="drz"
+        ho_=held if side>0 else heldl
+        if ho_:k_="drz0"
         bare=P["top"]=="toga";sc=P.get("slv",P.get("shirt",hx("f3ead8")) if P["top"]=="vest" else col);c.save()
         if P["top"]=="suit" and side*Wr[0]>72 and k_:c.new_path();[c.line_to(side*q[0]+(14 if side<0 else 0),q[1]) for q in((900,-600),(86,-600),(86,210),(64,210),(78,228),(60,290),(20,340),(20,900),(900,900))];c.close_path();c.clip()
         if bare:
             rukav(c,side,S,El,Wr,sk_,k_,sk_,None,w0=56,w1=38,btn=sk_);m_=(S[0]+(El[0]-S[0])*.66,S[1]+(El[1]-S[1])*.66);Q=cen(S,((S[0]+m_[0])/2,(S[1]+m_[1])/2),m_,12);U,V=sides(Q,lambda u:70+14*u);obj(c,lambda:(c.move_to(*U[1]),[c.line_to(*q) for q in U[2:]],[c.line_to(*q) for q in V[::-1][:-1]]),sc,lin(sc),L,lambda:soft(c,V[8][0],V[8][1],24,40,shc(sc,.5),.6));c.new_path();E(c,S[0],S[1]+4,33,33);c.set_source_rgb(*sc);c.fill()
         else:rukav(c,side,S,El,Wr,sc,k_,sk_,None if P["top"] in("shirt","uniform") and not P.get("cuff") else cu if P["top"]!="coat" else hx("f8f2e4"),w0=68*(.4+.6*W_),w1=48,btn=GOLD if P["top"]=="uniform" else shc(sc,.6) if P["top"] in("suit","coat") else sc,stripe=P.get("prug",0))
         c.restore()
+        if ho_:g_=T2.GDE[0];ho_(c,Hn[0],Hn[1],a,b);ruka(c,g_[0],g_[1],g_[2],"palac" if getattr(ho_,"ravno",0) else "prsti",*g_[3:])   # the thing is in front of the arm, only fingers cover it
     if K:plast3(c,P,a,b,yb)
     okovr(c,P)
     c.save();c.translate(a*.10,br+b*.10);c.translate(2,8);c.translate(0,130);c.rotate(head+a*.0012+wk*.03*sin(ph*2));c.scale(hc,hc);c.translate(0,-130);hood=P.get("hat")=="hood";hat(c,P,a,b,0);face(c,P,F["sho"],F["smile"],F["mo"],F["lid"],F["look"],F["brow"],F["frown"],F["turn"],seed)
