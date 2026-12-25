@@ -11,19 +11,20 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDU
 | # | File | Goes out | New file | How to tell it is the new one | Stefan approved | Done by Duet |
 |---|---|---|---|---|---|---|
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | no |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/c22c15df70b20d252170c0679aaa6632b9dcc44e/roman-toilet.mp4), 29,165,018 bytes, 43 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 (asked for the change before he saw the finished video) | no |
 
-Items 3 to 6 are being remade in the same style. This table and the one below will say when each is ready. If a new version is not listed here before its time, the old one goes out as scheduled.
+Duet writes `yes` in the last column when the change is checked on all four networks. If that is not done before the time of the post, the old video goes out.
 
-Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28).
+Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28). They are finished in the same new style and are not scheduled anywhere yet: create them as new posts, one per network, after Stefan approves.
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | REPLACE in Metricool |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
-| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
-| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
-| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | REPLACE in Metricool |
+| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -54,6 +55,8 @@ Rules for videos from Jan 7 on:
 - Check every fact first (the "8,000 saved" number in the epidemic story is not confirmed).
 - Small on-screen text near the end: "Follow for more true stories". Not spoken, so the loop stays clean.
 - Stefan approves the text before any video is made.
+- Use the approved drawing style (`code/lik`). Backgrounds can be simple, but everything must make sense.
+- Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 
 ---
 
@@ -213,7 +216,7 @@ Narrated with an AI voice.
 
 ## 3. What Romans Used Instead of Toilet Paper
 
-- File: `roman-toilet.mp4` (43 s, vertical 1080x1920, 17 MB)
+- File: `roman-toilet.mp4` (43 s, vertical 1080x1920, 29 MB)
 - Day: Saturday, December 26, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
@@ -290,7 +293,7 @@ Narrated with an AI voice.
 
 ## 4. He Invented 27 Spies. Germany Paid Them All.
 
-- File: `fake-spies.mp4` (59 s, vertical 1080x1920, 20 MB)
+- File: `fake-spies.mp4` (59 s, vertical 1080x1920, 33 MB)
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
@@ -366,7 +369,7 @@ Narrated with an AI voice.
 
 ## 5. He Mailed Himself to Freedom in a Wooden Box
 
-- File: `man-in-a-box.mp4` (58 s, vertical 1080x1920, 20 MB)
+- File: `man-in-a-box.mp4` (58 s, vertical 1080x1920, 30 MB)
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts. The end runs into the start, so do not trim it.
@@ -444,7 +447,7 @@ Narrated with an AI voice.
 
 ## 6. This Island Is a Warship
 
-- File: `island-warship.mp4` (57 s, vertical 1080x1920, 20 MB)
+- File: `island-warship.mp4` (57 s, vertical 1080x1920, 35 MB)
 - Day: Friday, January 1, 2027, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts. The end runs into the start, so do not trim it.
