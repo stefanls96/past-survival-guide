@@ -22,7 +22,7 @@ Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28)
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
@@ -57,6 +57,12 @@ Rules for videos from Jan 7 on:
 - Check every fact first (the "8,000 saved" number in the epidemic story is not confirmed).
 - Small on-screen text near the end: "Follow for more true stories". Not spoken, so the loop stays clean.
 - Stefan approves the text before any video is made.
+- Do not write "Narrated with an AI voice." in any description (Stefan, Dec 26). The AI label on TikTok and Instagram stays on.
+- Openings to try (from viral Shorts Stefan sent on Dec 26): start in the middle of an argument or a doubt that somebody says out loud, with no introduction. One of the three proposed openings should do this.
+- Titles to try: first person ("I Mailed Myself to Freedom"). A history channel in those Shorts gets 1 to 1.2 million views with "I" titles.
+- Use one simple number early that everybody understands, and show it big on the screen.
+- Something must move or change on screen all the time, also while nobody speaks.
+- End with a question that is easy to answer in a comment. Never "comment WORD and I will send you a link".
 - Use the approved drawing style (`code/lik`). Backgrounds can be simple, but everything must make sense.
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
@@ -235,7 +241,6 @@ Narrated with an AI voice.
 ```
 Twenty seats, no walls, and a sponge on a stick. But did Romans really wipe with it? The evidence is not so clear.
 
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ancientrome #romans
@@ -251,7 +256,6 @@ Narrated with an AI voice.
 Twenty seats. No walls. One sponge on a stick. 🧽
 
 Sponge or broken pot: what would you choose?
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ancientrome #romans #historyfacts
@@ -264,7 +268,7 @@ Narrated with an AI voice.
 - Description:
 
 ```
-Twenty seats. No walls. One sponge on a stick. 🧽 Sponge or broken pot: what would you choose? Narrated with an AI voice.
+Twenty seats. No walls. One sponge on a stick. 🧽 Sponge or broken pot: what would you choose?
 ```
 
 - Hashtags: #history #ancientrome #romans #historyfacts
@@ -280,7 +284,6 @@ Twenty seats. No walls. One sponge on a stick. 🧽 Sponge or broken pot: what w
 Twenty seats. No walls. One sponge on a stick. 🧽
 
 Sponge or broken pot: what would you choose?
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ancientrome #romans
@@ -312,7 +315,6 @@ Narrated with an AI voice.
 ```
 Juan Pujol García, codename Garbo, spied on London without ever being there. He made it all up, and got a medal from both sides.
 
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #spy
@@ -328,7 +330,6 @@ Narrated with an AI voice.
 27 spies. Not one of them was real. And he still got paid for all of them. 🕵️
 
 The true story of Juan Pujol García, codename Garbo.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
@@ -341,7 +342,7 @@ Narrated with an AI voice.
 - Description:
 
 ```
-27 spies. Not one was real. 🕵️ The true story of Juan Pujol García, codename Garbo. Narrated with an AI voice.
+27 spies. Not one was real. 🕵️ The true story of Juan Pujol García, codename Garbo.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
@@ -357,7 +358,6 @@ Narrated with an AI voice.
 He never went to London. He never met his 27 agents, because they did not exist. And he got a medal from both sides. 🕵️
 
 The true story of Juan Pujol García, codename Garbo.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #spy
@@ -388,7 +388,6 @@ Narrated with an AI voice.
 ```
 In 1849, Henry Brown shipped himself from slavery in Virginia to freedom in Philadelphia. 27 hours in a box marked "this side up".
 
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #blackhistory #truestory
@@ -404,7 +403,6 @@ Narrated with an AI voice.
 The box said "this side up". Nobody read it. 📦
 
 The true story of Henry "Box" Brown, 1849.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #blackhistory #truestory #historyfacts
@@ -417,7 +415,7 @@ Narrated with an AI voice.
 - Description:
 
 ```
-The box said "this side up". Nobody read it. 📦 The true story of Henry "Box" Brown, 1849. Narrated with an AI voice.
+The box said "this side up". Nobody read it. 📦 The true story of Henry "Box" Brown, 1849.
 ```
 
 - Hashtags: #history #blackhistory #truestory #historyfacts
@@ -433,7 +431,6 @@ The box said "this side up". Nobody read it. 📦 The true story of Henry "Box" 
 His wife and children were sold away. So Henry Brown had himself nailed into a box and mailed to freedom. 📦
 
 Virginia to Philadelphia, 1849. 27 hours.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #blackhistory #truestory
@@ -466,7 +463,6 @@ Narrated with an AI voice.
 ```
 In 1942, the crew of the Dutch minesweeper Abraham Crijnssen covered their ship in trees and escaped to Australia as an island.
 
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #navy
@@ -482,7 +478,6 @@ Narrated with an AI voice.
 Four ships tried to escape. Only the one dressed as an island made it. 🏝️
 
 The true story of the Abraham Crijnssen, 1942.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
@@ -495,7 +490,7 @@ Narrated with an AI voice.
 - Description:
 
 ```
-Four ships tried to escape. Only the one dressed as an island made it. 🏝️ The true story of the Abraham Crijnssen, 1942. Narrated with an AI voice.
+Four ships tried to escape. Only the one dressed as an island made it. 🏝️ The true story of the Abraham Crijnssen, 1942.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
@@ -511,7 +506,6 @@ Four ships tried to escape. Only the one dressed as an island made it. 🏝️ T
 The captain gave the craziest order of the war: cut down trees. Eight days later, an island arrived in Australia. 🏝️
 
 The true story of the Dutch minesweeper Abraham Crijnssen, 1942.
-Narrated with an AI voice.
 ```
 
 - Hashtags: #history #ww2 #navy
@@ -533,5 +527,6 @@ Narrated with an AI voice.
 | `medieval-winter-night-vertical.mp4` | One Medieval Winter Night, Part 1 | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/2-goagGRKOs), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722664387080654086), [Instagram](https://www.instagram.com/reel/DhT8LyZg-OE/), [Facebook](https://facebook.com/reel/40667523266224576) |
 | `medieval-winter-night-part-2.mp4` | One Medieval Winter Night, Part 2 | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/0KXIgoiQ2Zc), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722793597074165010), [Instagram](https://www.instagram.com/reel/DhU1h-JBInB/), [Facebook](https://facebook.com/reel/1828844941734250) |
 | `medieval-inn.mp4` | Would You Sleep in This Medieval Inn? | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/yk8lFbi1pGk), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722955489964854546), [Instagram](https://www.instagram.com/reel/DhV9WHesE9X/), [Facebook](https://facebook.com/reel/1668549915004255) |
+| `christmas-banned.mp4` | The Year Christmas Was Banned | Dec 25, 2026 | [YouTube](https://www.youtube.com/shorts/LqvJx72xjjs), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723326367668045842), [Instagram](https://www.instagram.com/reel/DhYiLygC9dd/), [Facebook](https://facebook.com/reel/1797582808007348) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.
