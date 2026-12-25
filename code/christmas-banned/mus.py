@@ -32,22 +32,80 @@ def sw(f0,f1,d,g,t,vib=0):
 pop=lambda t,g=.13:sw(420,980,.08,g,t)
 def noise(lo,hi,d,g,t,dec=0):
     q=int(d*SR);w=sosfilt(butter(2,[lo,hi],"band",fs=SR,output="sos"),r.normal(size=q));add(w*(np.exp(-np.arange(q)/SR*dec) if dec else np.hanning(q)**2),t,g,fx)
-for s in M[1:]:noise(400,2600,.35,.12,s["s"]-.35)
+EV=json.load(open("ev.json"));CR=np.load("ljudi.npz")
+def sfx(a,t,g,o=fx):add(a,t,g,o)
+def modes(fs_,d,dec):q=np.arange(int(d*SR))/SR;return sum(a*np.sin(2*np.pi*f0*q+i)*np.exp(-q*dec*(1+.25*i)) for i,(f0,a) in enumerate(fs_))
+def nz(lo,hi,d,dec=0):
+    q=int(d*SR);w=sosfilt(butter(2,[lo,hi],"band",fs=SR,output="sos"),r.normal(size=q));return w*(np.exp(-np.arange(q)/SR*dec) if dec else np.hanning(q)**2)
+def th(f0,f1,d,dec):q=np.arange(int(d*SR))/SR;return np.sin(2*np.pi*(f1*q+(f0-f1)*(1-np.exp(-q*30))/30))*np.exp(-q*dec)
+def korak(t,g=.16):                                    # boot in snow: many tiny cracks and a soft weight
+    for k in range(16):noise(1800,6500,.012+.01*r.random(),g*(.4+.8*r.random()),t+.007*k+.004*r.random(),0)
+    sfx(th(95,60,.10,40),t+.01,g*.9)
+def drvo(t,g=.5,b=1):sfx(modes([(170*b,1),(311*b,.7),(523*b,.45),(890*b,.25)],.35,22),t,g*.45);noise(300,3200,.05,g*.7,t,70);sfx(th(110,55,.22,18),t,g*.7)
+def zvon(t,g=.09,b=1150):sfx(modes([(b,1),(b*2.01,.6),(b*2.76,.45),(b*4.1,.25),(b*5.4,.14)],.9,5.5),t,g)
+def lopta(t,g=.4,b=1):sfx(th(190*b,75*b,.20,20),t,g);noise(500,2600,.03,g*.5,t,90)
+def staklo(t,g=.3):
+    noise(2500,11000,.35,g*1.1,t,14)
+    for k in range(34):z=t+abs(r.normal())*.16+(.35*r.random() if k>22 else 0);f0=r.uniform(2300,8800);sfx(modes([(f0,1),(f0*1.47,.5)],.22,r.uniform(18,45)),z,g*.16)
+def lanac(t,g=.03):[sfx(modes([(r.uniform(3800,7600),1)],.12,40),t+k*.035+.01*r.random(),g) for k in range(7)]
+def papir(t,d,g=.10):
+    q=int(d*SR);w=sosfilt(butter(2,[2200,9500],"band",fs=SR,output="sos"),r.normal(size=q));e=np.repeat(r.random(q//600+1)**2,600)[:q];sfx(w*e*np.hanning(q)**.4,t,g)
+def skripa(t,d,g=.06):q=np.arange(int(d*SR))/SR;fr=240+190*q/d+26*np.sin(2*np.pi*9*q);p=np.cumsum(fr)/SR;w=2*(p%1)-1;w=sosfilt(butter(2,[500,2600],"band",fs=SR,output="sos"),w);sfx(w*np.hanning(len(w))**.5,t,g)
+def vetar(t,d,g):q=int(d*SR);w=sosfilt(butter(2,[180,900],"band",fs=SR,output="sos"),r.normal(size=q));w*=1+.6*np.sin(2*np.pi*np.arange(q)/SR*.9);sfx(w*np.hanning(q)**.6,t,g)
+def ljudi(k,t,g):sfx(CR[k]*np.minimum(1,(len(CR[k])-np.arange(len(CR[k])))/4000),t,g)
+E=EV
+for s_ in(5,9,12):noise(500,5200,.24,.16,[0,3.2,6.1,8.3,10.35,14.56,17.66,20.34,22.48,24.34,25.95,27.81,29.55][s_]-.08)
+# 0 toast and door
+sw(300,620,.16,.07,E["mug"]-.05);pop(E["mug"]+.16,.09)
+for k in range(9):noise(1500,6000,.02,.05*r.random(),.3+.11*k)
+drvo(E["door"]+.03,.85,.8);drvo(E["door"]+.13,.45,1.1);vetar(E["door"],1.8,.20)
+for z in E["steps0"]:sfx(th(140,70,.10,34),z,.22);noise(400,2000,.03,.10,z,80)
+sw(900,300,.12,.05,E["door"]+.12)
+# 1-2 town crier
+for k in range(7):zvon(E["bell"]+k*.185,.075,1150 if k%2 else 1240)
+papir(E["roll"],.42,.16);ljudi("mur",4.3,.28)
+sfx(th(130,42,.45,9),E["stamp"],.70);drvo(E["stamp"],.35,.7);ljudi("gasp",E["stamp"]+.06,.85)
+# 3 working day
+for z in E["walk"]:korak(z,.13)
+# 4 holly
+for q,g in((0,.09),(.16,.06),(.33,.035)):zvon(E["shopsign"]+q,g,2100)
+for k in range(5):papir(E["holly"]+.03*k,.16,.10)
+pop(E["holly"]+.12,.12);sw(260,80,.32,.22,E["no"]);sfx(th(120,50,.3,12),E["no"]+.02,.45);papir(E["drop"],.4,.13);korak(E["drop"]+.42,.16)
+# 5 shutters and sign
+sw(500,250,.1,.04,E["sh1"]-.12);drvo(E["sh1"],.60,1.15);drvo(E["sh2"],.75,1.0);drvo(E["flip"]+.06,.22,1.9);lanac(E["flip"],.035)
+for k in range(5):noise(1500,5000,.04,.06,E["flip"]+.18+k*.12)
+# 6 mayor and stocks
+for z in E["steps6"]:korak(z,.20)
+lanac(E["steps6"][1],.02);lanac(E["steps6"][3],.02);sw(900,200,.2,.07,E["stocks"]-.2);drvo(E["stocks"],1.0,.62);drvo(E["stocks"]+.07,.5,.8);korak(E["stocks"]+.05,.25);lanac(E["stocks"]+.05,.04)
+# 7 crowd gathers
+for k in range(9):korak(E["crowd"]+.08*k,.09)
+for k in range(4):sfx(th(78,46,.35,9),E["crowd"]+.30*k,.34)
+ljudi("mur",E["crowd"]+.05,.42)
+# 8 ball
+sw(180,760,.40,.10,E["ball"]-.12);ljudi("ooh",E["ball"]+.05,.62)
+for k,f0 in enumerate((1567,1975,2349,3135)):sfx(modes([(f0,1),(f0*2,.3)],.6,7),E["ball"]+.18+.05*k,.035)
+# 9 wild
+for k,z in enumerate(E["hops"]):lopta(z,.42,1+.06*(k%3))
+ljudi("cheer",24.40,.60)
+# 10 glass
+noise(300,1800,.26,.16,E["smash"]-.26);lopta(E["smash"],.55,.9);staklo(E["smash"]+.01,.42);drvo(E["smash"]+.02,.3,1.3);sfx(modes([(4200,1),(6100,.6)],.3,16),E["smash"]+.55,.03)
+# 11 mayor falls
+sw(700,1400,.28,.06,E["bonk"]-.30);lopta(E["bonk"],.75,1.25);sfx(modes([(420,1),(633,.5),(1010,.25)],.22,24),E["bonk"],.40);sw(500,170,.40,.09,E["bonk"]+.05,.03);sfx(th(100,38,.5,8),E["land"],.85);korak(E["land"]+.01,.34);lanac(E["land"]+.02,.05);ljudi("haha",E["land"]+.10,.42)
+for k in range(4):sw(1500+300*(k%3),1900+300*(k%3),.16,.035,E["land"]+.12+k*.16,.05)
+# 12 holly
+for k,z in enumerate(E["pops"]):sw(420+45*k,980+70*k,.08,.10,z);papir(z,.09,.05)
+ljudi("cheer",E["pops"][2],.30)
+# 13 secret party
+vetar(31.5,2.4,.13);drvo(E["board"],.55,1.0);skripa(E["open"]-.10,.26,.09);drvo(E["open"]+.10,.45,1.2);ljudi("party",E["open"]+.12,.42)
+for q in(0,.045):sfx(modes([(2250,1),(3680,.6),(5400,.3)],.35,13),E["clink"]+q,.075)
+# 14-15 choice
+pop(37.2,.09)
+for k in range(2):lopta(38.62+k*.45,.22,1.1)
+lopta(E["kick"],.70,1.0);sw(300,1000,.28,.08,E["kick"]);drvo(E["kick"]+.30,.5,1.5);lanac(E["kick"]+.31,.05);drvo(E["flip2"]+.08,.28,1.9);ljudi("cheer",E["kick"]+.28,.50);zvon(E["flip2"]+.10,.05,2100)
 # sleigh bells in the beat
 for q in range(int(D/(60/126))):
     if q>7:
-        for h in(5200,6900,8300):
-            z=np.arange(int(.09*SR))/SR;add(np.sin(2*np.pi*h*z)*np.exp(-z*55),q*60/126,.018 if q%2 else .03,fx)
-sw(700,180,.35,.2,W(0,"you")-.15)
-for k in(W(1,"1647"),W(1,"normal"),W(2,"shops"),W(2,"holly"),W(3,"canterbury"),W(4,"football")-.35):pop(k)
-sw(260,90,.4,.22,W(1,"cancelled")-.05);sw(260,90,.4,.22,W(2,"not")-.1);noise(200,1400,.12,.4,W(3,"closes")-.1,35);noise(120,900,.2,.45,W(3,"stocks")-.2,22)
-for k in range(7):sw(280+70*(k%3),420+90*(k%3),.5,.035,W(4,"crowd")+k*.12,.04)
-for k in range(9):noise(500,1900,.5,.07,W(4,"town")-.2+k*.22);sw(140,70,.12,.2,W(4,"town")-.1+k*.36)
-noise(2500,9000,.5,.4,W(5,"smashed"),9);noise(4000,11000,.7,.2,W(5,"smashed")+.05,6)
-sw(150,55,.25,.45,W(5,"knocked")-.05)
-for k in range(3):sw(1500+300*k,1900+300*k,.18,.05,W(5,"knocked")+.35+k*.18,.05)
-for k in range(8):pop(W(5,"holly")-.1+k*.1,.08)
-sw(400,900,.3,.1,W(6,"most")-.1);sw(140,70,.12,.2,W(7,"play"))
+        for h in(5200,6900,8300):z=np.arange(int(.09*SR))/SR;add(np.sin(2*np.pi*h*z)*np.exp(-z*55),q*60/126,.012 if q%2 else .02,fx)
 ir=r.normal(size=int(1.4*SR))*np.exp(-np.arange(int(1.4*SR))/SR*6);ir/=np.sqrt((ir**2).sum());x=.9*x+.18*fftconvolve(x,ir)[:n]
 V=np.zeros(n);V[:min(n,len(v))]=v[:n];env=np.convolve(np.abs(V[::441]),np.ones(40)/40,"same");dk=np.interp(np.arange(n),np.arange(len(env))*441,1-.6*np.clip(env/.03,0,1))
-x*=.1/np.sqrt((x**2).mean())*dk;y=np.tanh((V*1.7+x*.42+fx)*1.1);y*=np.minimum((D-np.arange(n)/SR)/.25,1);sf.write("mix.wav",y/np.abs(y).max()*.9,SR)
+x*=.1/np.sqrt((x**2).mean())*dk;y=np.tanh((V*1.7+x*.36+fx)*1.1);y*=np.minimum((D-np.arange(n)/SR)/.25,1);sf.write("mix.wav",y/np.abs(y).max()*.9,SR)
