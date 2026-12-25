@@ -13,7 +13,7 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDU
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | no |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/c22c15df70b20d252170c0679aaa6632b9dcc44e/roman-toilet.mp4), 29,165,018 bytes, 43 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 (asked for the change before he saw the finished video) | no |
 
-Duet writes `yes` in the last column when the change is checked on all four networks. If that is not done before the time of the post, the old video goes out.
+When the change is checked on all four networks, Duet tells Stefan, and Claude chat updates the last column. If that is not done before the time of the post, the old video goes out.
 
 Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28). They are finished in the same new style and are not scheduled anywhere yet: create them as new posts, one per network, after Stefan approves.
 
