@@ -21,18 +21,27 @@ def cap(a,b,r0,r1,bd=0):
 def ruka(c,x,y,rot,kind,sk,s=1,fl=1):
     """hand; wrist at 0,0 and fingers towards +y"""
     L=mx.LW;ln=dkn(mix(sk,(.6,.3,.2),.4),.38);sd=mix(sk,(.70,.32,.34),.34);c.save();c.translate(x,y);c.rotate(rot);c.scale(s*fl,s)
-    if kind=="mir":                                    # relaxed, hanging
-        obj(c,lambda:(path(c,[(-15,-12),(-19,6,-23,18,-22,34),(-21,50,-15,66,-4,70),(6,73,16,66,19,54),(22,38,20,16,15,-12)]),c.close_path()),sk,ln,L,lambda:(soft(c,-20,40,18,44,sd,.85),))
-        for a,b in((-8,3),(3,4)):line(c,[(a,66),(a-1.5,56),(a-1,45+b)],L*.62,ln)
-        obj(c,lambda:(path(c,[(11,2),(20,8,27,20,26,34),(25,44,21,50,16,49),(11,47,12,38,10,30),(8,24,6,18,5,12)]),),sk,None or ln,L*.8);c.new_path();path(c,[(-6,-6),(0,-10,14,-8,15,2),(20,10,16,22,8,24),(0,18,-6,6,-6,-6)]);c.set_source_rgb(*sk);c.fill()
+    def nokat(p,r,w=3.6):c.save();c.translate(*p);c.rotate(r);c.new_path();path(c,[(-w,-3),(-w*.9,3.4,w*.9,3.4,w,-3)]);c.set_source_rgba(*mix(sk,(1,1,1),.45),.75);c.set_line_width(L*.5);c.stroke();c.restore()
+    def palac(P0,P1,w0,w1,b,r):
+        """thumb that grows out of the hand: no outline at its root, there it melts into the palm"""
+        f=cap(P0,P1,w0,w1,b);c.save();c.rectangle(-90,-90,180,200);c.new_sub_path();c.arc(P0[0],P0[1],r,0,2*pi);c.set_fill_rule(C.FILL_RULE_EVEN_ODD);c.clip();c.set_fill_rule(C.FILL_RULE_WINDING);obj(c,lambda:f(c),sk,ln,L*.85,lambda:soft(c,P1[0]-3,P1[1]+w1*1.1,w1*1.7,w1*.9,sd,.5));c.restore()
+    def prst(x0,y0,x1,y1,w_):
+        """folded finger, round on both ends"""
+        def p():a_=math.atan2(y1-y0,x1-x0);c.new_sub_path();c.arc(x1,y1,w_,a_-pi/2,a_+pi/2);c.arc(x0,y0,w_,a_+pi/2,a_-pi/2);c.close_path()
+        obj(c,p,sk,ln,L*.8,lambda:(soft(c,x1+w_*.7,(y0+y1)/2,w_*.6,18,sd,.55),soft(c,x1-w_*.25,y1+1,w_*.6,w_*.6,mix(sk,(1,1,1),.6),.5)))
+    if kind=="mir":                                    # relaxed, hanging: four soft fingers and a thumb
+        F_=(((-13,30),(-13.5,57),6.6,.05),((-4.4,32),(-4.2,64),7.0,.05),((4.8,32),(5,62),7.0,.04),((13,29),(13,53),6.4,.03))
+        mass(c,[lambda c:(path(c,[(-14,-12),(-18,2,-21,16,-20,32),(-10,40,12,40,20,31),(21,16,18,2,14,-12)]),c.close_path())]+[cap(a,b,w_,w_*.84,q) for a,b,w_,q in F_]+[cap((10,4),(20,37),8.4,6.4,.14)],sk,ln,L,lambda c:soft(c,-20,36,17,44,sd,.8))
+        for x,y0,y1 in((-9,40,57),(.3,41,60),(9.2,40,54)):line(c,[(x,y1),(x-.4,(y0+y1)/2),(x,y0)],L*.58,ln)
+        palac((10,4),(20,37),8.4,6.4,.14,12)
     elif kind=="mah":                                  # open, waving
         mass(c,[lambda c:(path(c,[(-15,-8),(-24,10,-27,26,-23,44),(-12,54,14,54,24,42),(27,26,22,8,15,-8)]),c.close_path()),cap((-16,40),(-25,76),8.4,7,.05),cap((-5,44),(-8,87),8.8,7.2,.03),cap((8,44),(10,85),8.6,7.2,-.03),cap((18,38),(27,70),8,6.6,-.06),cap((-16,16),(-42,40),9.6,7.6,-.14)],sk,ln,L,lambda c:soft(c,12,8,24,26,sd,.55));line(c,[(-15,26),(-4,33),(10,31)],L*.5,sd);line(c,[(-11,14),(-8,24),(-12,34)],L*.5,sd)
-    elif kind=="pok":                                  # pointing
-        mass(c,[lambda c:(path(c,[(-15,-10),(-22,8,-24,24,-20,40),(-10,52,14,54,22,42),(25,26,20,8,15,-10)]),c.close_path()),cap((-13,32),(-14,84),9,7,.02),cap((-12,14),(-36,30),9.4,7.8,-.2)],sk,ln,L,lambda c:soft(c,14,20,20,40,sd,.6));[line(c,[(a,50),(a-1,42),(a-5,35)],L*.62,ln) for a in(1,12)];line(c,[(-5,34),(8,30),(20,32)],L*.62,ln)
-    else:                                              # holding something
-        obj(c,lambda:(path(c,[(-14,-12),(-22,4,-27,16,-25,32),(-22,48,-8,54,6,53),(20,52,27,42,26,28),(26,12,20,2,15,-12)]),c.close_path()),sk,ln,L,lambda:soft(c,-20,34,20,34,sd,.8))
-        for q in(14,26,38):line(c,[(25,q),(14,q+2),(3,q-1)],L*.62,ln)
-        obj(c,lambda:cap((-14,10),(8,16),8.6,7.6,.12)(c),sk,ln,L*.8);soft(c,-16,8,8,8,sk,.9)
+    elif kind=="pok":                                  # pointing: one straight finger, three folded ones
+        T_=((-13,8),(9,29),8.8,6.8,-.20);mass(c,[lambda c:(path(c,[(-14,-12),(-20,0,-24,12,-24,28),(-16,38,16,38,23,28),(24,14,20,2,14,-12)]),c.close_path()),cap((-16,26),(-17,84),7.8,6.2,.02),cap(*T_)],sk,ln,L,lambda c:soft(c,24,12,18,34,sd,.6))
+        [prst(x*.96,27,x,y1,6.7) for x,y1 in((18.6,41),(6.8,45),(-5,45.5))];palac(*T_,13);nokat((4.5,26),-.9)
+    else:                                              # fist around a handle: four fingers side by side, thumb across them
+        T_=((-15,8),(8,31),9.6,7.4,-.20);mass(c,[lambda c:(path(c,[(-14,-12),(-19,-2,-24,8,-24,24),(-18,34,18,34,24,24),(24,10,18,0,14,-12)]),c.close_path()),cap(*T_)],sk,ln,L,lambda c:soft(c,24,10,20,30,sd,.6))
+        [prst(x*.97,27,x,y1,7.1) for x,y1 in((20.4,40),(8,45.5),(-4.6,46.5),(-17.4,43))];palac(*T_,14);nokat((3.2,27.6),-.9)
     c.restore()
 def rukav(c,sd_,S,El,Wr,col,kind=None,sk=None,cuff=None,rot=None,fl=None,w0=68,w1=46,behind=0,back=0,stripe=0,btn=hx('2a3450')):
     """one sleeve: no line across the jacket, the shoulder runs into it"""
