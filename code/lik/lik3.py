@@ -43,7 +43,9 @@ def halja(c,P,a,b,t=0):
     obj(c,pp,col,ln,L,sh)
     if k in("tunic","shirt","dress"):
         obj(c,lambda:(path(c,[(-20,150),(8,160,30,160,48,150),(34,196,24,222,14,246),(2,222,-10,190,-20,150)]),c.close_path()),hx("f3e8d2"),ln,L*.8,lambda:soft(c,-6,160,20,50,hx("b8a490"),.7));[(crta(c,[(-6+q*4,176+q*20),(30-q*4,188+q*20)],2.8,hx("5a3a26")),crta(c,[(30-q*3,174+q*20),(-3+q*4,190+q*20)],2.8,hx("5a3a26"))) for q in range(3)]
-    if k!="coat" and (hem>520):
+    if k=="toga":
+        sarfa(c,P)
+    if k not in("coat","toga") and (hem>520):
         bt=P.get("belt",hx("6a4128"))
         if k=="dress":tap(c,[(-102*W_,384),(0,402),(103*W_,382)],15,shc(col,.6),1,1,1)
         else:
@@ -57,6 +59,42 @@ def halja(c,P,a,b,t=0):
             obj(c,lambda:(path(c,[(14+d*8,176),(14+d*44,170),(14+d*40,330,14+d*34+a*.4,520,14+d*44+a,hem+12+b*.6),(14+d*8+a,hem+16+b*.6),(14+d*10+a*.4,520,14+d*8,330,14+d*8,176)]),c.close_path()),fr,lin(fr),L*.8,lambda:[crta(c,[(14+d*(12+(q*7)%26)+a*(q/22.)**2,190+q*25),(14+d*(16+(q*7)%26)+a*(q/22.)**2,200+q*25)],2.6,lic(fr,.4) if q%2 else shc(fr,.5),.8) for q in range(22)])
         for w__,cc in((15,hx("6a4310")),(9,hx("e8bd52"))):c.new_path();path(c,[(-82*W_,190),(-62,316,70,330,92*W_,190)]);c.set_source_rgb(*cc);c.set_line_width(w__);c.set_dash([13,5]);c.stroke();c.set_dash([])
         obj(c,lambda:E(c,10+a*.2,304,25,25),hx("e8bd52"),hx("5a3a10"),L,lambda:(soft(c,18,296,10,10,(1,1,.9),.9),crta(c,[(10,290),(10,318)],3,hx("8a5a14")),crta(c,[(-2,304),(22,304)],3,hx("8a5a14"))))
+def kragna(c,P):
+    L=mx.LW
+    nv=hx("2a3a6c");wt=hx("fbf8f0");obj(c,lambda:(path(c,[(-56,134),(-84,156,-100,178,-104,204),(-60,214,-20,250,14,296),(46,250,84,214,106,204),(104,178,90,156,66,132),(44,160,34,200,14,232),(-4,200,-26,160,-56,134)]),c.close_path()),nv,lin(nv),L,lambda:[(c.new_path(),path(c,[(-100+o,196-o*.2),(-58+o*.6,206-o,-18+o*.3,242-o,14,286-o*1.2),(44-o*.3,242-o,82-o*.6,206-o,104-o,196-o*.2)]),c.set_source_rgb(*wt),c.set_line_width(3),c.stroke()) for o in(5,14)])
+    obj(c,lambda:(path(c,[(6,276),(22,276),(34,350),(16,334),(-4,352)]),c.close_path()),RED,lin(RED),L*.8);obj(c,lambda:E(c,14,284,12,11),RED,lin(RED),L*.8)
+def sarfa(c,P):
+    L=mx.LW;W_=P.get('fat',1);cc=P.get("sash",hx("b5434a"));obj(c,lambda:(path(c,[(50,146),(100,160,120*W_,196,118*W_,250),(112,370,30,460,-88*W_,506),(-116*W_,512,-120*W_,486,-112*W_,452),(-50,420,6,340,16,250),(20,206,26,176,50,146)]),c.close_path()),cc,lin(cc),L,lambda:(senka(c,[(-140,430),(-30,430),(10,470),(-60,540),(-140,540)],cc,.5),folds(c,[[(66,166),(80,270),(-40,420),(-116,478)],[(92,184),(104,290),(10,420),(-80,494)]],cc,9),c.new_path(),path(c,[(24,190),(10,300,-40,400,-118*W_,452)]),c.set_source_rgb(*GOLD),c.set_line_width(6),c.stroke()))
+def bodi(c,W_=1,a=0,hem=506):
+    path(c,[(-40,138),(-60,156,-84,162,-100*W_,169),(-116*W_,190,-118*W_,220,-112*W_,240),(-108*W_,290,-104*W_,320,-103*W_,356),(-103*W_,400,-114*W_+a,460,-118*W_+a,hem-6),(-84*W_+a,hem+8,-30+a,hem+10,14+a,hem+4),(56+a,hem+12,92*W_+a,hem+6,120*W_+a,hem-8),(116*W_+a,460,106*W_,400,106*W_,356),(107*W_,320,112*W_,290,114*W_,240),(120*W_,220,118*W_,190,102*W_,169),(88,162,66,156,50,138)]);c.close_path()
+def kosulja(c,P,a=0):
+    """shirt, sailor blouse, work shirt with braces, vest over a shirt"""
+    k=P["top"];col=P["col"] if k!="vest" else P.get("shirt",hx("f3ead8"));L=mx.LW;ln=lin(col);W_=P.get("fat",1);sail=P.get("hat")=="sailor"
+    def sh():
+        senka(c,[(-150,150),(-84,150),(-92,230,-62,330,-72,400),(-78,450,-84,490,-88+a,540),(-150,540)],col,.50);soft(c,96,360,30,130,lic(col,.5),.35);[nabor(c,Q,10,col) for Q in([(30,392),(58,386),(92,390)],[(-52,400),(-22,394),(6,398)],[(96,252),(84,274),(80,304)],[(-94,252),(-80,276),(-76,306)],[(20,470),(48,462),(80,468)])]
+    obj(c,lambda:bodi(c,W_,a),col,ln,L,sh)
+    if k=="vest":
+        vc=P["col"];vl=lin(vc)
+        for d in(-1,1):obj(c,lambda:(path(c,[(12+d*30,146),(12+d*58,158,12+d*78,166,12+d*82,176),(12+d*96*W_,240,12+d*92*W_,330,12+d*100*W_+a*.6,470),(12+d*70+a*.6,488,12+d*40+a*.6,494,12+d*22+a*.6,506),(12+d*4+a*.5,470,12+d*2,420,12+d*2,300),(12+d*8,240,12+d*22,190,12+d*30,146)]),c.close_path()),vc,vl,L,lambda:(senka(c,[(-120,140),(-60,140),(-60,500),(-120,520)],vc,.5) if d<0 else soft(c,80,330,26,110,lic(vc,.5),.4),[nabor(c,Q,9,vc) for Q in([(d*40+12,380),(d*62+12,374),(d*84+12,380)],)]))
+        [obj(c,lambda:E(c,24,320+q*42,6,6),GOLD,hx("4a3010"),L*.6) for q in range(4)];[crta(c,[(12+d*46,424),(12+d*78,418)],L*.8,vl) for d in(-1,1)]
+    elif sail:
+        pass
+    elif P.get("kilt"):obj(c,lambda:smooth(c,[(-58,130),(-34,162),(14,174),(56,160),(76,128),(52,146),(14,156),(-32,146)]),lic(col,.25),ln,L*.9,lambda:[crta(c,[(-50+q*12,140),(-46+q*11,170)],2,shc(col,.4),.6) for q in range(11)])
+    else:
+        obj(c,lambda:(path(c,[(-22,150),(8,160,30,160,48,150),(34,196,24,216,14,232),(2,216,-10,190,-22,150)]),c.close_path()),mix(P["skin"],(.7,.32,.34),.22),ln,L*.8);line(c,[(14,232),(16,340),(15+a*.6,506)],L*.7,ln);[obj(c,lambda:E(c,26,262+q*54,5.4,5.4),hx("efe6d2"),lin(col),L*.55) for q in range(4)]
+        if P.get("trous") and k=="shirt":br=P.get("treg",hx("6a4430"));[obj(c,lambda:(path(c,[(14+d*36,166),(14+d*50,164),(14+d*56,300,14+d*62+a*.6,400,14+d*68+a,500),(14+d*53+a,504),(14+d*47+a*.6,400,14+d*41,300,14+d*36,166)]),c.close_path()),br,lin(br),L*.75) for d in(-1,1)]
+        obj(c,lambda:(path(c,[(-46,128),(-60,148),(-24,186),(2,162),(-20,150)]),c.close_path()),lic(col,.3),ln,L*.8);obj(c,lambda:(path(c,[(62,128),(76,148),(46,186),(24,162),(44,150)]),c.close_path()),lic(col,.3),ln,L*.8)
+def kilt(c,a=0):
+    kc=hx("b8322e");obj(c,lambda:(path(c,[(-112,470),(112,466),(150+a,628),(100+a,650,60+a,634,20+a,648),(-20+a,632,-60+a,650,-100+a,636),(-124+a,632,-140+a,630,-150+a,626)]),c.close_path()),kc,hx("4a1014"),mx.LW,lambda:([crta(c,[(q*36,466),(q*48+a,650)],9,hx("2f5a3f"),.9) for q in(-3,-2,-1,0,1,2,3)],[crta(c,[(-160,q),(0,q+8),(160,q)],8,hx("2f5a3f"),.9) for q in(520,590)],[crta(c,[(-160,q),(0,q+8),(160,q)],3,hx("f2c23e"),.9) for q in(536,606)],senka(c,[(-160,460),(-70,460),(-100+a,660),(-170,660)],kc,.5)));obj(c,lambda:E(c,4+a*.6,556,28,34),hx("e0d2b4"),hx("4a3a28"),mx.LW,lambda:[crta(c,[(-14+q*8+a*.6,560),(-16+q*8+a*.8,588)],2.4,hx("8a7a60")) for q in range(5)])
+def noge4(c,P,wk,ph,air):
+    """trousers that bend at the knee"""
+    lc=P["leg"];bc=P["boot"];L=mx.LW;st=P.get("prug");bare=P.get("kilt")
+    for k in(-1,1):
+        f=ph+(k>0)*pi;fx=k*52+4+wk*70*cos(f);up=wk*max(0,sin(f))*44+air*(26+20*(k>0));pt_=wk*(.42*max(0,sin(f))*cos(f+.9)-.12*cos(f)*(sin(f)<0))+air*.38;kn=(k*52+(fx-k*52)*.55+up*.6,630-up*.45);an_=(fx,752-up);Q=cen((k*50,480),kn,an_,18,.7);U,V=sides(Q,(lambda u:90-24*u) if not bare else (lambda u:50-8*u))
+        obj(c,lambda:([c.line_to(*q) for q in U],[c.line_to(*q) for q in V[::-1]],c.close_path()),lc,lin(lc),L,lambda:([crta(c,[(q[0]+j*11,q[1]) for q in Q],1.6,lic(lc,.75),.45) for j in range(-3,4)] if st else 0,crta(c,[(q[0]-26,q[1]) for q in Q],34,shc(lc,.5),.5),[nabor(c,[(Q[i][0]-34,Q[i][1]-6),(Q[i][0],Q[i][1]+4),(Q[i][0]+20,Q[i][1])],9,lc) for i in(8,10,16)]))
+        if bare:obj(c,lambda:(path(c,[(fx-26,696-up),(fx+26,692-up),(fx+24,756-up),(fx-24,756-up)]),c.close_path()),hx("e8e0cc"),hx("5a4a3a"),L*.8)
+        c.save();c.translate(*an_);c.rotate(pt_)
+        obj(c,lambda:(path(c,[(-30,0),(-36,18,-36,40,-30,45),(66,45),(80,44,78,28,62,19),(46,12,34,8,28,-4)]),c.close_path()),bc,lin(bc),L,lambda:(soft(c,-22,34,40,20,shc(bc,.6),.9),soft(c,52,24,14,6,lic(bc,.75),.9),crta(c,[(44,12),(48,24),(47,38)],L*.6,lin(bc))));obj(c,lambda:(path(c,[(-34,39),(72,39),(76,49),(-34,49)]),c.close_path()),dkn(bc,.45),lin(bc),L*.7);c.restore()
 def okovr(c,P):
     """collars and shawls sit over the sleeves"""
     L=mx.LW;k=P["top"];W_=P.get("fat",1)
@@ -64,7 +102,9 @@ def okovr(c,P):
         w_=hx("f8f2e4");obj(c,lambda:(path(c,[(-78,128),(-108,160,-112,190,-104,216),(-66,226,-24,214,8,190),(38,212,78,222,112,212),(118,186,110,156,84,128),(40,162,-32,164,-78,128)]),c.close_path()),w_,lin(w_),L,lambda:(soft(c,-96,196,60,50,hx("b8aca4"),.9),[crta(c,[(-92+q*24,208+3*sin(q)),(-80+q*22,186)],2,hx("c4b8ac"),.8) for q in range(9) if q!=4]));[line(c,[(10,190),(6+d*10,222),(4+d*14,244)],L*.8,hx("8a7c74")) for d in(-1,1)]
     elif k=="dress":
         s_=P.get("sal",hx("e8dcc6"));obj(c,lambda:(path(c,[(-66,132),(-104*W_,158,-122*W_,190,-122*W_,232),(-80,250,-30,262,8,286),(44,262,88,248,122*W_,230),(122*W_,190,104*W_,158,74,132),(40,168,-24,168,-66,132)]),c.close_path()),s_,lin(s_),L,lambda:(senka(c,[(-140,120),(-60,120),(-76,190,-60,240,-40,300),(-140,300)],s_,.42),[tap(c,q,8,shc(s_,.5),.6,0,1) for q in([(-40,160),(-30,210),(2,270)],[(60,160),(44,210),(12,270)])]));obj(c,lambda:E(c,8,272,12,12),GOLD,hx("4a3010"),L*.7)
-    elif k in("apron","tunic","shirt"):
+    elif P.get("hat")=="sailor":kragna(c,P)
+    elif k=="toga":c.save();c.rectangle(-40,120,140,210);c.clip();sarfa(c,P);c.restore()
+    elif k in("apron","tunic") or k=="shirt" and not(P.get("trous") or P.get("kilt")):
         w_=P.get("collar",hx("f3e8d2"));obj(c,lambda:smooth(c,[(-58,132),(-36,158),(-8,166),(14,160),(40,166),(62,154),(78,130),(56,142),(14,150),(-34,144)]),w_,lin(w_),L*.85)
 def plast3(c,P,a,b,yb,opn=0):
     m=P["mantle"];ln=lin(m);L=mx.LW;W_=P.get("fat",1);w_=(104+(yb-150)*.245)*W_
@@ -77,16 +117,30 @@ def monm(c,P,a,b):
     col=P.get("hcol");L=mx.LW;ln=lin(col);w=P.get("w",1);obj(c,lambda:(path(c,[(-92*w,-52),(-108*w,-118,-66,-170,-10+a*.2,-176),(40+a*.3,-184,104*w,-140,92*w,-54)]),c.close_path()),col,ln,L,lambda:(senka(c,[(-140,-30),(-140,-200),(-30,-200),(-66,-130),(-62,-30)],col,.5),[crta(c,[(-70+q*26,-60),(-54+q*20+a*.1,-120),(-22+q*7+a*.2,-168)],2.6,shc(col,.5),.6) for q in range(6)],soft(c,60,-120,24,36,lic(col,.5),.5)));obj(c,lambda:E(c,-4+a*.35,-180+b*.1,17,16),lic(col,.3),ln,L*.9)
     obj(c,lambda:(path(c,[(-98*w,-66),(-50,-92,50,-94,97*w,-68),(102*w,-50,100*w,-38,95*w,-32),(50,-56,-46,-54,-96*w,-26),(-103*w,-40,-102*w,-54,-98*w,-66)]),c.close_path()),lic(col,.28),ln,L,lambda:[crta(c,[(-88*w+q*18,-74+6*sin(q*.4)),(-88*w+q*18,-34)],2.4,shc(col,.45),.55) for q in range(11)])
 def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",lean=0,sq=1,seed=1,shad=1,half=0,held=None,air=0,head=0,blink=True,lr=None,rr_=None,nolegs=0,sit=0,kasni=0,heldl=None,sp=1):
-    if P["top"] not in("tunic","dress","coat","apron","shirt"):raise ValueError(P["top"])
+    TR=bool(P.get("trous") or P.get("kilt"));K2=P["top"] in("suit","uniform") or (TR and P["top"] in("shirt","vest"))
     p=pos(t) if callable(pos) else pos;a,b=lag(pos,t) if callable(pos) else (0,0);a=a/s*.8*fl;b=b/s*.6;F=dict(F or ex("calm"));P=dict(P,noneck=1);W_=P.get("fat",1)
     if blink and (t*.83+seed*1.37)%2.9<.11:F["lid"]=1
     a+=3*sin(t*1.9+seed)+kasni;LWs(s);mx.LW*=1.05;x,g=p;c.save();c.rectangle(x-620*s,g-1160*s,1240*s,1300*s);c.clip();L=mx.LW
     if shad and not nolegs:soft(c,x+6*s,shad if shad>1 else g+4*s,170*s,24*s,(.12,.07,.16),.58)
     wk=abs(walk);ph=t*10.5*sp+seed*1.7;bob=-abs(cos(ph))*13*wk;c.translate(x,g);c.scale(fl*s/math.sqrt(sq),s*sq);c.translate(0,-800)
-    if not nolegs:noge3(c,P,wk,-ph,air,out=0 if P.get("mantle") else 1)
+    if sit:
+        for k in(-1,1):
+            bare=P["top"]=="toga";sk0=P.get("leg",P["skin"]);bc=P.get("boot",hx("7e5438"));zz=k*(4+3*sin(t*2.2+seed+k));Q=cen((k*72,540),(k*84,650),(k*78+zz,742),14,.6);U,V=sides(Q,(lambda u:62-18*u) if not TR else (lambda u:84-18*u));obj(c,lambda:([c.line_to(*q) for q in U],[c.line_to(*q) for q in V[::-1]],c.close_path()),sk0,lin(sk0) if not bare else dkn(sk0,.36),L,lambda:crta(c,[(q[0]-16,q[1]) for q in Q],22,shc(sk0,.4) if not bare else mix(sk0,(.70,.32,.34),.4),.55));X=k*78+zz;obj(c,lambda:(path(c,[(X-32,728),(X-22,716,X+22,716,X+32,728),(X+50,756,X+42,778,X+4,778),(X-42,778,X-50,756,X-32,728)]),c.close_path()),bc,lin(bc) if not bare else dkn(bc,.36),L,lambda:soft(c,X-30,764,30,26,shc(bc,.4),.6))
+            if P.get("sandal"):[crta(c,[(X-26,694+q*17),(X,700+q*17),(X+26,694+q*17)],5.5,hx("7a4a28")) for q in range(-2,4)]
+        P["hem"]=520
+    elif not nolegs:
+        if TR and not(P.get("trous") and wk<.03 and air<.03 and not P.get("kilt")):noge4(c,P,wk,-ph,air)
+        elif TR:noge(c,P)
+        else:noge3(c,P,wk,-ph,air,out=0 if P.get("mantle") else 1)
     c.translate(0,bob);br=2.4*sin(t*2.1+seed);c.translate(0,440);c.rotate(lean+.008*sin(t*1.1+seed*2)+wk*.035);c.translate(0,-440);sw=sin(ph+pi/2)*wk
     sk_=P["skin"];nk=mix(sk_,(.70,.32,.34),.36);col=P["col"];cu=hx("f3e8d2");hc=.95
-    obj(c,lambda:(path(c,[(-38,84),(-37,110,-38,130,-46,156),(-10,180,40,180,64,156),(52,130,48,110,48,84)]),c.close_path()),nk,dkn(sk_,.36),L);halja(c,P,a,b,t)
+    obj(c,lambda:(path(c,[(-38,84),(-37,110,-38,130,-46,156),(-10,180,40,180,64,156),(52,130,48,110,48,84)]),c.close_path()),nk,dkn(sk_,.36),L)
+    if P["top"] in("suit","uniform"):sako(c,dict(P,_nk=nk),a)
+    elif K2 or P["top"] in("shirt","vest"):kosulja(c,P,a)
+    else:halja(c,P,a,b,t)
+    if P.get("kilt"):kilt(c,a)
+    if sit:
+        cc=P["leg"] if TR else P["col"];obj(c,lambda:(path(c,[(-112*W_,430),(-142,476,-154,540,-148,604),(-116,626,-62,622,-30,602),(-10,590,10,590,30,602),(62,622,118,626,150,604),(156,540,146,476,112*W_,430)]),c.close_path()),cc,lin(cc),L,lambda:(senka(c,[(-160,430),(-96,430),(-100,640),(-170,640)],cc,.5),senka(c,[(-34,520),(34,520),(26,600),(-26,600)],cc,.5),folds(c,[[(-44,470),(-40,540),(-52,618)],[(46,470),(44,540),(56,618)],[(112,460),(130,540),(122,618)]],cc,8),soft(c,80,540,34,26,lic(cc,.5),.6)))
     K=P.get("mantle");yb=P.get("clk",430)
     def kd(q,side):
         h=lh if side<0 else rh;tg=q
@@ -99,13 +153,21 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
         if tg is None:
             if K:continue                                       # arms rest inside the cloak
             if wk>.05:tg=(side*(128*W_)+sw*70*(1 if side<0 else -1),462-abs(sw)*20)
+            elif sit:tg=(side*78,474+2*sin(t*2+side))
+            elif P["top"]=="suit" and side<0:tg="dz"
             elif P["top"]=="dress":tg=(side*(-14)+10,408+4*sin(t*1.7+seed))
             elif P["top"]=="apron" and side<0:tg=(-84,372)
             else:tg=(side*132*W_,478)
-        S,El,Wr,Hn=kos(side,W_,tg);k_=kd(la if side<0 else ra,side)
+        if tg=="dz":S,El,Wr,Hn=(side*100*W_,204),(side*164,336),(side*96,424),(0,0);k_=None
+        else:S,El,Wr,Hn=kos(side,W_,tg);k_=kd(la if side<0 else ra,side)
         if side>0 and held:held(c,Hn[0],Hn[1],a,b);k_="drz"
         if side<0 and heldl:heldl(c,Hn[0],Hn[1],a,b);k_="drz"
-        rukav(c,side,S,El,Wr,col,k_,sk_,cu if P["top"]!="coat" else hx("f8f2e4"),w0=68*(.4+.6*W_),w1=48,btn=shc(col,.6))
+        bare=P["top"]=="toga";sc=P.get("slv",P.get("shirt",hx("f3ead8")) if P["top"]=="vest" else col);c.save()
+        if P["top"]=="suit" and side*Wr[0]>72 and k_:c.new_path();[c.line_to(side*q[0]+(14 if side<0 else 0),q[1]) for q in((900,-600),(86,-600),(86,210),(64,210),(78,228),(60,290),(20,340),(20,900),(900,900))];c.close_path();c.clip()
+        if bare:
+            rukav(c,side,S,El,Wr,sk_,k_,sk_,None,w0=56,w1=38,btn=sk_);m_=(S[0]+(El[0]-S[0])*.66,S[1]+(El[1]-S[1])*.66);Q=cen(S,((S[0]+m_[0])/2,(S[1]+m_[1])/2),m_,12);U,V=sides(Q,lambda u:70+14*u);obj(c,lambda:(c.move_to(*U[1]),[c.line_to(*q) for q in U[2:]],[c.line_to(*q) for q in V[::-1][:-1]]),sc,lin(sc),L,lambda:soft(c,V[8][0],V[8][1],24,40,shc(sc,.5),.6));c.new_path();E(c,S[0],S[1]+4,33,33);c.set_source_rgb(*sc);c.fill()
+        else:rukav(c,side,S,El,Wr,sc,k_,sk_,None if P["top"] in("shirt","uniform") and not P.get("cuff") else cu if P["top"]!="coat" else hx("f8f2e4"),w0=68*(.4+.6*W_),w1=48,btn=GOLD if P["top"]=="uniform" else shc(sc,.6) if P["top"] in("suit","coat") else sc,stripe=P.get("prug",0))
+        c.restore()
     if K:plast3(c,P,a,b,yb)
     okovr(c,P)
     c.save();c.translate(a*.10,br+b*.10);c.translate(2,8);c.translate(0,130);c.rotate(head+a*.0012+wk*.03*sin(ph*2));c.scale(hc,hc);c.translate(0,-130);hood=P.get("hat")=="hood";hat(c,P,a,b,0);face(c,P,F["sho"],F["smile"],F["mo"],F["lid"],F["look"],F["brow"],F["frown"],F["turn"],seed)
@@ -169,3 +231,13 @@ def ptw(c,B_,dx=0):
     for k in range(3):
         X=x+k*w_
         if X<W+100 and X+w_>-100:c.set_source_surface(B_[k%2],X,-M_);c.rectangle(X,-M_,w_,H+2*M_);c.fill()
+
+# small tools shared by all videos
+def foc(x,y,R=620,am=(.78,.79,.93),col=(.36,.31,.20),v=.30,**k):return dict(LT(am,[(x,y,R,col,0)],v),**k)
+def ap(a,b,q):return tuple(p+(r-p)*q for p,r in zip(a,b))
+def dr(t,t0,d):return cl((t-t0)/d)
+def krug(c,x,y,q,col,n=12,r0=60,r1=210):
+    if 0<q<1:[tap(c,[(x+cos(j*2*pi/n)*(r0+(r1-r0)*q),y+sin(j*2*pi/n)*(r0+(r1-r0)*q)),(x+cos(j*2*pi/n)*(r0+(r1-r0)*min(1,q+.35)),y+sin(j*2*pi/n)*(r0+(r1-r0)*min(1,q+.35)))],16*(1-q)+3,col,1-q,.3,.3) for j in range(n)]
+def oblik(c,x,y,r,col=(1,.96,.82)):fillp(c,[(x+(r if j%2==0 else r*.55)*cos(j*pi/9),y+(r if j%2==0 else r*.55)*sin(j*pi/9)) for j in range(18)],col)
+def pil(c,t,t0,y=236,t1=999):
+    if t0<t<t1:q=bk((t-t0)/.35)*min(1,(t1-t)/.18);TX.append((lambda c,tt:(c.translate(540,y),c.scale(q,q),obj(c,lambda:(c.new_sub_path(),c.arc(-390,0,48,pi/2,1.5*pi),c.arc(390,0,48,-pi/2,pi/2),c.close_path()),hx("fff3d0"),hx("211a29"),7),c.select_font_face("Lilita One"),c.set_font_size(50),c.set_source_rgb(*hx("8a2f26")),c.move_to(-c.text_extents("Follow for more true stories")[4]/2,17),c.show_text("Follow for more true stories")),0,0,0,t,0,0,0))

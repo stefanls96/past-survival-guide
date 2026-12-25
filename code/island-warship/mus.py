@@ -34,36 +34,7 @@ for i,c in enumerate(SEQ):
     for q in range(8):d_=int(.06*SR);add(r.normal(size=d_)*np.exp(-np.arange(d_)/SR*80),t+q*B/2,.05 if q%2 else .022)
     if i%4==3:
         for q in range(6):add(np.sin(2*np.pi*150*np.arange(int(.1*SR))/SR)*np.exp(-np.arange(int(.1*SR))/SR*30),t+(2.5+q*.25)*B,.22)
-fx=np.zeros(n)
-def W(i,w,k=0):
-    z=[q[1] for q in M[i]["w"] if q[0].startswith(w)];return z[min(k,len(z)-1)]
-def sw(f0,f1,d,g,t,vib=0):
-    q=np.arange(int(d*SR))/SR;fr=f0*(f1/f0)**(q/d)*(1+vib*np.sin(2*np.pi*22*q));add(np.sin(2*np.pi*np.cumsum(fr)/SR)*np.sin(np.pi*np.minimum(q/d,1))**.6,t,g,fx)
-pop=lambda t,g=.13:sw(420,980,.08,g,t)
-def noise(lo,hi,d,g,t,dec=0):
-    q=int(d*SR);w=sosfilt(butter(2,[lo,hi],"band",fs=SR,output="sos"),r.normal(size=q));add(w*(np.exp(-np.arange(q)/SR*dec) if dec else np.hanning(q)**2),t,g,fx)
-for s in M[1:]:noise(400,2600,.3,.09,s["s"]-.3)
-wood=lambda t,g=.4:(sw(210,120,.09,g,t),noise(300,1800,.07,g*.6,t,45))
-def bell(t,g=.07,fs=(523,659,784,1046)):
-    for q,h in enumerate(fs):z=np.arange(int(.6*SR))/SR;add(np.sin(2*np.pi*h*z)*np.exp(-z*6),t+q*.06,g,fx)
-rust=lambda t,g=.2:noise(2500,8000,.28,g,t)
-boom=lambda t,g=.6:(sw(120,38,.9,g,t),noise(60,900,.9,g*.8,t,4))
-rust(W(0,"warship")-.15,.3);bell(W(0,"warship")-.05,.06);rust(M[0]["w"][-1][1]-1.6)
-sw(180,120,1.4,.14,W(1,"navy")-.1,.02);pop(W(1,"four")-.1);pop(W(1,"must")-.1)
-for q in range(8):sw(260+40*(q%3),520,.10,.12,W(2,"its")+.2+q*.17)
-pop(W(3,"captain")-.1);pop(W(3,"if")-.1);sw(300,900,.35,.12,W(4,"craziest")-.1)
-for q in range(3):wood(W(4,"cut")-.05+q*.39,.5)
-noise(300,3000,.6,.3,W(4,"trees")+.25,4)
-for q in range(9):rust(M[5]["s"]+.15+q*.2,.16)
-for q in range(5):noise(900,3000,.2,.14,W(5,"they",1)+q*.3)
-bell(W(5,"becomes")-.1);sw(500,180,.5,.16,W(6,"problem")-.1);pop(W(6,"islands")-.1)
-sw(110,95,1.6,.12,W(7,"stay")-.1,.02);sw(300,900,.5,.18,W(7,"runs")-.6);noise(200,1500,1.5,.18,W(7,"island")-.2)
-boom(W(8,"japanese")+.2);[sw(260+40*(q%3),520,.10,.11,W(8,"other",1)+.3+q*.17) for q in range(8)];pop(W(9,"island")-.3)
-sw(120,85,2.4,.18,W(10,"planes")-.6,.02)
-for q in range(3):pop(W(10,"they",q)-.1,.16)
-bell(W(11,"australia")-.1,.09)
-for q in range(3):wood(M[12]["s"]+.06+q*.16,.45)
-bell(W(12,"only")-.2);rust(W(12,"because")-.1,.12)
+ZV="../zvuk.py" if __import__("os").path.exists("../zvuk.py") else "../lik/zvuk.py";exec(open(ZV).read());exec(open("zvuci.py").read())
 ir=r.normal(size=int(1.4*SR))*np.exp(-np.arange(int(1.4*SR))/SR*6);ir/=np.sqrt((ir**2).sum());xx_=np.concatenate([x,x]);x=.9*x+.18*fftconvolve(xx_,ir)[n:2*n]
 V=np.zeros(n);V[:min(n,len(v))]=v[:n];env=np.convolve(np.abs(V[::441]),np.ones(40)/40,"same");dk=np.interp(np.arange(n),np.arange(len(env))*441,1-.6*np.clip(env/.03,0,1))
-x*=.1/np.sqrt((x**2).mean())*dk;y=np.tanh((V*1.7+x*.42+fx)*1.1);sf.write("mix.wav",y/np.abs(y).max()*.9,SR)
+x*=.1/np.sqrt((x**2).mean())*dk;y=np.tanh((V*1.7+x*.36+fx)*1.1);sf.write("mix.wav",y/np.abs(y).max()*.9,SR)

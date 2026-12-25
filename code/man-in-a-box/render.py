@@ -1,176 +1,229 @@
-import sys;sys.path.insert(0,"..")
-import eng
-from eng import *
-f=eng.f;BPB=24;eng.END=END=58.0;eng.N=int(round(END*30))
+import sys;sys.path.insert(0,"../lik")
+from glumci import *
+from props import *
+from lik3 import person
 TXT=["There was a living man in this box. And it was his own idea.","Virginia, 1849. Henry Brown is enslaved. He paid money, so his wife and children would not be sold.","They were sold anyway.","So he makes a crazy plan. He will mail himself to freedom.","The box is three feet long. Henry weighs 200 pounds.","His friends nail it shut. He gets some water, and three air holes. And on the box, it says: this side up.","Nobody reads it.","They put him upside down. The blood rushes to his head. And he cannot make a sound.","He is sure that he will die.","Then, he hears two men. They are tired. They want to sit down.","So they tip the box over, and sit on it. And that saves his life.","27 hours later, somebody knocks. \"Is all right in there?\" And the box answers: \"All right, sir!\"","Henry stands up, reaches out his hand, and says: \"How do you do, gentlemen?\"","And those two tired men? They had no idea, that"]
-setup(TXT)
+setup(TXT);M=G.M;END=G.END=58.0;CH=G.CH
 for q in range(len(CH)):
     if q+1<len(CH):CH[q][1]=min(CH[q][1],CH[q+1][0])
     for m_ in M[1:]:
         if CH[q][0]<m_["s"]-.05<CH[q][1]:CH[q][1]=m_["s"]-.05
 CH[-1][1]=END+.3
-HS=hx("8a5a3a");HR_=hx("241a1c");SH_=hx("efe6d6");VS=hx("3f6f73");WD=hx("c08a50");WD2=hx("9a6a3a");WD3=hx("7a5230")
-def hairdo(c,x,y,s,beard=1,look=0):
-    c.save();c.translate(x,y);c.scale(s,s);P=[(76*math.cos(a),-14+74*sin(a)) for a in [pi+.12+(pi-.24)*q/8 for q in range(9)]]
-    for a,b in P:ell(c,a,b,17,17,HR_,7)
-    for a,b in P:ell(c,a*.93,b*.93,16,16,HR_,0)
-    c.new_path();c.move_to(-74,-34);c.curve_to(-64,-98,64,-98,74,-34);c.curve_to(40,-50,-40,-50,-74,-34);c.close_path();c.set_source_rgb(*HR_);c.fill();c.restore()
-def hhead(c,x,y,s,t,look=0,mouth="flat",brow=0,eye=1,skin=HS,rot=0):
-    c.save();c.translate(x,y);c.rotate(rot);head(c,0,0,s,t,hood=HR_,cap=True,skin=skin,look=look,mouth=mouth,brow=brow,eye=eye,seed=2);hairdo(c,0,0,s);c.restore()
-def person(c,x,y,s,t,col,skin=HS,arm=None,walk=0,**k):
-    shadow(c,x,y+222*s,140*s,24*s,.4);old=f.SK;f.SK=skin;body(c,x,y,s,t,col,walk,arm,skin=skin,**k);f.SK=old
-def henry(c,x,y,s,t,arm=None,look=0,mouth="flat",brow=0,eye=1):
-    person(c,x,y,s,t,SH_,HS,arm,hood=HR_,cap=True,look=look,mouth=mouth,brow=brow,eye=eye,seed=2);c.save();c.translate(x,y);c.scale(s,s)
-    poly(c,[(-67,76),(67,76),(82,146),(-82,146)],hx("5b4a3e"),7)
-    for q in(-1,1):poly(c,[(q*50,-26),(q*20,-26),(q*14,64),(q*70,64)],VS,6)
-    c.restore();hairdo(c,x,y-88*s,s)
-def top(c,x,y,s,col):
-    c.save();c.translate(x,y);c.scale(s,s);rr(c,-56,-168,112,110,8,col,8);rr(c,-56,-92,112,22,2,hx("8a3a30"),5);rr(c,-96,-68,192,22,10,col,8);c.restore()
-def flatcap(c,x,y,s,col):
-    c.save();c.translate(x,y);c.scale(s,s);c.new_path();c.move_to(-82,-44);c.curve_to(-88,-110,60,-126,84,-52);c.line_to(112,-36);c.line_to(70,-34);c.close_path();fs(c,col,8);c.restore()
-def worker(c,x,y,s,t,j,arm=None,look=0,mouth="flat",brow=0,eye=1,walk=0):
-    person(c,x,y,s,t,hx(("6a7f96","9a6a4a","6f7f52")[j%3]),SK if j%2==0 else hx("e8b48c"),arm,walk,hood=hx(("7a4a2a","3a2a24","a8623a")[j%3]),cap=True,beard=hx(("7a4a2a","3a2a24","a8623a")[j%3]) if j!=1 else None,look=look,mouth=mouth,brow=brow,eye=eye,seed=j*2+3);flatcap(c,x,y-88*s,s,hx(("4a4a5a","7a5a3a","3f5a4a")[j%3]))
-def gent(c,x,y,s,t,j,arm=None,look=0,mouth="flat",brow=0):
-    person(c,x,y,s,t,hx(("3a4260","5a3a4a","41504a")[j%3]),(SK,HS,hx("e8b48c"))[j%3],arm,hood=hx(("b9b3ac","2a2022","6a4a30")[j%3]),cap=True,beard=hx("b9b3ac") if j==0 else None,look=look,mouth=mouth,brow=brow,seed=j+5)
-    c.save();c.translate(x,y);c.scale(s,s);poly(c,[(-20,-28),(20,-28),(0,40)],hx("f4efe4"),5);poly(c,[(-16,-14),(16,-2),(16,-14),(-16,-2)],hx("b5423a"),4);c.restore();top(c,x,y-88*s,s,hx("2c2a3a"))
-def crate(c,x,y,s,rot=0,t=0,open_=0,lid=1,txt_=1,face={},inside=None,label=None,tint=0):
-    """closed or cut-away box, 660 x 500"""
-    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s)
-    rr(c,-330,-250,660,500,10,WD2,12)
-    if not open_:
-        for q in range(4):rr(c,-318,-238+q*120,636,114,4,[WD,hx("b9834a"),hx("c69158"),hx("b57e46")][q],6);[line(c,[(-280+z*210+q*30,-206+q*120),(-170+z*210+q*30,-202+q*120)],4,WD2) for z in range(3)]
-        for q in(-1,1):rr(c,q*282-36,-250,72,500,6,WD2,9);[ell(c,q*282,z,8,8,hx("5a4a48"),4) for z in(-214,-94,24,144,214)]
-        if txt_:
-            txt(c,"THIS SIDE UP",0,40,86,hx("ef5b43"));poly(c,[(0,-170),(54,-108),(22,-108),(22,-48),(-22,-48),(-22,-108),(-54,-108)],hx("ef5b43"),8)
-        for q in(-1,0,1):ell(c,q*62,160,16,16,hx("241a22"),6)
-        if label:c.save();c.translate(0,0);rr(c,-215,-130,430,250,12,hx("f7ecd2"),9);txt(c,"TO:",-120,-78,60,hx("b5423a"));txt(c,"FREEDOM",0,0,88,YL);txt(c,"PHILADELPHIA",0,78,52,(1,1,1));c.restore()
-    else:
-        c.save();c.rectangle(-296,-216,592,432);c.clip();grad(c,[(0,hx("4a3040")),(1,hx("2a1a28"))],0,-216,0,216,(-296,-216,592,432))
-        for q in range(4):line(c,[(-296,-108+q*108),(296,-108+q*108)],4,hx("5c3f4c"))
-        for q in(-1,0,1):c.new_path();c.move_to(q*60-10,-216);c.line_to(q*60+10,-216);c.line_to(q*110+46,216);c.line_to(q*110-46,216);c.close_path();c.set_source_rgba(1,.92,.6,.10);c.fill()
-        k=dict(look=.4,mouth="flat",brow=1,eye=1);k.update(face);b=2*sin(t*3);sk=tuple(a*(1-tint)+z*tint for a,z in zip(HS,(.72,.22,.16)))
-        poly(c,[(-210,206),(-228,60),(-180,-20),(-70,-10),(-20,90),(20,206)],SH_,9);poly(c,[(-190,206),(-206,70),(-170,0),(-120,40),(-110,206)],VS,7)
-        limb(c,[(-60,170),(130,40+b)],62,hx("5b4a3e"));limb(c,[(130,40+b),(180,176)],54,hx("5b4a3e"));ell(c,214,192,58,24,hx("3b2b28"),8)
-        limb(c,[(-100,40),(10,110),(110,60+b)],34,SH_);ell(c,122,56+b,24,22,sk,7)
-        hhead(c,-88,-88+b,1.22,t,skin=sk,**k);c.restore()
-        for a in((-330,-250,660,38),(-330,212,660,38),(-330,-250,38,500),(292,-250,38,500)):rr(c,*a,4,WD,8)
-        if txt_:txt(c,"THIS SIDE UP",0,231,34,RED);[poly(c,[(q,-242),(q+17,-220),(q-17,-220)],RED,4) for q in(-250,250)]
-    c.restore()
-def mk(kind):
-    s,c=surf();r=random.Random(7)
-    if kind=="depot":
-        grad(c,[(0,hx("2f5a66")),(1,hx("4d8088"))],0,0,0,1200)
-        for x in range(0,W+1,120):line(c,[(x,0),(x,1200)],5,hx("28505b"))
-        for x,y,w_,h_ in((60,900,210,300),(810,960,240,240),(40,760,170,140),(860,820,150,140)):rr(c,x,y,w_,h_,6,hx("6f6048"),8);line(c,[(x,y),(x+w_,y+h_)],10,hx("5a4d3a"));rr(c,x,y,w_,h_,6,(0,0,0),0) if 0 else 0
-        rr(c,400,480,280,120,6,hx("e8d9b4"),9);txt(c,"EXPRESS",540,540,60,hx("c9583f"))
-        F="7a5a3e","3f2c26",1200
-    elif kind in("street","dusk"):
-        grad(c,[(0,hx("8fc9e0")),(1,hx("f3dcae"))] if kind=="street" else [(0,hx("2b2f5c")),(1,hx("8a5a78"))],0,0,0,1150)
-        for j,(x,w_,h_) in enumerate(((-30,300,430),(280,250,350),(540,280,470),(830,300,380))):
-            q=("c96f55","e0c39a","9a5f4a","d8a878")[j];q=hx(q) if kind=="street" else tuple(v*.5 for v in hx(q));rr(c,x,1150-h_,w_,h_,3,q,9);poly(c,[(x-14,1150-h_),(x+w_/2,1060-h_),(x+w_+14,1150-h_)],tuple(v*.6 for v in q),9)
+WD=hx("c8935a");WL=hx("3a2016")
+def depot(c):
+    planks(c,[hx("5a9094"),hx("4e8288"),hx("68a0a0")],1215,3);floor(c,1215,hx("8c6a4a"))
+    for x,y,w_,h_ in((30,930,220,290),(800,960,250,260),(50,770,170,160),(850,800,160,160)):
+        q=hx("a07c50");c.rectangle(x,y,w_,h_);c.set_source_rgb(*q);c.fill();[wood(c,x,y+k*h_/3,w_,h_/3-4,lic(q,.1*(k%2)),0,3,k) for k in range(3)];wood(c,x,y,26,h_,shc(q,.2),1,2);wood(c,x+w_-26,y,26,h_,shc(q,.2),1,2);c.rectangle(x,y,w_,h_);c.set_source_rgb(*WL);c.set_line_width(6);c.stroke()
+def depot2(c):
+    for x in(250,830):c.new_path();c.move_to(x,-80);c.line_to(x,250);c.set_source_rgb(*WL);c.set_line_width(6);c.stroke();obj(c,lambda:(path(c,[(x-46,300),(x-26,250),(x+26,250),(x+46,300)]),c.close_path()),hx("4a6a5a"),WL,5);soft(c,x,320,70,60,(1,.9,.5),.7);c.new_path();E(c,x,308,16,16);c.set_source_rgb(1,.96,.75);c.fill()
+    obj(c,lambda:c.rectangle(380,520,320,120),hx("ead6a8"),WL,6,lambda:soft(c,660,630,160,60,hx("b08a5a"),.7));txt(c,"EXPRESS",540,580,68,hx("e0685a"))
+def street(dk):
+    def fn(c):
+        if dk:grad(c,[(0,"2c3264"),(.6,"8a5a80"),(1,"d88a74")],(-100,-100,1300,1400));soft(c,820,360,200,200,(1,.96,.8),.4);c.new_path();E(c,820,360,46,46);c.set_source_rgb(1,.97,.85);c.fill()
+        else:grad(c,[(0,"80bce4"),(1,"f6e8c4")],(-100,-100,1300,1400));[cloud(c,x,y,s) for x,y,s in((200,300,340),(800,470,320),(620,170,240))]
+        sh=lambda v:mix(v,hx("2c2850"),.55) if dk else v
+        for j,(x,w_,h_,cc) in enumerate(((-40,300,470,"d07c60"),(262,246,390,"ead0a4"),(510,300,510,"a8685a"),(812,330,420,"e0b484"))):
+            q=sh(hx(cc));y=1190-h_;c.rectangle(x,y,w_,h_);c.set_source_rgb(*q);c.fill();[tap(c,[(x+10,y+k*26),(x+w_/2,y+k*26+2),(x+w_-10,y+k*26)],3,shc(q,.4),.45,1,1) for k in range(1,int(h_/26))];soft(c,x+20,y+h_/2,60,h_/2,shc(q,.6),.5);fillp(c,[(x-20,y+6),(x+w_*.5,y-110),(x+w_+20,y+6)],sh(hx(("6a4450","7a6a78","50465c","86505a")[j])));tap(c,[(x-20,y+6),(x+w_/2,y+4),(x+w_+20,y+6)],10,sh(hx("4a3440")),1,1,1)
             for a in range(2):
-                for b in range(2):rr(c,x+44+a*(w_-140),1190-h_+b*130,54,76,4,hx("fff0b0") if kind=="dusk" and (a+b+j)%3==0 else hx("4a6a80") if kind=="street" else hx("262a48"),7)
-        F=("c9a878","8a6a48",1150) if kind=="street" else ("5a4a5c","2a2436",1150)
-    elif kind=="room":
-        grad(c,[(0,hx("4a3a4e")),(1,hx("7a5a58"))],0,0,0,1180)
-        for y in range(120,1180,110):line(c,[(0,y),(W,y+r.randint(-6,6))],5,hx("3d2f42"))
-        rr(c,700,420,240,260,6,hx("5b3a2c"),9);grad(c,[(0,hx("16204a")),(1,hx("4a5a96"))],0,440,0,660,(720,440,200,220));line(c,[(820,440),(820,660)],12,hx("5b3a2c"));line(c,[(720,550),(920,550)],12,hx("5b3a2c"));F="6a4a38","33242a",1180
-    elif kind=="deck":
-        grad(c,[(0,hx("26305e")),(.6,hx("5a5a92")),(1,hx("d88a7a"))],0,0,0,900);ell(c,850,470,60,60,hx("f6efcf"),0)
-        c.set_source_rgb(*hx("3a4a7a"));c.rectangle(0,820,W,300);c.fill();[line(c,[(q*170-40,850+(q%3)*50),(q*170+50,850+(q%3)*50)],6,hx("7a86b8")) for q in range(8)]
-        rr(c,-20,960,W+40,26,6,hx("f1e8d8"),8);[rr(c,q*110+20,980,22,180,4,hx("f1e8d8"),7) for q in range(10)];F="a87a50","5a3c30",1150
-        rr(c,60,300,120,860,8,hx("f1e8d8"),9);rr(c,30,250,180,70,8,hx("c9583f"),9)
-    elif kind=="office":
-        grad(c,[(0,hx("d9b777")),(1,hx("b98a56"))],0,0,0,1180)
-        for x in range(0,W,90):c.set_source_rgba(1,1,1,.08);c.rectangle(x,0,45,1180);c.fill()
-        rr(c,-20,960,W+40,220,2,hx("7a4f38"),9);[rr(c,q*180+20,990,140,160,6,hx("8a5c42"),6) for q in range(6)]
-        for x in(70,800):rr(c,x,480,210,270,6,hx("6a4434"),9);rr(c,x+20,500,170,230,2,hx("bfe3f0"),6);line(c,[(x+105,500),(x+105,730)],10,hx("6a4434"));line(c,[(x+20,615),(x+190,615)],10,hx("6a4434"))
-        F="8a5f45","402c2c",1180
-    a,b,y=F;grad(c,[(0,hx(a)),(1,hx(b))],0,y,0,H,(0,y,W,H-y));line(c,[(-9,y),(W+9,y)],9)
-    if kind not in("street","dusk"):[line(c,[(540+q*120,y+5),(540+q*290,1925)],4,tuple(v*.6 for v in hx(a))) for q in range(-6,8)]
-    else:[ell(c,r.random()*W,y+30+r.random()*650,20+r.random()*30,5+r.random()*6,tuple(v*.85 for v in hx(a)),0) for _ in range(50)]
-    s.flush();return s
-B={k:mk(k) for k in("depot","street","dusk","room","deck","office")}
-def kid(c,x,y,s,t,col,j,sad=0):
-    person(c,x,y,s,t,col,HS,None,hood=HR_,cap=True,mouth="flat" if sad else "smile",look=-.4,seed=j);hairdo(c,x,y-88*s,s)
-def wife(c,x,y,s,t,sad=0):
-    person(c,x,y,s,t,hx("b5644a"),HS,None,hood=hx("e8c86a"),cap=True,mouth="flat" if sad else "smile",look=-.5,seed=8);c.save();c.translate(x,y);c.scale(s,s);poly(c,[(-46,30),(46,30),(66,142),(-66,142)],hx("efe6d6"),6);c.restore()
-FAM=[(610,930,1.05,0),(760,1010,.66,1),(880,1010,.6,2),(980,1020,.52,3)]
-def bub(c,x,y,w_,h_,px,py,k,lines,z,col):
-    if k<=0:return
-    c.save();c.translate(px,py);c.scale(k,k);c.translate(-px,-py);poly(c,[(x-40+(px-x)*.4,y+h_/2-12) if py>y else (x-30,y-h_/2+12),(x+30+(px-x)*.4,y+h_/2-12) if py>y else (x+30,y-h_/2+12),(px,py)],(1,1,1),9);rr(c,x-w_/2,y-h_/2,w_,h_,50,(1,1,1),9)
-    a=x-34+(px-x)*.4;poly(c,[(a,y+h_/2-24),(a+58,y+h_/2-24),(a+40,y+h_/2+2),(a+8,y+h_/2+2)],(1,1,1),0)
-    for j,s_ in enumerate(lines):txt(c,s_,x,y+(j-(len(lines)-1)/2)*z*1.12,z,col)
+                for b in range(2):
+                    X=x+46+a*(w_-150);Y=y+46+b*140;on=dk and (a+b+j)%3==0;c.rectangle(X-8,Y-8,74,100);c.set_source_rgb(*sh(hx("f4ead6")));c.fill();c.rectangle(X,Y,58,84);c.set_source_rgb(*(hx("ffe08a") if on else sh(hx("5a86a4"))));c.fill();c.rectangle(X+27,Y,5,84);c.rectangle(X,Y+38,58,5);c.set_source_rgb(*sh(hx("f4ead6")));c.fill();soft(c,X+29,Y+42,80,80,(1,.86,.45),.5) if on else 0
+        g_=sh(hx("dcb486"));grad(c,[(0,lic(g_,.2)),(1,shc(g_,.4))],(-100,1190,1300,900));tap(c,[(-100,1190),(500,1193),(1200,1190)],9,shc(g_,.6),.8,1,1);q=random.Random(5)
+        for _ in range(130):x=q.random()*1300-100;y=1200+q.random()**1.3*760;k=.5+(y-1200)/500;c.new_path();E(c,x,y,24*k,9*k);c.set_source_rgba(*q.choice([lic(g_,.4),shc(g_,.35)]),.5);c.fill()
+    return fn
+def room(c):planks(c,[hx("7a5c5e"),hx("6c5058"),hx("866a62")],1215,5);window(c,690,440,240,270);floor(c,1215,hx("86604a"))
+def deck_(c):
+    grad(c,[(0,"303a70"),(.5,"6a66a4"),(1,"f0a088")],(-100,-100,1300,1100));soft(c,850,470,220,220,(1,.95,.8),.5);c.new_path();E(c,850,470,58,58);c.set_source_rgb(*hx("fff4d2"));c.fill();[cloud(c,x,y,s,hx("c8a4c0"),hx("8a78ac")) for x,y,s in((220,640,300),(760,760,340))];grad(c,[(0,"4a68a0"),(1,"2c4478")],(-100,860,1300,400));q=random.Random(3);[tap(c,[(x:=q.random()*1200-60,y:=880+q.random()*200),(x+40,y-4),(x+80,y)],5,hx("a0b0dc"),.6) for _ in range(30)]
+    wh=hx("f2e8da");[wood(c,x,990,26,200,wh,1,2) for x in range(-40,1200,112)];wood(c,-100,956,1300,38,wh,0,3);floor(c,1180,hx("b88a5c"))
+    c.rectangle(40,260,130,930);c.set_source_rgb(*wh);c.fill();soft(c,60,700,60,460,hx("a89ab0"),.7);c.rectangle(30,210,150,110);c.set_source_rgb(*hx("cc624a"));c.fill();c.rectangle(40,260,130,930);c.set_source_rgb(*hx("5a4450"));c.set_line_width(5);c.stroke()
+def offc(c):
+    wc=hx("ecca8c");c.rectangle(-100,-100,1300,1400);c.set_source_rgb(*wc);c.fill();[(c.rectangle(x,-100,46,1100),c.set_source_rgb(*lic(wc,.35)),c.fill()) for x in range(-90,1200,92)];q=random.Random(3);[soft(c,q.random()*1200,q.random()*1000,200,200,q.choice([lic(wc,.5),hx("d49c60")]),.3) for _ in range(14)];window(c,80,470,210,280,("6ab0e0","b4dcf0","f0f0e0"),0,hx("8a5636"));window(c,790,470,210,280,("6ab0e0","b4dcf0","f0f0e0"),0,hx("8a5636"));pc=hx("9a6242");c.rectangle(-100,980,1300,240);c.set_source_rgb(*pc);c.fill();wood(c,-100,960,1300,34,lic(pc,.2),0,2);[(c.rectangle(x,1014,160,180),c.set_source_rgb(*lic(pc,.14)),c.fill(),c.rectangle(x,1014,160,180),c.set_source_rgb(*shc(pc,.5)),c.set_line_width(6),c.stroke()) for x in range(-90,1200,200)];floor(c,1215,hx("a8744e"))
+B={k:bg(paint(fn,"bx_"+k,over=ov),k,bl) for k,fn,ov,bl in(("depot",depot,depot2,4),("street",street(0),None,5),("dusk",street(1),None,5),("room",room,None,5),("deck",deck_,None,4),("office",offc,None,5))}
+def arrow(c,x,y,s,col=RED):obj(c,lambda:(path(c,[(x,y-60*s),(x+52*s,y),(x+22*s,y),(x+22*s,y+56*s),(x-22*s,y+56*s),(x-22*s,y),(x-52*s,y)]),c.close_path()),col,WL,5)
+def crate(c,x,y,s,rot=0,t=0,open_=0,txt_=1,F=None,label=0,tint=0,peek=0,la=(-120,430),ra=None,lh="mir",rh="mir",held=None,head=0,kick=0):
+    """box 660 x 500, closed or cut open so we see Henry"""
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);c.rectangle(-330,-250,660,500);c.set_source_rgb(*hx("6a4428"));c.fill()
+    if not open_:
+        for q in range(4):cc=(WD,hx("bd8850"),hx("d09c62"),hx("ba844c"))[q];wood(c,-326,-246+q*124,652,120,cc,0,4,q+2);c.rectangle(-326,-246+q*124,652,120);c.set_source_rgb(*hx("5a3820"));c.set_line_width(4);c.stroke()
+        for q in(-1,1):obj(c,lambda:c.rectangle(q*286-40,-250,80,500),hx("a8743f"),WL,5,lambda:(soft(c,q*286+34,0,30,300,hx("6a4424"),.7),[tap(c,[(q*286-26+k*24,-250),(q*286-24+k*24,0),(q*286-26+k*24,250)],3,hx("6a4424"),.6,1,1) for k in range(3)]));[obj(c,lambda:E(c,q*286,z,8,8),hx("8a8a94"),WL,3) for z in(-214,-94,24,144,214)]
+        if txt_:txt(c,"THIS SIDE UP",0,44,84,hx("f0634a"));arrow(c,0,-110,1.15)
+        for q in(-1,0,1):
+            c.new_path();E(c,q*66,164,21,21);c.set_source_rgb(*WL);c.fill();c.new_path();E(c,q*66,164,16,16);c.set_source_rgb(*hx("1a1016"));c.fill()
+            if peek and q<1:
+                o=1 if (t*.7)%2.3>.16 else .1;c.new_path();E(c,q*66,164,11,11*o);c.set_source_rgb(1,1,1);c.fill();c.new_path();E(c,q*66+4*sin(t*1.7),164,5.5,6.5*o);c.set_source_rgb(*hx("3a2018"));c.fill()
+        if label:obj(c,lambda:c.rectangle(-222,-160,444,280),hx("fbf0d6"),hx("5a3a2a"),5,lambda:soft(c,200,110,220,120,hx("d8bc8a"),.7));txt(c,"TO:",-130,-102,62,RED);txt(c,"FREEDOM",0,-14,94,YL);txt(c,"PHILADELPHIA",0,72,56,(1,1,1))
+    else:
+        c.save();c.rectangle(-296,-216,592,432);c.clip();grad(c,[(0,"5e4048"),(1,"38242e")],(-296,-216,592,432));[tap(c,[(-296,-108+q*108),(0,-106+q*108),(296,-108+q*108)],5,hx("2c1a24"),.7,1,1) for q in range(4)]
+        for q in(-1,0,1):fillp(c,[(q*60-10,-216),(q*60+10,-216),(q*110+50,216),(q*110-50,216)],(1,.92,.6),.13)
+        lg=HENRY["leg"];b=2*sin(t*3);bc=HENRY["boot"];K_=max(0,kick);LWs(.86)
+        for q,col in((0,shc(lg,.3)),(1,lg)):
+            kn=((150,30+b) if q==0 else (100,60+b-10*K_));ft=((188,184) if q==0 else (160+26*K_,196-24*K_));limb(c,[(-60,170+20*q),kn,ft],88,col,lin(lg),shc(col),62);obj(c,lambda:(path(c,[(ft[0]-34,ft[1]-18),(ft[0]+20,ft[1]-26,ft[0]+90,ft[1]-10,ft[0]+96,ft[1]+12),(ft[0]+96,ft[1]+24),(ft[0]-34,ft[1]+24)]),c.close_path()),shc(bc,.2) if q==0 else bc,lin(bc),4)
+        P=dict(HENRY,skin=mix(HS,(.76,.24,.18),tint));person(c,(-96,-66+800*.86),.86,P,t,F or ex("worry"),seed=2,shad=0,nolegs=1,lean=-.10,la=la,ra=ra or (206,196),lh=lh,rh=rh,held=held,head=head);mx.LW=3.4;c.restore()
+        for a,v in(((-330,-250,660,40),0),((-330,212,660,38),0),((-330,-250,40,500),1),((290,-250,40,500),1)):obj(c,lambda:c.rectangle(*a),WD,WL,5,lambda:wood(c,*a,WD,v,3))
+        if txt_:txt(c,"THIS SIDE UP",0,232,36,RED);[arrow(c,q,-230,.24) for q in(-250,250)]
     c.restore()
 g=lambda i,wd,n=0,d=.12:w(i,wd,n)-d
 SH=[0,g(0,"and"),M[1]["s"]-.1,w(1,"paid")-.3,M[2]["s"]-.12,M[3]["s"]-.1,g(3,"he",1),M[4]["s"]-.1,M[5]["s"]-.1,g(5,"and",1),M[6]["s"]-.1,M[7]["s"]-.1,g(7,"and"),M[8]["s"]-.1,M[9]["s"]-.1,M[10]["s"]-.1,g(10,"and",1),M[11]["s"]-.1,g(11,"is"),g(11,"and"),M[12]["s"]-.1,g(12,"how"),M[13]["s"]-.1,g(13,"they")]
-day=[(540,820,1500,.7)],.62;dim=[(540,860,1000,1.0)],.42
+EV=dict(jump=w(0,"living")-.05,open=SH[1]+.08,idea=g(0,"own"),henry=g(1,"henry"),coins=[w(1,"paid")+.05+.22*q for q in range(4)],sold=g(2,"sold"),fall=g(2,"anyway"),plan=g(3,"crazy"),label=g(3,"mail"),free=g(3,"freedom"),tape=SH[7]+.08,lb200=g(4,"200"),nails=[w(5,"friends")+.02+.27*q for q in range(5)],water=g(5,"water",0,.22),holes=[w(5,"three")-.1+.24*q for q in range(3)],stamp=g(5,"this"),lift=SH[10]+.16,flip=SH[10]+.80,upside=g(7,"upside"),blood=g(7,"blood"),steps=[w(7,"cannot")-.15+.34*q for q in range(4)],mute=g(7,"make"),beats=[SH[13]+.10+.52*q for q in range(4)],tired=g(9,"tired"),seat=g(9,"they",1),push=g(10,"tip",0,.10),over=g(10,"over",0,.10),sit=w(10,"sit")-.12,saves=g(10,"saves"),knock=[w(11,"knocks")-.10+.20*q for q in range(3)],ask=SH[18],ans=w(11,"all",1)-.12,stand=g(12,"stands",0,.2),reach=g(12,"reaches"),shake=g(12,"how"),two=g(13,"two"),bump=g(13,"men",0,.05))
+
+def cam(i,t,u,d):
+    q=u/d;s=sm(q)
+    if i==0:return 1.03+.07*s,540,940,0,0,0
+    if i==1:j=shake(t-EV["open"]-.30,10,.3);return 1.10+.10*s,560,960,0,*j
+    if i==2:return 1.0+.12*sm(dr(t,EV["henry"]-.2,1.4)),540,840,0,0,0
+    if i==3:return 1.02+.05*s,540,930,0,0,0
+    if i==4:return 1.02+.12*s,560,930,.008*s,0,0
+    if i==5:a=sm(dr(t,EV["plan"]-.1,.3));return 1.02+.12*a,540,850,0,0,0
+    if i==6:j=shake(t-EV["label"]-.02,16,.25);return 1.04+.14*sm(dr(t,EV["label"]+.3,1.0)),540,980,0,*j
+    if i==7:j=shake(t-EV["lb200"],14,.25);return 1.02+.04*s,540,940,0,*j
+    if i==8:j=[shake(t-z,11,.2) for z in EV["nails"]];return 1.02+.06*sm(dr(t,EV["water"]-.2,.5)),580,960,0,sum(a for a,_ in j),sum(b for _,b in j)
+    if i==9:j=shake(t-EV["stamp"],18,.25);return 1.03+.12*s,540,980,0,*j
+    if i==10:j=shake(t-EV["flip"],24);return 1.02,540,950,0,*j
+    if i==11:j=shake(t-SH[11]-.02,12,.2);return 1.04+.06*s,540,980,.02*sin(t*1.3),*j
+    if i==12:return 1.0+.10*s,540,900,.012*sin(t*1.3),0,0
+    if i==13:b=max(math.exp(-max(0,t-z)*9)*(t>z) for z in EV["beats"]);return 1.02+.16*s+.022*b,540,900,-.03*s,0,0
+    if i==14:return 1.02+.03*s,540,950,.012*sin(t*1.3),0,0
+    if i==15:j=shake(t-EV["over"]-.16,24);j2=shake(t-EV["sit"]-.14,12,.25);return 1.03,540,960,.012*sin(t*1.3),j[0]+j2[0],j[1]+j2[1]
+    if i==16:return 1.03+.03*s,540,980,0,0,0
+    if i==17:return 1.02+.05*s,540,960,0,0,0
+    if i==18:return 1.05,540,960,0,0,0
+    if i==19:j=shake(t-EV["ans"],14,.3);return 1.05+.05*sm(dr(t,EV["ans"],.3)),540,980,0,*j
+    if i==20:j=shake(t-EV["stand"]-.02,14,.3);return 1.0+.05*s,540,920,0,*j
+    if i==21:return 1.05+.03*s,540,920,0,0,0
+    if i==22:j=shake(t-EV["bump"],10,.2);return 1.03,540,960,.010*sin(t*1.3),*j
+    return 1.10-.07*sm(q),540,940,0,0,0
+WHIP.update({3,8,14,17})
+DP=lambda x=540,y=1000,R=620:foc(x,y,R,(.70,.68,.76),(.36,.29,.15),.34)
+SE=lambda x=540,y=980,R=640:foc(x,y,R,(.76,.70,.90),(.36,.27,.14),.32)
+SU=lambda x=540,y=900,R=640:foc(x,y,R,(.80,.78,.84),(.32,.27,.14),.28)
+def prah(c,x,y,h,half,r=150,sd=2):[puff(c,x+v*half,y,h,r,8,hx("d8c0a0"),sd+v,.45) for v in(-1,1)]
 def intro(c,t):
-    pt(c,B["depot"]);p=max(0,sin(t*pi*2/ (END/29)*1.0));q=.012*sin(t*38)*(1 if p>.85 else 0);shadow(c,540,1245,420,50,.5);crate(c,540,1000,1.12,q,t)
-    TX.append(("WHO IS INSIDE?",540,330,128,t,-1,YL,0));return [(540,900,1200,.95)],.5
+    ptw(c,B["depot"]);k=EV["jump"];h=t-k;j=30*abs(sin(h*13))*math.exp(-h*5) if h>0 else 0;q=(.030*sin(h*34)*math.exp(-h*5) if h>0 else 0);shd(c,540,1290,440-j*3,44);crate(c,540,1000-j,1.12,q,t,peek=1);prah(c,540,1290,h-.22,370,110);return DP()
+def ploca(c,x,y,s,h):
+    """the front of the box falls off towards us"""
+    if h<.42:
+        q=max(0,h)/.42;c.save();c.translate(x,y+250*s);c.scale(1+.10*q,1);sy=cos(q*q*pi/2)
+        if sy>.03:c.scale(1,sy);c.translate(0,-250*s);crate(c,0,0,s,0,0)
+        c.restore()
+    if h<.75 and h>.30:q=min(1,(h-.30)/.1);c.save();c.translate(x,y+262*s);wood(c,-345*s,0,690*s,46*s,WD,0,3);c.rectangle(-345*s,0,690*s,46*s);c.set_source_rgb(*WL);c.set_line_width(5);c.stroke();c.restore()
+def porodica(c,t,F,a=1,x0=0,fl=1,dx=0):
+    c.push_group();[person(c,(x0+x+dx,1452),s,KID[j],t+j*.3,F,fl=fl,seed=j+3,la=(-150,180) if a<.98 and j==1 else None,lh="mah") for j,(x,s) in enumerate(((40,.50),(300,.42)))];person(c,(x0+170+dx,1440),.80,WIFE,t,F,fl=fl,seed=8,ra=(210,330) if a<.98 else None,rh="mah");person(c,(x0+246+dx,1462),.36,KID[2],t+1,F,fl=fl,seed=7);c.pop_group_to_source();c.paint_with_alpha(a)
+def rukavica(c,x,y,q):
+    """the hand that takes the money comes from outside the picture"""
+    X=x+420*(1-q);co=hx("2e2a3a");limb(c,[(X+520,y+70),(X+250,y+30),(X+70,y)],96,co,hx("14101c"),hx("1c1826"),74);limb(c,[(X+100,y+5),(X+70,y+2),(X+44,y)],82,hx("f3ead8"),hx("6a5a50"),hx("c8b8a0"),76);obj(c,lambda:smooth(c,[(X+56,y-36),(X+4,y-40),(X-60,y-20),(X-92,y-6),(X-84,y+10),(X-30,y+14),(X-10,y+34),(X+56,y+38)]),hx("e8e2da"),hx("4a4048"),5,lambda:soft(c,X,y+30,80,24,hx("a89aa0"),.8))
+def cekic(h):
+    def fn(c,x,y,a,b):c.save();c.translate(x,y);c.rotate(1.15*h-.25);tap(c,[(-30,6),(40,-4),(118,-10)],22,WL,1,1,1);tap(c,[(-30,6),(40,-4),(118,-10)],13,hx("b8824e"),1,1,1);obj(c,lambda:c.rectangle(92,-52,44,96),hx("9aa4b2"),WL,4,lambda:soft(c,120,30,30,50,hx("5a6472"),.8));c.restore()
+    return fn
+def mesina(c,x,y,a=0,b=0,s=1,rot=0):
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);obj(c,lambda:smooth(c,[(-20,-60),(20,-60),(26,-30),(56,10),(44,60),(0,72),(-44,60),(-56,10),(-26,-30)]),hx("b47c4c"),WL,5,lambda:(soft(c,-40,40,50,50,hx("6a4424"),.8),soft(c,20,0,20,30,(1,.9,.7),.6)));obj(c,lambda:c.rectangle(-17,-88,34,30),hx("8a5a34"),WL,4);c.restore()
+def sitw(c,x,y,j,t,F,**k):person(c,(x,y+125),.66,RADN[j],t+j,F,fl=1 if j==0 else -1,sit=1,seed=j*2+3,shad=0,**k)
 def scene(c,i,t):
     u=t-SH[i];d=(SH+[END])[i+1]-SH[i]
-    if i==0:return intro(c,t)
+    if i==0:Lb("WHO IS INSIDE?",540,330,128,t,-1,YL);return intro(c,t)
     if i==23:
-        z=1.01+.05*u/d+.07*(1-ez(u/.22));k=(1.01+.05*(1-u/d))/z;c.translate(540,900);c.scale(k,k);c.translate(-540,-900);return intro(c,t-END)
-    if i==1:pt(c,B["depot"]);shadow(c,540,1245,420,50,.5);crate(c,540,1000,1.12,0,t,1,face=dict(look=0,mouth="smile",brow=0));L("HIS OWN IDEA",540,330,140,t,g(0,"own"),OR);return [(540,900,1200,.95)],.5
-    if i==2:pt(c,B["street"]);henry(c,540,930,1.6,t,look=.3*sin(t*2));L("VIRGINIA, 1849",540,330,128,t,SH[2]+.05,YL,g(1,"henry"));L("HENRY BROWN",540,330,140,t,g(1,"henry"),CR);return day
+        r_=intro(c,t-END);pil(c,t,SH[22]+.25,t1=END-.50);Lb("WHO IS INSIDE?",540,330,128,t,END-.42,YL);return r_
+    if i==1:
+        ptw(c,B["depot"]);k=EV["idea"];q=sk(t,k,.22,.12,.2);shd(c,540,1290,440,44);crate(c,540,1000,1.12,0,t,1,F=mixx(ex("wow",look=(.4,0)),ex("grin",look=(.5,-.1)),dr(t,k-.15,.15)),ra=ap((206,196),(196,60),q),rh="pok" if q>.2 else "mir",head=.06*sin(t*6)*dr(t,k,.1));ploca(c,540,1000,1.12,t-EV["open"]);prah(c,540,1310,t-EV["open"]-.36,400)
+        krug(c,776,812,(t-k-.05)/.3,YL,10,30,90);Lb("HIS OWN IDEA",540,330,140,t,k,OR);return DP(520,960,560)
+    if i==2:
+        ptw(c,B["street"]);st=SH[2]+1.15;k=g(1,"enslaved");person(c,lambda t:(kf(t,[(SH[2]-.1,60),(st,540,"out")]),1455),1.04,HENRY,t,mixx(ex("calm",look=(.9,0)),ex("calm",look=(.05,.05),brow=-.3,frown=.5),dr(t,EV["henry"],.25)),walk=1-dr(t,st-.2,.2),seed=2,head=.05*dr(t,k,.4),lean=.02*dr(t,k,.4));Lb("VIRGINIA, 1849",540,300,128,t,SH[2]+.05,YL,EV["henry"]);Lb("HENRY BROWN",540,300,140,t,EV["henry"],CR);return SU(540,860,600)
     if i==3:
-        pt(c,B["street"]);wife(c,*FAM[0][:3],t);[kid(c,*a[:3],t,hx(("6a8a5a","d8a84a","7a6aa0")[a[3]-1]),a[3]) for a in FAM[1:]];henry(c,270,930,1.15,t,arm=(110,-30+10*sin(t*6)),look=.7,mouth="smile")
-        for q in range(3):ell(c,400+q*22,880-q*16,22,22,hx("f2c23e"),6)
-        L("HE PAID TO",540,290,128,t,SH[3]+.05,YL);L("KEEP THEM SAFE",540,430,116,t,SH[3]+.25,YL);return day
+        ptw(c,B["street"]);porodica(c,t,ex("smile",look=(.8,0)),x0=0);cz=EV["coins"];gq=sk(t,SH[3]+.02,.35,0,.08);person(c,(560,1452),.90,HENRY,t,ex("calm",look=(.9,.1),brow=.3),ra=(212,300+8*sin(t*5)),rh="mah",seed=2,lean=.03);rukavica(c,884,1070,gq)
+        for j,z in enumerate(cz):
+            for m in range(2):
+                q=(t-z-.09*m)/.34
+                if 0<q<1:coin(c,770+110*q,970+40*q-150*sin(pi*q),1.25,t*.7,j+m)
+        [coin(c,838-m*4,1046-m*9,1.0,.45,0) for m in range(sum(t>z+.34 for z in cz))]
+        Lb("HE PAID TO",540,270,120,t,SH[3]+.05,YL);Lb("KEEP THEM SAFE",540,390,112,t,SH[3]+.25,YL);return SU(620,980,640)
     if i==4:
-        pt(c,B["dusk"]);a=1-sm((u-.15)/1.0)
-        if a>.01:
-            c.push_group();wife(c,*FAM[0][:3],t,1);[kid(c,*b[:3],t,hx(("6a8a5a","d8a84a","7a6aa0")[b[3]-1]),b[3],1) for b in FAM[1:]];c.pop_group_to_source();c.paint_with_alpha(a)
-        henry(c,270,930,1.15,t,look=.7,mouth="flat",brow=1.3);L("SOLD ANYWAY",540,340,136,t,g(2,"sold"),RED);return [(300,900,900,.8)],.45
+        ptw(c,B["dusk"]);a=1-sm((u-.10)/1.05);k=EV["sold"];z=sk(t,SH[4]+.05,.24,.08,.12);f=sm(dr(t,EV["fall"],.35))
+        if a>.01:porodica(c,t,ex("sad",look=(.9,.1)),a,-20,1,-90*sm(u/1.1))
+        person(c,(800,1452),.92,HENRY,t,mixx(ex("shock",look=(.9,0)),ex("sad",look=(.6,.8)),f),fl=-1,ra=ap(ap((120,440),(224,250),z),(130,470),f),rh="mah" if f<.6 else "mir",seed=2,lean=.09*z*(1-f)+.03*f,head=.14*f);Lb("SOLD ANYWAY",540,330,136,t,k,RED);return SE(760,900,560)
     if i==5:
-        pt(c,B["room"]);henry(c,540,860,1.5,t,look=.2,mouth="smile",brow=-.4,arm=(100,-70));rr(c,-60,1080,1200,60,8,hx("8a5a3c"),10);rr(c,-60,1130,1200,800,2,hx("5a3a2c"),10);candle(c,900,1040,t,1.1);rr(c,330,1046,360,60,4,hx("f7ecd2"),7);line(c,[(380,1078),(640,1078)],5);ell(c,540+150,730,1,1,YL,0);L("A CRAZY PLAN",540,330,140,t,g(3,"crazy"),YL);return [(840,980,900,.8),(540,800,900,.4)],.45
-    if i==6:pt(c,B["depot"]);shadow(c,540,1245,420,50,.5);crate(c,540,1000,1.12,.01*sin(t*4),t,txt_=0,label=1);L("MAIL HIMSELF",540,330,140,t,g(3,"mail"),OR);return [(540,900,1200,.95)],.5
+        ptw(c,B["room"]);k=EV["plan"];z=sk(t,k,.22,.12,.18);person(c,(420,1580),1.06,HENRY,t,mixx(ex("calm",look=(.7,.7),brow=-.2,frown=.4),ex("grin",look=(.5,-.3)),dr(t,k,.15)),ra=ap((196,386+5*sin(t*14)*(t<k)),(196,40),z),rh="pok" if z>.3 else "drz",held=None if z>.3 else (lambda c,x,y,a,b:(crta(c,[(x-6,y+34),(x+34,y-60)],15,WL),crta(c,[(x-6,y+34),(x+32,y-56)],8,hx("c8a04a")))),la=(-60,440),seed=2,shad=0,nolegs=1,head=.10*(1-dr(t,k,.15)),lean=.06*(1-dr(t,k,.15)));desk(c,1210)
+        obj(c,lambda:(path(c,[(520,1196),(800,1188),(824,1230),(510,1236)]),c.close_path()),hx("fbf0d6"),WL,4);q=dr(t,SH[5]+.05,k-SH[5]);[crta(c,[ap(a_,b_,cl(q*4-n)),a_],5,hx("6a4a3a")) for n,(a_,b_) in enumerate((((620,1224),(630,1200)),((630,1200),(720,1198)),((720,1198),(722,1222)),((722,1222),(620,1224)))) if q*4>n]
+        obj(c,lambda:c.rectangle(892,1110,56,100),hx("f6ecd8"),hx("6a5a50"),4);obj(c,lambda:E(c,920,1212,70,14),hx("c89a4a"),WL,4);flame(c,920,1106,.8+.25*math.exp(-abs(t-k-.1)*5),t);krug(c,628,560,(t-k-.05)/.32,YL,12,40,130);Lb("A CRAZY PLAN",540,330,140,t,k,YL);return dict(LT((.54,.50,.70),[(920,1040,820,(.60,.40,.14),1),(440,860,460,(.24,.18,.08),0)],.38))
+    if i==6:
+        ptw(c,B["depot"]);k=EV["label"];h=t-k;shd(c,540,1290,440,44);crate(c,540,1000,1.12*(1+.03*math.exp(-max(0,h)*9)*sin(h*30)*(h>0)),.01*sin(t*4),t,txt_=0,peek=1)
+        if h>-.16:
+            q=cl((h+.16)/.16)**2;c.save();c.translate(540,1000-20);z=1.12*(1.9-.9*q);c.rotate(-.05*q+.3*(1-q));c.scale(z,z);obj(c,lambda:c.rectangle(-222,-160,444,280),hx("fbf0d6"),hx("5a3a2a"),5,lambda:soft(c,200,110,220,120,hx("d8bc8a"),.7));txt(c,"TO:",-130,-102,62,RED);k2=EV["free"];txt(c,"FREEDOM",0,-14,94,YL,k=1+.25*math.exp(-max(0,t-k2)*7)*(t>k2));txt(c,"PHILADELPHIA",0,72,56,(1,1,1));c.restore()
+        krug(c,540,980,h/.3,(1,.95,.8),16,330,430);krug(c,540,984,(t-EV["free"])/.35,YL,14,200,330);Lb("MAIL HIMSELF",540,330,140,t,k,OR);return DP(540,980,600)
     if i==7:
-        pt(c,B["depot"]);k=w(4,"henry")-.1;crate(c,690,1090,.72,0,t,txt_=0);henry(c,240,900,1.4,t,look=.8,mouth="flat" if t<k else "yuck",brow=1);q=ez(u/.4)
-        line(c,[(690-238*q,870),(690+238*q,870)],20);line(c,[(690-230*q,870),(690+230*q,870)],9,YL);[line(c,[(690+z*238*q,840),(690+z*238*q,900)],16) for z in(-1,1)];txt(c,"3 FEET",690,800,84,YL,k=bk(u/.35));L("TOO SMALL?",540,330,150,t,SH[7]+.4,CR,k);L("200 POUNDS",540,330,160,t,k,OR);return day
+        ptw(c,B["depot"]);k=EV["lb200"];z=sk(t,k,.22,.12,.15);shd(c,740,1390,280,34);crate(c,740,1205,.72,.012*sin(t*30)*math.exp(-max(0,t-k)*5)*(t>k),t,txt_=0);person(c,(262,1452),.96,HENRY,t,mixx(ex("flat",look=(.9,.5)),ex("worry",look=(.5,-.2)),dr(t,k,.15)),ra=ap((186,390),(150,140),z),rh="pok" if z<.3 else "mah",la=(-150,440),seed=2,lean=.05*(1-z),head=.08*(1-z)-.05*z);q=sk(t,EV["tape"],.38,0,.14);q=max(.01,q)
+        tap(c,[(740-238*q,960),(740,960),(740+238*q,960)],24,WL,1,1,1);tap(c,[(740-232*q,960),(740,960),(740+232*q,960)],11,YL,1,1,1);[tap(c,[(740+v*238*q,924),(740+v*238*q,960),(740+v*238*q,996)],20,WL,1,1,1) for v in(-1,1)];txt(c,"3 FEET",740,870,96,YL,k=bk((t-EV["tape"]-.1)/.3) if t>EV["tape"]+.1 else .01);Lb("TOO SMALL?",540,330,150,t,w(4,"three")-.1,CR,k);Lb("200 POUNDS",540,330,160,t,k,OR);return DP(500,960,680)
     if i==8:
-        pt(c,B["room"]);h_=abs(sin(t*8));k=g(5,"some");shadow(c,540,1250,420,50,.5);crate(c,540,1010,1.0,0,t,1,face=dict(look=.2,mouth="flat",brow=1));worker(c,150,960,1.0,t,1,arm=(110,-90+90*h_),look=.8);px,py=150+118,960-90+90*h_;line(c,[(px,py),(px+60,py-70)],16);line(c,[(px,py),(px+60,py-70)],8,hx("a87a4a"));rr(c,px+34,py-104,66,42,5,hx("8f98a6"),7)
-        if t>k:q=bk((t-k)/.3);ell(c,700,1110,44*q,54*q,hx("a8744a"),8);rr(c,684,1048-0,32,26,4,hx("7a5230"),6)
-        L("NAILED SHUT",540,330,146,t,SH[8]+.05,YL,k);L("SOME WATER",540,330,146,t,k,hx("9fdcf5"),g(5,"three"));L("3 AIR HOLES",540,330,146,t,g(5,"three"),YL);return day
-    if i==9:pt(c,B["depot"]);k=g(5,"this");shadow(c,540,1245,420,50,.5);crate(c,540,1000,1.12*(1+.12*(1-ez((t-k)/.25)) if t>k else 1),0,t,txt_=t>k);L("ONE SIMPLE RULE",540,330,114,t,SH[9]+.05,CR);return [(540,900,1200,.95)],.5
+        ptw(c,B["room"]);nz_=EV["nails"];k=EV["water"];hl=EV["holes"];last=max([z for z in nz_ if z<=t],default=-9);nx=min([z for z in nz_ if z>t],default=99);up=max(1-cl((nx-t-.02)/.20)**2 if nx<99 else 0,0);h_=(sm((nx-t)/.10) if nx-t<.10 else sm(1-(nx-t-.10)/.12) if nx-t<.22 else 0) if nx<99 else 0;im=math.exp(-(t-last)*12) if last>0 else 0;j3=sum(t>z for z in hl)
+        shd(c,630,1290,380,40);wz=sk(t,k,.26,.1,.15);crate(c,630,1030+5*im,1.0,0,t,1,F=mixx(ex("worry",look=(.2,-.7),lid=.7*(im>.25)),ex("smile",look=(.7,.1)),dr(t,k,.2)) if t<hl[0] else ex("calm",look=(.2+.2*j3,-.9),brow=.5),ra=ap((206,196),(180,250),wz),rh="drz" if wz>.3 else "mir",held=(lambda c,x,y,a,b:mesina(c,x+20,y-20,s=.82*min(1,wz))) if wz>.05 else None,head=-.05*im)
+        off=sm(dr(t,k+.1,.5));person(c,lambda t:(148-420*sm(dr(t,k+.05,.6)),1452),.90,RADN[1],t,ex("smile" if im<.3 else "flat",look=(.9,.1)),ra=(190,150-120*h_+22*im),held=cekic(-h_),seed=4,lean=.05*im-.05*h_,walk=min(1,off*4)*(1-off))
+        for q,(z) in enumerate(nz_):
+            if t>z-.02:nx_=346+q*36;obj(c,lambda:E(c,nx_,792,10,6),hx("b8bcc8"),WL,3);krug(c,nx_,786,(t-z)/.18,YL,8,12,56)
+        for q,z in enumerate(hl):
+            if t>z:c.new_path();E(c,560+q*70,801,17*min(1.15,bk((t-z)/.2)),15);c.set_source_rgb(1,.93,.66);c.fill();fillp(c,[(552+q*70,810),(568+q*70,810),(600+q*76,1150),(520+q*76,1150)],(1,.94,.66),.18);shard(c,560+q*70,800,t-z,7,hx("d8a868"),WL,300,1300,.35,q+3) if t-z<.5 else 0
+        Lb("NAILED SHUT",540,330,146,t,SH[8]+.05,YL,k);Lb("SOME WATER",540,330,146,t,k,hx("9fdcf5"),hl[0]);Lb("3 AIR HOLES",540,330,146,t,hl[0],YL);return foc(620,1000,620,(.66,.62,.78),(.42,.31,.15),.36)
+    if i==9:
+        ptw(c,B["depot"]);k=EV["stamp"];h=t-k;shd(c,540,1290,440,44);crate(c,540,1000,1.12*(1+.05*math.exp(-max(0,h)*10)*(h>0)),0,t,txt_=h>0,peek=1)
+        if -.14<h<=0:q=(h+.14)/.14;c.save();c.translate(540,1000);c.scale(2.2-1.08*q,2.2-1.08*q);txt(c,"THIS SIDE UP",0,44,84,hx("f0634a"));arrow(c,0,-110,1.15);c.restore()
+        krug(c,540,960,h/.32,(1,.9,.7),16,330,440);Lb("ONE SIMPLE RULE",540,330,114,t,SH[9]+.05,CR);return DP(540,1000,600)
     if i==10:
-        pt(c,B["depot"]);a=ez((u-.15)/.55);crate(c,540,930-160*sin(pi*cl((u-.15)/.55)),.85,pi*a,t);worker(c,130,960,1.2,t,0,arm=(120,-70*sin(pi*a)),look=-.8);worker(c,950,960,1.2,t,2,look=.8,mouth="smile");L("NOBODY READS IT",540,330,118,t,SH[10]+.05,RED);return [(540,900,1200,.95)],.52
+        ptw(c,B["depot"]);a0,b0=EV["lift"],EV["flip"];q=cl((t-a0)/(b0-a0));a=sm(q);z=sin(pi*q)**.8 if 0<q<1 else 0;o=.05*math.exp(-max(0,t-b0)*9)*sin((t-b0)*30)*(t>b0);ap_=-.05*sin(pi*cl(u/.16))
+        for x,j,fl,lk in((130,0,1,(-.9,-.6)),(955,2,-1,(.2,-.7))):person(c,(x,1452),.90,RADN[j],t,ex("smile",look=lk,mo=.18) if t<b0+.12 else ex("grin" if j else "smile",look=(.9,-.1)),fl=fl,ra=(204,330-210*z) if q<1 else (150,440-250*sk(t,b0+.10,.2,0,.2)),rh="mah",la=(-60,430),seed=3+j,lean=.06*z-.06*(q<=0)*sin(pi*cl(u/.16)),head=.05*sin(t*8+j))
+        shd(c,540,1300,360-120*z,40);crate(c,540,1070-190*z,.88,pi*a+o+ap_,t,peek=1);prah(c,540,1290,t-b0,320)
+        [txt(c,"~" if m else "o",170+60*m,540-50*((t*1.6+m*.5)%1),1) for m in range(0)];Lb("NOBODY READS IT",540,330,118,t,g(6,"nobody"),RED);return DP(540,1000,680)
     if i==11:
-        pt(c,B["deck"]);k=g(7,"blood");crate(c,540,960,1.18,pi+.015*sin(t*3),t,1,face=dict(look=.3*sin(t*5),mouth="yuck" if t>k else "o",brow=1.3),tint=.3*sm((t-k)/1.2));L("UPSIDE DOWN",540,330,150,t,g(7,"upside"),RED);return [(540,960,900,1.0)],.42
-    if i==12:pt(c,B["deck"]);crate(c,640,850,2.0,pi+.008*sin(t*20),t,1,txt_=0,face=dict(look=0,mouth="flat",brow=1.3),tint=.3);L("NOT A SOUND",540,300,150,t,SH[12]+.05,CR);return [(540,960,900,1.0)],.38
+        ptw(c,B["deck"]);k=EV["blood"];r_=.02*sin(t*1.9);wh=.5+.5*sin(t*7);sx=10*sin(t*1.9);shd(c,540+sx,1300,440,44);crate(c,540+sx,1000,1.18,pi+r_,t,1,F=mixx(ex("shock",look=(.6*sin(t*6),0)),ex("worry",look=(.6*sin(t*5),0),mo=.25,lid=.15),dr(t,k,.3)),tint=.28*sm((t-k)/1.2),ra=(200+20*sin(t*7)*(t<k),150+30*sin(t*9)*(t<k)) if t<k else (206,190),rh="mah" if t<k else "mir",la=(-150,170+30*sin(t*8)) if t<k else (-80,150),lh="mah",kick=wh if t<k else 0,head=.06*sin(t*7)*(t<k))
+        for m in range(5):
+            q=((t-k)*1.2+m/5)%1
+            if t>k:tap(c,[(480+m*44,900+190*q),(480+m*44,926+190*q),(480+m*44,956+190*q)],12*sin(pi*q)+.5,RED,.75,.3,.3)
+        Lb("UPSIDE DOWN",540,330,150,t,EV["upside"],RED);return SE(540,1010,560)
+    if i==12:
+        ptw(c,B["deck"]);k=EV["mute"];x=[z for z in EV["steps"]];F=ex("worry",mo=0,look=(.9*sin((t-SH[12])*2.4),.6))
+        crate(c,400,820,1.95,pi+.006*sin(t*20),t,1,txt_=0,F=F,tint=.26,ra=ap((206,190),(52,102),sk(t,k,.25,.08,.1)),rh="mah")
+        X=1180-1300*sm((t-SH[12]-.1)/(d-.05));bo=abs(sin((X)*.02))*16;c.save();c.translate(X,1270-bo)
+        for lg in(-1,1):s_=70*sin(X*.022)*lg;obj(c,lambda:(path(c,[(-46,-90),(46,-90),(40+s_,560),(-34+s_,560)]),c.close_path()),hx("1e1a30"),hx("100c1c"),4);obj(c,lambda:(path(c,[(-50+s_,540),(60+s_,540),(80+s_,600),(-50+s_,600)]),c.close_path()),hx("16121f"),hx("0c0814"),4)
+        c.restore();Lb("NOT A SOUND",540,300,150,t,k-.3,CR);return LT((.62,.56,.74),[(560,900,600,(.46,.33,.15),0)],.44)
     if i==13:
-        grad(c,[(0,hx("2a1626")),(1,hx("120a14"))]);p=1+.05*max(0,sin(t*7.5));c.save();c.translate(540,880);c.rotate(pi);c.scale(2.6*p,2.6*p);hhead(c,0,0,1,t,skin=hx("8a4c36"),mouth="flat",brow=1.4,eye=.25+.5*(1-u/d));c.restore();return [(540,880,620,1.1)],.18
+        grad(c,[(0,"3a2034"),(1,"160c18")],(-140,-140,1400,2300));b=max(math.exp(-max(0,t-z)*7)*(t>z) for z in EV["beats"])
+        for z in EV["beats"]:
+            h=(t-z)/.7
+            if 0<h<1:c.new_path();E(c,540,900,300+520*h,300+520*h);c.set_source_rgba(.9,.28,.26,.45*(1-h));c.set_line_width(30*(1-h)+2);c.stroke()
+        c.save();c.translate(540,900);c.rotate(pi);p=1+.03*b;c.scale(p,p);person(c,(0,800*2.1),2.1,dict(HENRY,skin=mix(HS,(.70,.22,.18),.24)),t,ex("worry",smile=0,mo=.30-.12*sm(u/d),lid=.15+.55*sm(u/d),look=(0,.2)),seed=2,shad=0,nolegs=1,blink=False,head=.10*sm(u/d));c.restore();f=1-.45*sm(u/d);return LT((.36*f,.30*f,.44*f),[(540,900,560,(.70*f,.50*f,.34*f),0)],.55)
     if i==14:
-        pt(c,B["deck"]);crate(c,690,1010,.78,pi,t,1,txt_=1,face=dict(look=-.6,mouth="yuck",brow=1.2,eye=.5),tint=.3);x=-60+260*sm(u/1.2);y=930;wk=1 if u<1.2 else 0;worker(c,x+190,y,1.05,t,0,look=.7,eye=.5,mouth="yuck",walk=wk);worker(c,x-10,y+30,1.05,t+1,1,look=.8,eye=.5,mouth="o" if t>w(9,"tired") else "flat",walk=wk)
-        L("TWO TIRED MEN",540,330,128,t,g(9,"two"),YL,g(9,"they",1));L("NEED A SEAT",540,330,150,t,g(9,"they",1),OR);return [(540,900,1300,.9)],.5
+        ptw(c,B["deck"]);t1=EV["tired"];sx=4*sin(t*1.9);shd(c,770,1330,300,34);crate(c,770+sx,1130,.80,pi,t,1,F=ex("sad",look=(-.6,0),lid=.5) if t<g(9,"two") else ex("wow",look=(-.9,0)),tint=.26);e=SH[14]+1.25;wk=1-dr(t,e-.15,.2);wp=sk(t,t1,.22,.1,.12);ya=sk(t,EV["seat"]-.05,.3,.1,.12);pt_=sk(t,EV["seat"]+.55,.2,.1,.2)
+        person(c,lambda t:(kf(t,[(SH[14]-.1,-140),(e,400,"out")]),1432),.82,RADN[0],t,ex("sad",look=(.7,.4),lid=.45,mo=.25) if t<EV["seat"]+.5 else ex("smile",look=(.9,.5)),walk=wk*.8,seed=3,lean=.06,la=(-150,440),ra=ap(ap((130,460),(70,30+10*sin(t*9)),wp),(206,330),pt_),rh="mah" if pt_<.5 else "pok",sp=.7);person(c,lambda t:(kf(t,[(SH[14]-.1,-330),(e,170,"out")]),1465),.86,RADN[1],t+1,ex("laugh",lid=.9,smile=-.2) if t1+.3<t<EV["seat"]+.4 else ex("flat",look=(.8,.3),lid=.35),walk=wk*.8,la=ap((-150,450),(-176,70),ya),lh="mah",ra=ap((130,460),(60,90),sk(t,t1+.3,.2,.1,.1)*(1-ya)),rh="mah",seed=6,lean=-.07*ya,sp=.7)
+        Lb("TWO TIRED MEN",540,330,128,t,g(9,"two"),YL,EV["seat"]);Lb("NEED A SEAT",540,330,150,t,EV["seat"],OR);return SE(520,980,700)
     if i in(15,16,22):
-        pt(c,B["deck"]);a=ez((u-.25)/.45) if i==15 else 1;kk=w(10,"sit")-.15;sit_=i>15 or t>kk
-        if i==22:shadow(c,540,1245,420,50,.5);crate(c,540,1000,1.0,0,t)
-        else:crate(c,540,1000-120*sin(pi*cl((u-.25)/.45))*(i==15),1.0,pi+pi*a,t,1,face=dict(look=0,mouth="smile" if i==16 else "o",brow=0 if i==16 else 1.2),tint=.3*(1-sm(u/1.2)) if i==16 else .3)
-        if sit_:
-            q=ez((t-kk)/.2) if i==15 else 1
-            if i<22:c.save();c.rectangle(0,0,W,752);c.clip()
-            for j,x in enumerate((390,690)):worker(c,x,1000-250-150*1.0-60*(1-q)+2*sin(t*2+j),1.0,t+j,j,look=(.6,-.6)[j],eye=.5 if i<22 else 1,mouth="smile")
-            if i<22:c.restore();rr(c,210,748,660,40,4,WD,8)
-        else:worker(c,110,950,1.05,t,0,arm=(120,-40),look=.8);worker(c,970,950,1.05,t,1,look=-.8)
-        if i==16:L("SAVED HIS LIFE",540,300,128,t,g(10,"saves"),GR)
-        elif i==22:L("THESE TWO?",540,300,150,t,SH[22]+.05,YL)
-        return [(540,900,1300,.95)],.55
+        ptw(c,B["deck"]);a0,b0=EV["push"],EV["over"]+.14;v=cl((t-a0)/(b0-a0)) if i==15 else 1;a=v*v*(3-2*v);kk=EV["sit"];shd(c,540,1430,400,36);Y=1170;sq=sk(t,kk+.10,.16,0,.3) if i==15 else 1;dn=7*math.exp(-max(0,t-kk-.12)*8)*(t>kk+.12)
+        bp=t-EV["bump"];jm=(34*abs(sin(bp*11))*math.exp(-bp*5) if bp>0 else 0) if i==22 else 0
+        if i==22:crate(c,540,Y-jm*.35,1.0,.012*sin(bp*30)*math.exp(-max(0,bp)*5)*(bp>0),t,peek=1)
+        else:crate(c,540,Y-130*sin(pi*v)+dn,1.0,pi+pi*a+(.05*sin((t-b0)*26)*math.exp(-max(0,t-b0)*9) if t>b0 else 0),t,1,F=ex("shock",look=(.7*sin(t*9),0)) if t<b0+.25 else ex("wow",look=(.3,-.7)) if i==15 else mixx(ex("calm",lid=.8,mo=.3),ex("grin",look=(.5,-.6)),dr(t,EV["saves"],.2)),tint=.26*(1-sm((t-b0)/2.0)),kick=sin(pi*v),ra=None if i==15 or t<EV["saves"] else ap((206,196),(190,70),sk(t,EV["saves"],.2,.1,.2)),rh="mir" if i==15 or t<EV["saves"] else "mah")
+        prah(c,540,1420,t-b0,350) if i==15 else 0
+        if i>15 or t>kk:
+            q=sq;F2=[ex("smile",lid=.55,look=(.8,0)),ex("smug",look=(.8,0),lid=.3)] if i<22 or bp<0 else [ex("wow",look=(.9,.6)),ex("shock",look=(.9,.6))]
+            for j,x in enumerate((285,805)):
+                k_=dict(ra=(120,130) if j==0 and i==22 and bp<0 else None,rh="drz") if i==22 else {};k_=dict(la=(-190,120),lh="mah",ra=(190,110),rh="mah") if i==22 and bp>0 and j else k_;sitw(c,x,Y-250-90*(1-q)+dn+2*sin(t*2+j)-jm,j,t,F2[j],lean=-.06*(1-q)+(.05*sin(t*1.6+j) if i==16 else 0),**k_)
+        else:
+            pu=sk(t,a0,.18,.14,0);pl=(t-b0)/.1;[person(c,(x+fl*50*pu,1452),.86,RADN[j],t,ex("angry" if v>0 else "smile",look=(.9,0),mo=.1),fl=fl,ra=(150+56*pu,300-110*sin(pi*v)),rh="mah",la=(130+50*pu,360-110*sin(pi*v)),lh="mah",seed=3+j,lean=-.10*sin(pi*cl((t-a0+.14)/.14))*(t<a0)+.12*pu*(1-cl(pl))) for j,x,fl in((0,95,1),(1,990,-1))]
+        if i==16:Lb("SAVED HIS LIFE",540,245,122,t,EV["saves"],GR);[tap(c,[(540+q*90,1010-60*((t*1.1+q*.3)%1)),(546+q*90,980-60*((t*1.1+q*.3)%1)),(540+q*90,950-60*((t*1.1+q*.3)%1))],9,(1,1,1),.0) for q in()]
+        elif i==22:Lb("THESE TWO?",540,356,112,t,SH[22]+.05,YL);pil(c,t,SH[22]+.25,t1=END-.50)
+        return SE(540,1080,620)
     if i in(17,18,19):
-        pt(c,B["office"]);kn=abs(sin(t*9)) if i==17 and t>w(11,"somebody")-.2 else 0;gent(c,170,900,1.1,t,0,arm=(130,20+34*kn),look=.8,mouth="talk" if i==18 else "o" if i==19 else "flat",brow=.8);gent(c,920,900,1.1,t,1,look=-.8,mouth="o" if i==19 else "flat",brow=1);shadow(c,545,1330,360,44,.4);crate(c,545,1110,.84,(.02*sin(t*40) if i==19 and u<.4 else 0),t)
-        L("27 HOURS LATER",540,330,124,t,SH[17]+.05,YL) if i==17 else 0
-        if i==18:bub(c,450,430,720,230,220,690,bk(u/.3),("IS ALL RIGHT","IN THERE?"),88,hx("5a7fc0"))
-        if i==19:bub(c,560,500,820,190,545,880,bk((t-g(11,"all",1))/.3) if t>g(11,"all",1) else 0,("ALL RIGHT, SIR!",),98,hx("ef5b43"))
-        return day
+        ptw(c,B["office"]);kn=EV["knock"];kb=max(math.exp(-abs(t-z)*22) for z in kn);h=t-EV["ans"];jp=70*sin(pi*cl(h/.34)) if h>0 else 0;sc_=h>0
+        person(c,lambda t:(900+40*dr(t,EV["ans"],.3),1452-jp*.8),.88,GOSP[1],t,ex("calm" if i==17 else "wow",look=(.8,.4)) if not sc_ else ex("shock",look=(.8,.4)),fl=-1,ra=None if not sc_ else (190,80),rh="mah",la=None if not sc_ else (-180,140),lh="mah",seed=6,air=jp/110,shad=1456,lean=-.05*sc_);shd(c,548,1420,330,36);crate(c,548,1220-8*kb-(16*abs(sin(h*14))*math.exp(-h*4) if h>0 else 0),.78,.02*sin(t*40)*(0<h<.4),t,peek=1)
+        person(c,lambda t:(196-46*dr(t,EV["ans"],.3),1452-jp),.88,GOSP[0],t,ex("worry",t,i==18,look=(.8,.5)) if not sc_ else ex("shock",look=(.8,.4)),ra=(186,322-70*(1-kb)*(i==17 and kn[0]-.3<t<kn[2]+.2)) if not sc_ else (190,60),rh="drz" if not sc_ else "mah",la=None if not sc_ else (-190,90),lh="mah",seed=5,lean=.09*(not sc_)-.06*sc_,air=jp/90,shad=1456,head=.08*(not sc_))
+        [krug(c,392,1015,(t-z)/.2,YL,8,20,80) for z in kn];Lb("27 HOURS LATER",540,330,124,t,SH[17]+.05,YL,SH[18])
+        if i==18:bubble(c,450,400,720,240,215,620,["IS ALL RIGHT","IN THERE?"],92,hx("4a72b4"),cl(u/.3))
+        if sc_:bubble(c,560,470,820,190,548,1010,["ALL RIGHT, SIR!"],100,RED,cl(h/.3))
+        return SU(548,1080 if i!=18 else 960,640)
     if i in(20,21):
-        pt(c,B["office"]);c.save();c.translate(540,900)
-        for q in range(14):c.rotate(2*pi/14);c.new_path();c.move_to(0,0);c.line_to(-110,-1500);c.line_to(110,-1500);c.close_path();c.set_source_rgba(1,.95,.6,.16);c.fill()
-        c.restore();q=ez(u/.5) if i==20 else 1;gent(c,120,930,1.05,t,0,look=.8,mouth="o",brow=.8);gent(c,980,930,1.05,t,1,look=-.8,mouth="smile")
-        c.save();c.rectangle(0,0,W,1130);c.clip();a=(130,-10+8*sin(t*8)) if t>g(12,"reaches") else None;henry(c,520,930+300*(1-q),1.35,t,arm=a,look=.3,mouth="talk" if i==21 else "smile");c.restore();rr(c,250,1090,580,44,4,WD2,9);crate(c,540,1290,.86,0,t) if 0 else None
-        c.save();c.rectangle(0,1105,W,900);c.clip();crate(c,540,1180,.82,0,t);c.restore();rr(c,240,1090,600,36,4,WD,9)
-        if i==20:L("FREE!",540,300,230,t,SH[20]+.25,YL)
-        else:bub(c,540,350,880,250,560,650,bk(u/.3),("HOW DO YOU DO,","GENTLEMEN?"),94,hx("ef5b43"))
-        return day
-if __name__=="__main__":main(scene,SH)
+        ptw(c,B["office"]);c.save();c.translate(540,800);c.rotate(t*.08);k=EV["stand"];q=sk(t,k,.30,.12,.16);kr=EV["reach"];rq=sk(t,kr,.24,.12,.16);hs=EV["shake"];sh=26*sin((t-hs)*15)*(t>hs)*math.exp(-max(0,t-hs-.8)*2)
+        [(c.rotate(2*pi/14),fillp(c,[(0,0),(-110,-1500),(110,-1500)],(1,.96,.66),.20*cl(q))) for _ in range(14)];c.restore()
+        gr=sk(t,hs-.3,.22,.1,.1);person(c,(150,1452),.84,GOSP[0],t,ex("shock" if t<kr else "wow",look=(.9,-.3)),la=(-180,150),lh="mah",ra=(180,140),rh="mah",seed=5,lean=-.05);person(c,(950-24*gr,1452),.84,GOSP[1],t,ex("wow",look=(.9,-.2)) if t<kr+.2 else ex("grin",look=(.9,-.2)),fl=-1,ra=ap((130,460),(212,150+sh),gr),rh="mah" if t<hs else "drz",seed=6,lean=.05*gr)
+        c.save();c.rectangle(-100,-100,1300,1140);c.clip();person(c,(540,1370+420*(1-q)),.96,HENRY,t,ex("smile",look=(.5,0)) if t<k+.2 else ex("grin",t,i==21,look=(.7,0)),ra=ap((140,420),(214,302+sh),rq),rh="mah" if t<hs else "drz",la=(-140,430),seed=2,shad=0,nolegs=1,lean=.04*rq);c.restore();shd(c,540,1440,330,34);crate(c,540,1235,.80,.02*sin((t-k)*30)*math.exp(-max(0,t-k)*6)*(t>k),t);obj(c,lambda:c.rectangle(268,1018,544,34),WD,WL,5,lambda:wood(c,268,1018,544,34,WD,0,3))
+        h=t-k-.05
+        if h<0:c.save();c.translate(540,1012);obj(c,lambda:c.rectangle(-280,-20,560,40),WD,WL,5,lambda:wood(c,-280,-20,560,40,WD,0,3));c.restore()
+        elif h<1:c.save();c.translate(540-560*h,1000-1500*h+2100*h*h);c.rotate(-7*h);obj(c,lambda:c.rectangle(-280,-20,560,40),WD,WL,5,lambda:wood(c,-280,-20,560,40,WD,0,3));c.restore()
+        if h>0:prah(c,540,1015,h,290,120)
+        if i==20:Lb("FREE!",540,310,210,t,k+.12,YL)
+        else:bubble(c,540,285,880,210,560,470,["HOW DO YOU DO,","GENTLEMEN?"],84,RED,cl(u/.3))
+        return SU(560,840,640)
+if __name__=="__main__":
+    json.dump(EV,open("ev.json","w"));go(scene,SH,cam)

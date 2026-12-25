@@ -40,7 +40,7 @@ def rukav(c,sd_,S,El,Wr,col,kind=None,sk=None,cuff=None,rot=None,fl=None,w0=68,w
     if kind:hx_,hy=Wr[0]+cos(an_)*12,Wr[1]+sin(an_)*12;ruka(c,hx_,hy,an_-pi/2 if rot is None else rot,kind,sk,1.0,fl or -sd_)
     if cuff and kind:
         a=an_;c.save();c.translate(*Wr);c.rotate(a);obj(c,lambda:c.rectangle(-8,-w1/2+4,20,w1-8),cuff,lin(cuff),L*.8);c.restore()
-    out,inn=(U,V) if (U[8][0]-V[8][0])*sd_>0 else (V,U)
+    out,inn=(U,V) if (U[5][0]-V[5][0])*sd_-.9*(U[5][1]-V[5][1])>0 else (V,U)
     def cl_(X):
         o=[X[0]];g0=[]
         for i in range(1,len(X)):
@@ -57,7 +57,7 @@ def rukav(c,sd_,S,El,Wr,col,kind=None,sk=None,cuff=None,rot=None,fl=None,w0=68,w
     for i0,i1,m_ in((12,10,.35),(14,15,.15)):nabor(c,[inn[i0],(inn[(i0+i1)//2][0]*.62+Q[(i0+i1)//2][0]*.38,inn[(i0+i1)//2][1]*.62+Q[(i0+i1)//2][1]*.38),(Q[i1][0]*(1-m_)+out[i1][0]*m_,Q[i1][1]*(1-m_)+out[i1][1]*m_)],10,col)
     if kind:[(c.new_path(),E(c,Q[24-2*q][0]*.45+out[24-2*q][0]*.55,Q[24-2*q][1]*.45+out[24-2*q][1]*.55,3.6,3.6),c.set_source_rgb(*btn),c.fill()) for q in range(3)]
     e=Q[13];0 and [line(c,[(e[0]+(inn[13][0]-e[0])*.95,e[1]+(inn[13][1]-e[1])*.95+k*13-6),(e[0]+(inn[13][0]-e[0])*.4,e[1]+(inn[13][1]-e[1])*.4+k*8),(e[0]+(out[13][0]-e[0])*.15,e[1]+(out[13][1]-e[1])*.15+k*12)],L*.7,shc(col,.62)) for k in(0,)];c.restore()
-    c.new_path();a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);st=-pi/2-.1*sd_;(c.arc if sd_>0 else c.arc_negative)(S[0],S[1],w0/2,st,a0);[c.line_to(*q) for q in out];c.line_to(*inn[-1]);[c.line_to(*q) for q in inn[::-1][:-(6 if not behind else 2)]];c.set_source_rgb(*ln);c.set_line_width(L);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND);c.stroke()
+    c.new_path();a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);st=-pi/2-.1*sd_;(c.arc if sd_>0 else c.arc_negative)(S[0],S[1],w0/2,st,a0) if ((a0-st)*sd_)%(2*pi)<4.4 else None;[c.line_to(*q) for q in out];c.line_to(*inn[-1]);[c.line_to(*q) for q in inn[::-1][:-(6 if not behind else 2)]];c.set_source_rgb(*ln);c.set_line_width(L);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND);c.stroke()
 # poses, body units; each side: elbow, wrist, hand
 POZ=dict(mirno=(((-146,344),(-134,452),"mir"),((146,344),(136,452),"mir")),dzep=(((-164,336),(-96,424),None),((164,336),(98,424),None)),
  mase=(((-164,336),(-96,424),None),((186,300),(206,168),"mah")),drzi=(((-164,336),(-96,424),None),((164,344),(214,266),"drz")),pokaz=(((-146,344),(-134,452),"mir"),((178,300),(268,232),"pok")),slezi=(((-200,284),(-214,196),"mah"),((200,284),(218,196),"mah")))
@@ -97,7 +97,7 @@ def sako(c,P,a=0):
     else:
         obj(c,lambda:(path(c,[(-46,130),(-34,156,0,172,18,174),(40,170,60,154,66,130),(58,122),(40,146,-16,146,-38,122)]),c.close_path()),lic(col,.16),ln,L*.9);line(c,[(18,176),(20,300),(18+a,hem+4)],L*.85,ln);[obj(c,lambda:E(c,32,204+q*50,6.4,6.4),hx("e9c863"),hx("4a3010"),L*.6) for q in(0,1,2,3,5)]
         for d in(-1,1):obj(c,lambda:(path(c,[(18+d*60-26,256),(18+d*60+26,256),(18+d*60+25,300),(18+d*60,304),(18+d*60-25,300)]),c.close_path()),lic(col,.08),ln,L*.7);obj(c,lambda:(path(c,[(18+d*60-28,250),(18+d*60+28,250),(18+d*60+26,268),(18+d*60,278),(18+d*60-26,268)]),c.close_path()),lic(col,.18),ln,L*.7)
-        bt=hx("5a3a26");[obj(c,lambda:c.rectangle(24+q*10.5,224,10.5,14),hx(("c0392f","4a7ab0","e0b850","5a8a50")[q]),lin(col),L*.5) for q in range(4)];obj(c,lambda:(path(c,[(-84,168),(-66,164),(98,392),(80,398)]),c.close_path()),bt,lin(bt),L*.8,lambda:crta(c,[(-72,170),(86,392)],1.6,lic(bt,.6),.6));obj(c,lambda:(path(c,[(-104*W_,384),(-50,398,50,398,108*W_,382),(110*W_,410),(50,426,-50,426,-105*W_,412)]),c.close_path()),bt,lin(bt),L*.85,lambda:soft(c,-90,400,50,30,shc(bt,.6),.8));obj(c,lambda:c.rectangle(4,388,32,34),hx("dcaa48"),hx("4a3010"),L*.7)
+        bt=hx("5a3a26");[obj(c,lambda:c.rectangle(24+q*10.5,224,10.5,14),hx(("c0392f","4a7ab0","e0b850","5a8a50")[q]),lin(col),L*.5) for q in range(4)];P.get("rem",1) and obj(c,lambda:(path(c,[(-84,168),(-66,164),(98,392),(80,398)]),c.close_path()),bt,lin(bt),L*.8,lambda:crta(c,[(-72,170),(86,392)],1.6,lic(bt,.6),.6));obj(c,lambda:(path(c,[(-104*W_,384),(-50,398,50,398,108*W_,382),(110*W_,410),(50,426,-50,426,-105*W_,412)]),c.close_path()),bt,lin(bt),L*.85,lambda:soft(c,-90,400,50,30,shc(bt,.6),.8));obj(c,lambda:c.rectangle(4,388,32,34),hx("dcaa48"),hx("4a3010"),L*.7)
 def detalj(c,P,F):
     """small things that make a face: ear, hat shadow, jaw, lower lip"""
     sk=P["skin"];l2=dkn(mix(sk,(.6,.3,.2),.4),.45);w=P.get("w",1)

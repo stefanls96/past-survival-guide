@@ -34,8 +34,17 @@ About 1 minute for the picture on 2 CPU cores. `voice` downloads the speech mode
 | `render.py` | Scenes, light and captions. `python3 render.py s 3 10 20` draws test stills at those seconds |
 | `film.py` | Shared characters and shapes |
 
-The newer videos (`christmas-banned`, `roman-toilet`, `fake-spies`, `man-in-a-box`, `island-warship`) share `code/eng.py` and `code/film.py`. Build them the same way, for example `./code/roman-toilet/build.sh`.
+The five newer videos (`christmas-banned`, `roman-toilet`, `fake-spies`, `man-in-a-box`, `island-warship`) use the new drawing style and share `code/lik/`. Build them the same way, for example `./code/roman-toilet/build.sh`. About 2.5 minutes each on 2 CPU cores.
 
-For a new video, copy the newest folder, then change the lines in `vo.py`, the matching `TXT`, `SH` and `scene()` in `render.py`, and the effect times in `mus.py`. If the narration is remade, check that the word list in `vo.json` still matches `TXT`.
+| File in `code/lik/` | What it does |
+|---|---|
+| `lik3.py`, `telo2.py` | The approved 2D characters: `person()`, arms, hands, legs, clothes that settle late, steps, camera, light (`foc`), dust, the "Follow for more true stories" label (`pil`) |
+| `glumci.py`, `town.py` | The cast and their clothes |
+| `rprops.py`, `sprops.py`, `props.py`, `xprops.py` | Objects and backgrounds |
+| `zvuk.py`, `ljudi.npz` | Sound effects and crowd voices |
+
+Each video folder also has `PLAN.md` (what moves, where the light is, camera and sound for every shot) and `zvuci.py` (its sound effects). `render.py` writes the times of all events to `ev.json`, so picture and sound always match.
+
+For a new video, copy the newest folder, write `PLAN.md` first, then change the lines in `vo.py`, the matching `TXT`, `SH`, `EV`, `cam()` and `scene()` in `render.py`, and the effects in `zvuci.py`. If the narration is remade, check that the word list in `vo.json` still matches `TXT`.
 
 Rules: the first frame is never black, captions always say the voice is AI, and every fact needs a source.

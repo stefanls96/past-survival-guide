@@ -22,6 +22,7 @@ def tap(c,P,w,col,a=1,e0=0,e1=0):
         p,q=Q[max(0,i-1)],Q[min(m,i+1)];dx,dy=q[0]-p[0],q[1]-p[1];l=math.hypot(dx,dy) or 1;u=i/m;k=w/2*max(sin(pi*u)**.65,e0*(1-u)**.5,e1*u**.5);U.append((x-dy/l*k,y+dx/l*k));V.append((x+dy/l*k,y-dx/l*k))
     c.new_path();[c.line_to(*p) for p in U+V[::-1]];c.close_path();c.set_source_rgba(*col,a);c.fill()
 def soft(c,x,y,rx,ry,col,a):
+    if rx<.02 or ry<.02:return
     c.save();c.translate(x,y);c.scale(rx,ry);g=C.RadialGradient(0,0,0,0,0,1);g.add_color_stop_rgba(0,*col,a);g.add_color_stop_rgba(.5,*col,a*.55);g.add_color_stop_rgba(1,*col,0);c.set_source(g);c.arc(0,0,1,0,2*pi);c.fill();c.restore()
 def lock(c,x0,y0,cx,cy,x1,y1,w):     # one strand of hair, wide at the root, pointed at the tip
     dx,dy=cx-x0,cy-y0;l=math.hypot(dx,dy) or 1;nx,ny=-dy/l*w/2,dx/l*w/2;c.move_to(x0+nx,y0+ny);c.curve_to(cx+nx*1.05,cy+ny*1.05,(cx+x1)/2+nx*.7,(cy+y1)/2+ny*.7,x1,y1);c.curve_to((cx+x1)/2-nx*.5,(cy+y1)/2-ny*.5,cx-nx*.95,cy-ny*.95,x0-nx,y0-ny);c.close_path()

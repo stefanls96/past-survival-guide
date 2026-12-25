@@ -1,6 +1,6 @@
 from lik import *
 def rays(c,a,b,y,t):
-    grad(c,[(0,a),(1,b)],(-60,-60,1200,2040));c.save();c.translate(540,y);c.rotate(t*.10)
+    grad(c,[(0,a),(1,b)],(-120,-160,1320,2240));c.save();c.translate(540,y);c.rotate(t*.10)
     for q in range(14):c.rotate(2*pi/14);fillp(c,[(0,0),(-120,-1500),(120,-1500)],(1,.82,.45),.11)
     c.restore();soft(c,540,y,620,620,(1,.84,.5),.35)
 def desk(c,y):
