@@ -2,16 +2,24 @@
 
 The only source for posting. Claude chat keeps it up to date. Claude Duet reads it, shows Stefan the schedule and schedules only after he approves. All times are Europe/Belgrade.
 
-Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again. `HOLD` = do not schedule yet.
+Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again. `HOLD` = do not schedule yet. `REPLACE` = scheduled, but the video inside the post has to be changed, see below.
 
-New drawings (Dec 25, 2026): items 2 to 6 were redrawn in a new style, with the same names, words and sound. They are not in this repo yet; Stefan is reviewing them. Until he approves, the old files stay here, items 2 and 3 stay scheduled as they are, and items 4 to 6 are on HOLD. After approval this file will say which files were replaced.
+## For Duet: replace the video in posts that are already scheduled
+
+`REPLACE` = the post is already scheduled with an old video. Change only the video file inside the existing post, on all four networks. Do not create new posts (the free Metricool limit for December is used up), and keep the same day, time, titles, descriptions, hashtags and first comment. Then open each post and check that it holds the new video, by its length and first picture.
+
+| # | File | Goes out | New file | How to tell it is the new one | Stefan approved | Done by Duet |
+|---|---|---|---|---|---|---|
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | no |
+
+Items 3 to 6 are being remade in the same style. This table and the one below will say when each is ready. If a new version is not listed here before its time, the old one goes out as scheduled.
 
 Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28).
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | REPLACE in Metricool |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD |
@@ -128,7 +136,7 @@ Narrated with an AI voice.
 
 ## 2. The Year Christmas Was Banned
 
-- File: `christmas-banned.mp4` (41 s, vertical 1080x1920, 23 MB)
+- File: `christmas-banned.mp4` (41 s, vertical 1080x1920, 42 MB)
 - Day: Friday, December 25, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
