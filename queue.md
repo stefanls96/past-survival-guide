@@ -6,7 +6,7 @@ Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDU
 
 ## For Duet: replace the video in posts that are already scheduled
 
-`REPLACE` = the post is already scheduled with an old video. Change only the video file inside the existing post, on all four networks. Do not create new posts (the free Metricool limit for December is used up), and keep the same day, time, titles, descriptions, hashtags and first comment. Then open each post and check that it holds the new video, by its length and first picture.
+`REPLACE` = the post is already scheduled with an old video. Change only the video file inside the existing post, on all four networks. Do not create new posts, and keep the same day, time, titles, descriptions, hashtags and first comment. Then open each post and check that it holds the new video, by its length and first picture.
 
 Both changes below are done: all eight posts hold the new videos. Nothing is left to replace.
 
@@ -17,7 +17,7 @@ Both changes below are done: all eight posts hold the new videos. Nothing is lef
 
 When the change is checked on all four networks, Duet tells Stefan, and Claude chat updates the last column. If that is not done before the time of the post, the old video goes out.
 
-Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. The free Metricool limit for December (20 posts) is used up after item 3.
+Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. Metricool limit: the app showed 8 free posts left on Dec 26 at 16:44, before item 3 went out. Always go by the number in the app, not by a count made here.
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
