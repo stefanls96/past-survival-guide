@@ -17,16 +17,16 @@ Both changes below are done: all eight posts hold the new videos. Nothing is lef
 
 When the change is checked on all four networks, Duet tells Stefan, and Claude chat updates the last column. If that is not done before the time of the post, the old video goes out.
 
-Items 4, 5 and 6 go out through Buffer, after Stefan has paid for it (by Dec 28). They are finished in the same new style and are not scheduled anywhere yet: create them as new posts, one per network. Stefan approved all three videos on Dec 25. Duet still shows him the schedule before scheduling.
+Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. The free Metricool limit for December (20 posts) is used up after item 3.
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
-| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
+| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
+| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -67,6 +67,37 @@ Rules for videos from Jan 7 on:
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
 - Things in the hands are drawn in front of the arm and the palm. Only the fingers go over a handle, and only the thumb over a flat or big thing (`ravno()` in `code/lik/lik3.py`).
+
+### Learned until Dec 26 (use for reworking items 4-6 and for everything after)
+
+What our own numbers say (early, few videos):
+
+- The first 3 seconds work: about 72-77% stay on Instagram. People leave later: on TikTok after 10-11 seconds on average.
+- "2 AM: A or B?" did best on Instagram: most views and likes, 31 s average watch time. The viewer is the main character and has to choose.
+- New and old drawing style: no clear winner yet. Compare all videos at the same age, 48 hours after posting.
+
+Shorts:
+
+- First seconds: the most unbelievable fact, the same one the title and cover promise.
+- A new question or surprise at about second 8, before people usually leave. Then a turn in the middle that changes the story.
+- Try some shorter ones, 25-30 seconds, and some where the viewer chooses.
+
+Long videos:
+
+- Strongest fact in the first 5 seconds, a concrete detail or number by second 20, a new question around second 40, a big turn in the middle.
+- A new reason to stay every 60-90 seconds.
+- The picture changes every 3-5 seconds in the first minute, later every 5-8.
+- Thumbnail: 4 words at most, one clear emotion.
+
+Titles and topics:
+
+- Claude writes 10 titles, Stefan chooses.
+- Topics: look at 5 similar history channels and find videos with at least 3 times their usual views. Take the topic, never the words or pictures, and find our own angle.
+
+Against losing monetization (YouTube "inauthentic content" rule):
+
+- Titles must not all follow one formula, and every story needs a different structure, not only a different subject.
+- Keep the text, sources and code of every video as proof that the work is ours.
 
 ---
 
