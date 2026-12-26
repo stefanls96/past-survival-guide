@@ -2,24 +2,47 @@
 
 The only source for posting. Claude chat keeps it up to date. Claude Duet reads it, shows Stefan the schedule and schedules only after he approves. All times are Europe/Belgrade.
 
-Status: `READY` = the video is finished and waits for Stefan's approval. `SCHEDULED` = already waiting in the tool named, do not schedule again. `PUBLISHED` = already live, do not post again. `HOLD` = do not schedule yet. `REPLACE` = scheduled, but the video inside the post has to be changed, see below.
+Status: `READY` = the video is finished and Stefan approved it; show him the schedule, then schedule it. `SCHEDULED` = already waiting in Metricool, do not schedule again. `PUBLISHED` = already live, do not post again. `HOLD` = do not schedule yet.
 
-## For Duet: replace the video in posts that are already scheduled
+## For Duet: how to work from Dec 26, 2026
 
-`REPLACE` = the post is already scheduled with an old video. Change only the video file inside the existing post, on all four networks. Do not create new posts, and keep the same day, time, titles, descriptions, hashtags and first comment. Then open each post and check that it holds the new video, by its length and first picture.
+This replaces everything older, including "items 4-6 go through Buffer".
 
-Both changes below are done: all eight posts hold the new videos. Nothing is left to replace.
+**Now**
 
-| # | File | Goes out | New file | How to tell it is the new one | Stefan approved | Done by Duet |
-|---|---|---|---|---|---|---|
-| 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/e61a0629697f806ade43bad18a1aadc99f77a340/christmas-banned.mp4), 41,718,523 bytes, 41 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | yes, checked Dec 25 |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | [download](https://raw.githubusercontent.com/stefanls96/past-survival-guide/c22c15df70b20d252170c0679aaa6632b9dcc44e/roman-toilet.mp4), 29,165,018 bytes, 43 s | "Follow for more true stories" is on screen for the last 4 seconds | yes, Dec 25 | yes, checked Dec 25 |
+1. Tonight's Roman toilet (item 3) is ready. Do not change or reschedule it. It is one Metricool post for all four networks, uuid `-8541037061842645449`, Dec 26, 20:30.
+2. Three older Roman toilet posts (Instagram only, TikTok only, Facebook only) are drafts. They are not waiting to go out and are not an error. Never turn them on, or the video goes out twice. Stefan may delete them.
+3. After 20:30 check that post and tell Stefan which networks are published, with links. Do not say that the next videos wait for Buffer.
+4. Ask Stefan which number the Metricool app shows in "You have X posts left this month". It was 8 before tonight's post. 7 = one post for four networks counts as one. 4 or less = every network counts. Still 8 = the counter is late, ask again on Dec 27.
+5. Items 4, 5 and 6 are on `HOLD`. Stefan wants them reworked first. Do not schedule the files that are in the repo now. Wait until the status here says `READY`.
 
-When the change is checked on all four networks, Duet tells Stefan, and Claude chat updates the last column. If that is not done before the time of the post, the old video goes out.
+**Every video from now on**
 
-Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. Metricool limit: the app showed 8 free posts left on Dec 26 at 16:44, before item 3 went out. Always go by the number in the app, not by a count made here.
+1. Use Metricool, not Buffer. Nothing is paid for now. If the test in point 4 shows that every network counts, stop and ask Stefan before scheduling more.
+2. Make ONE post with all networks of that item selected, never one post per network.
+3. The description, hashtags and first comment are the same on all networks.
+4. Set per network inside that one post:
+   - YouTube: type Short (or video for a long one), title, public, category Education, not made for kids.
+   - Instagram: Reel, also shown in feed, AI label on.
+   - TikTok: title, public, AI label on.
+   - Facebook: Reel, title.
+5. Set the cover frame from the item. Do not trim any video.
+6. No "Narrated with an AI voice." in any text.
+7. Show Stefan the schedule and wait for his yes. Then schedule, open the post again and check day, time, networks, video length, titles and AI labels.
+8. When a video goes out, tell Stefan without being asked.
+9. Before a post, look at how many posts are left this month. Tell Stefan early if the plan needs more than there are. January needs about 21 and the free plan has 20.
 
-One post per video (Stefan, Dec 26, from item 3 on): each video goes out as ONE Metricool post with all its networks selected, not one post per network, to save the free monthly posts. The description, hashtags and first comment are the same everywhere. Titles (YouTube, TikTok, Facebook) and the AI label (TikTok, Instagram) are still set per network inside that post. This saves posts only if Metricool counts such a post as one; the number in the app on the evening of Dec 27 shows it (it was 8 before item 3; 7 left = counts as one, 4 or fewer left = counts per network). Until then nothing is paid and nothing new is scheduled. The separate texts below for items 4-6 will be replaced by one shared text when the videos are reworked.
+**Who does what**
+
+- Claude chat makes the videos and texts and keeps this file up to date. It does not schedule.
+- Duet schedules, checks, reports and follows the numbers.
+- Stefan approves the text, the video and the schedule.
+
+**Numbers to collect for Claude chat**
+
+On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for every published video and every network: views, likes, comments, average watch time and, on Instagram, how many stay past 3 seconds. YouTube numbers in Metricool may still be empty; then say so and do not guess. Give the numbers to Stefan so he can pass them on. The rework of items 4-6 is based on them.
+
+## Queue
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
