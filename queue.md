@@ -19,13 +19,13 @@ When the change is checked on all four networks, Duet tells Stefan, and Claude c
 
 Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. Metricool limit: the app showed 8 free posts left on Dec 26 at 16:44, before item 3 went out. Always go by the number in the app, not by a count made here.
 
-One post per video (Stefan, Dec 26, from item 4 on): each video goes out as ONE Metricool post with all its networks selected, not one post per network, to save the free monthly posts. The description, hashtags and first comment are the same everywhere. Titles (YouTube, TikTok, Facebook) and the AI label (TikTok, Instagram) are still set per network inside that post. This saves posts only if Metricool counts such a post as one; the number in the app on the evening of Dec 27 shows it (4 left = counts as one, 0 left = counts per network). Until then nothing is paid and nothing new is scheduled. The separate texts below for items 4-6 will be replaced by one shared text when the videos are reworked.
+One post per video (Stefan, Dec 26, from item 3 on): each video goes out as ONE Metricool post with all its networks selected, not one post per network, to save the free monthly posts. The description, hashtags and first comment are the same everywhere. Titles (YouTube, TikTok, Facebook) and the AI label (TikTok, Instagram) are still set per network inside that post. This saves posts only if Metricool counts such a post as one; the number in the app on the evening of Dec 27 shows it (it was 8 before item 3; 7 left = counts as one, 4 or fewer left = counts per network). Until then nothing is paid and nothing new is scheduled. The separate texts below for items 4-6 will be replaced by one shared text when the videos are reworked.
 
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool as one post for all four networks |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
 | 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
@@ -264,6 +264,7 @@ Narrated with an AI voice.
 - Networks: YouTube, Instagram, TikTok, Facebook
 - Story: single video, no other parts
 - Cover: frame at 3500 ms
+- Changed Dec 26, 16:48, on Stefan's request: one Metricool post for all four networks, with the Instagram description and hashtags below on all of them, and the YouTube first comment. The three older separate posts (Instagram, TikTok, Facebook) are only drafts now. Never turn them on, or the video goes out twice.
 
 ### YouTube
 
