@@ -19,6 +19,8 @@ When the change is checked on all four networks, Duet tells Stefan, and Claude c
 
 Items 4, 5 and 6 are on HOLD (Stefan, Dec 26): all three will be reworked with everything learned until then. Do not schedule the files that are in the repo now. The days stay as planned for the moment. When a new version is finished and Stefan has approved it, Claude chat replaces the file and changes the status to READY. Texts, length and cover may change too, so read the item again then. The posting tool (Buffer or Metricool) is not decided yet: Stefan is choosing which one to pay for. Metricool limit: the app showed 8 free posts left on Dec 26 at 16:44, before item 3 went out. Always go by the number in the app, not by a count made here.
 
+One post per video (Stefan, Dec 26, from item 4 on): each video goes out as ONE Metricool post with all its networks selected, not one post per network, to save the free monthly posts. The description, hashtags and first comment are the same everywhere. Titles (YouTube, TikTok, Facebook) and the AI label (TikTok, Instagram) are still set per network inside that post. This saves posts only if Metricool counts such a post as one; the number in the app on the evening of Dec 27 shows it (4 left = counts as one, 0 left = counts per network). Until then nothing is paid and nothing new is scheduled. The separate texts below for items 4-6 will be replaced by one shared text when the videos are reworked.
+
 | # | File | Day | Networks | Story | Status |
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
