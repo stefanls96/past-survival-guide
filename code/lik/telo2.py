@@ -68,7 +68,8 @@ def rukav(c,sd_,S,El,Wr,col,kind=None,sk=None,cuff=None,rot=None,fl=None,w0=68,w
         m=(min(g0)+max(g0))//2;p=((X[min(g0)-1][0]+X[min(26,max(g0)+1)][0])/2,(X[min(g0)-1][1]+X[min(26,max(g0)+1)][1])/2);n0=min(g0)-3;n1=max(g0)+3;return X[:n0]+[p]*(n1-n0)+X[n1:]
     out,inn=cl_(out),cl_(inn)
     def shp():
-        a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);a1=math.atan2(inn[0][1]-S[1],inn[0][0]-S[0]);c.move_to(*out[0]);[c.line_to(*q) for q in out[1:]];c.line_to(*inn[-1]);[c.line_to(*q) for q in inn[::-1]];(c.arc if sd_>0 else c.arc_negative)(S[0],S[1],w0/2,a1,a0);c.close_path()
+        a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);a1=math.atan2(inn[0][1]-S[1],inn[0][0]-S[0]);c.move_to(*out[0]);[c.line_to(*q) for q in out[1:]];c.line_to(*inn[-1]);[c.line_to(*q) for q in inn[::-1]];op=math.atan2(S[1]-Q[2][1],S[0]-Q[2][0]);(c.arc if (op-a1)%(2*pi)<(a0-a1)%(2*pi) else c.arc_negative)(S[0],S[1],w0/2,a1,a0)   # the round end always goes INTO the body, never bites a hole in the shoulder
+        c.close_path()
     c.new_path();shp();c.set_source_rgb(*col);c.fill();c.save();c.new_path();shp();c.clip()
     dl=V if V[13][0]<U[13][0] else U;0;soft(c,Q[13][0],Q[13][1],16,20,dk,.35);lg=U if dl is V else V;[soft(c,lg[i][0]-6,lg[i][1],12,26,lic(col,.5),.28) for i in range(3,26,4)]
     if stripe:[crta(c,[(Q[i][0]+(U[i][0]-Q[i][0])*k,Q[i][1]+(U[i][1]-Q[i][1])*k) for i in range(27)],1.6,lic(col,.75),.5) for k in(-.8,-.4,0,.4,.8)]

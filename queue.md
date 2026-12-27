@@ -524,7 +524,7 @@ Like, share and subscribe for more.
 
 ## 8. CLIP: twelve Vikings, one bowl
 
-- File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 33 MB, seamless loop: do not trim)
+- File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 32510034 bytes, FIXED drawing Dec 27, 13:10, do not use an older download; seamless loop: do not trim)
 - Status: READY. Made on Dec 27 at Stefan's request, he forwards it to Duet after watching it
 - Day: Sunday, December 27, 2026, 20:30, after the long video
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post

@@ -74,6 +74,17 @@ def kamila(c,x,y,s,t,fl=1,hod=0,tovar=1):
     c.new_path();E(c,356,-450,7,8);c.set_source_rgb(*ln);c.fill();tap(c,[(342,-464),(356,-468),(372,-462)],5,ln,1,1,1);tap(c,[(392,-424+n_*.3),(408,-420),(422,-428)],4,ln,1,1,1);c.new_path();E(c,414,-444,4,3);c.set_source_rgb(*ln);c.fill()
     if tovar:obj(c,lambda:(path(c,[(-56,-366),(6,-360),(40,-240),(-90,-240)]),c.close_path()),hx("b83a32"),ln,5,lambda:(tap(c,[(-90,-262),(0,-262),(60,-262)],10,hx("e8c050"),1,1,1),soft(c,-70,-250,50,50,hx("6a1a1c"),.7)))
     c.restore()
+def jahanje(c,x,y,s,who,t,F=None,fl=1,seed=1):
+    """a man on a camel, between the humps: camel, rider, blanket over the cut, a leg on this side, reins. y = ground"""
+    c.save();c.translate(x,y);c.scale(fl*s,s);b_=7*abs(sin(t*6));c.translate(0,-b_);kamila(c,0,b_,1.0,t,1,1,0);X=-20;k=.60;HY=-352                      # HY = the seat
+    ob=who["mantle"] if who.get("mantle") else who["col"];ln=lin(ob);W2=who.get("fat",1);bl=hx("b83a32")
+    c.save();c.rectangle(-600,-1400,1200,1400+HY+34);c.clip();person(c,(X,HY+34+800*k-455*k),k,who,t,F or ex("calm",look=(.8,0)),shad=0,nolegs=1,seed=seed,lean=.03*sin(t*6),**({} if who.get("mantle") else dict(la=(20,392),ra=(150,372),lh="mah",rh="drz")));c.restore()
+    obj(c,lambda:(path(c,[(X-104,HY+26),(X-60,HY+4,X+60,HY+4,X+104,HY+26),(X+112,HY+80,X+110,HY+150,X+104,HY+196),(X+40,HY+210,X-40,HY+210,X-104,HY+196),(X-110,HY+150,X-112,HY+80,X-104,HY+26)]),c.close_path()),bl,hx("4a1418"),6,lambda:([tap(c,[(X-106,HY+q),(X,HY+q+10),(X+106,HY+q)],10,hx("e8c050"),1,1,1) for q in(166,)],soft(c,X-90,HY+120,40,90,hx("6a1a1c"),.6)))
+    leg=who.get("leg",hx("d8cbb0"));Kx,Ky=X+74,HY+92;Ax,Ay=X+52+5*sin(t*6),HY+226
+    limb(c,[(Kx,Ky),(Kx+2,HY+160),(Ax,Ay)],50,leg,lin(leg),shc(leg,.5),36)
+    bt=who.get("boot",hx("6a4228"));obj(c,lambda:(path(c,[(Ax-24,Ay-22),(Ax-28,Ay+10,Ax-28,Ay+24,Ax-22,Ay+32),(Ax+50,Ay+32),(Ax+66,Ay+30,Ax+62,Ay+12,Ax+46,Ay+8),(Ax+26,Ay+4,Ax+24,Ay-8,Ax+24,Ay-22)]),c.close_path()),bt,lin(bt),6,lambda:soft(c,Ax-16,Ay+24,40,10,shc(bt,.6),.8))
+    w_=62*(.7+.3*W2);obj(c,lambda:(path(c,[(X-w_-34,HY+22),(X-40,HY-26,X+30,HY-30,X+w_+10,HY-14),(X+w_+58,HY+6,X+w_+62,HY+70,X+w_+42,HY+122),(X+w_+10,HY+136,X+w_-24,HY+130,X+w_-40,HY+116),(X+10,HY+84,X-w_-30,HY+84,X-w_-34,HY+22)]),c.close_path()),ob,ln,6,lambda:(soft(c,X-30,HY+76,90,26,shc(ob,.55),.8),[tap(c,[(X+q,HY+2),(X+q+24,HY+50),(X+q+18,HY+110)],5,shc(ob,.55),.7,1,.6) for q in(6,40)]))
+    c.restore()
 def kovceg(c,x,y,s,otv=0,puno=1,t=0):
     c.save();c.translate(x,y);c.scale(s,s);w=hx("8a5430");ln=hx("2e1c12");g_=hx("d8a840")
     if otv>0:

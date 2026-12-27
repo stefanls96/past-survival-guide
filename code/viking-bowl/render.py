@@ -43,12 +43,12 @@ def _(c,t,u,d):B(c,"vt");G_(c,960,560,1.62);umiva(c,900,t,0,u,0);zdela(c,1010,80
 @sh(T(1,"then"),(1.04,1.07,540,900))
 def _(c,t,u,d):B(c,"vt");G_(c,960,560,1.62);umiva(c,900,t,0,u,1);zdela(c,1010,800,1.3,t,.4);kapi(c,960,420,u%.3,10,hx("a8dcea"),500*(-1)**int(u/.3),-500,int(u/.3));return LTT()
 @sh(T(1,"blows")-.35,(1.08,1.16,560,900))
-def _(c,t,u,d):B(c,"vt");G_(c,960,560,1.62);v=t-T(1,"blows");umiva(c,900,t,0,max(0,v),2);zdela(c,1040,800,1.3,t,.4+.3*dr(v,.3,.4));kapi(c,985,360,v-.3,16,hx("c8d468"),160,260,3);L("PFFFT!",t,T(1,"blows")+.25,GR,800,215,150,1e9,.10);return LTT()
+def _(c,t,u,d):B(c,"vt");G_(c,960,560,1.62);v=t-T(1,"blows");umiva(c,900,t,0,max(0,v),2);zdela(c,1040,800,1.3,t,.4+.3*dr(v,.3,.4));kapi(c,985,360,v-.3,16,hx("c8d468"),160,260,3);L("PFFFT!",t,T(1,"blows")+.25,GR,850,180,125,1e9,.10);return LTT()
 @sh(T(1,"and"),(1.0,1.05,540,920))
 def _(c,t,u,d):B(c,"vt");G_(c,1060,560,1.36);v=t-T(1,"spits");umiva(c,900,t,0,max(0,v+.2),3);zdela(c,1040,800,1.3,t,.7);kapi(c,1000,380,v,9,(1,1,1),220,-100,5);A(c,1335,t,ex("yuck",look=(-.9,.3)),fl=-1,s=.80);return LTT()
 @sh(T(2),(1.0,1.04,540,960))
 def _(c,t,u,d):
-    B(c,"vt");G_(c,960,560,1.22);q=sm(dr(t,T(2,"passes",0,-.1),.6));x=840+240*q;P(c,700,VK[0],t,ex("grin",look=(.9,.1)),s=.84,ra=ap((230,300),(150,440),dr(q,.7,.3)),rh="mah",seed=0);P(c,1220,VK[1],t,ex("grin",look=(-.9,.1)),s=.84,fl=-1,ra=ap((150,440),(230,300),dr(q,.2,.5)),rh="mah",seed=1);zdela(c,x,560+50*sin(pi*q)-20,.95,t,.72);return LTT()
+    B(c,"vt");G_(c,960,560,1.22);q=sm(dr(t,T(2,"passes",0,-.1),.6));x=890+120*q;P(c,700,VK[0],t,ex("grin",look=(.9,.1)),s=.84,ra=ap((230,300),(150,440),dr(q,.7,.3)),rh="mah",seed=0);P(c,1220,VK[1],t,ex("grin",look=(-.9,.1)),s=.84,fl=-1,ra=ap((150,440),(285,330),dr(q,.2,.5)),rh="mah",seed=1);zdela(c,x,560+50*sin(pi*q)-20,.95,t,.72);return LTT()
 @sh(T(3),(1.0,1.05,540,940))
 def _(c,t,u,d):B(c,"vt");G_(c,960,560,1.62);f_=int(u/.42)%4;umiva(c,900,t,1,u%.42+.12,f_);zdela(c,1030,800,1.3,t,.8);kapi(c,980,380,u%.42,10,hx(("a8dcea","a8dcea","c8d468","ffffff")[f_]),250,-200,f_);return LTT()
 @sh(T(3,"in"),(1.0,1.12,540,960))
@@ -61,14 +61,14 @@ def _(c,t,u,d):
     return LTT()
 @sh(T(5),(1.0,1.05,540,940))
 def _(c,t,u,d):
-    B(c,"vt");G_(c,970,560,1.56);k=T(5,"cold");v=t-k;q=sm(v/.3);person(c,(900,GY),.92,dict(VK[5],lice=(1,)),t,ex("sad",lid=.6,look=(.3,.5)) if v<0 else ex("shout",lid=1,mo=.9),la=(-150,440),ra=ap((76,66),(214,300),dr(v,-.05,.12)),rh="drz" if v<0 else "mah",lean=-.08*(v<0 and v>-.4)+.16*q,head=.2*q,seed=5);zdela(c,1040,800,1.3,t,.97);kapi(c,985,360,v-.02,30,hx("c8d468"),420,120,8);L("9",t,T(5,"nine"),YL,190,420,320);L("ACHOO!",t,k,GR,790,205,150,1e9,.10);return LTT()
+    B(c,"vt");G_(c,970,560,1.56);k=T(5,"cold");v=t-k;q=sm(v/.3);person(c,(900,GY),.92,dict(VK[5],lice=(1,) if v<.03 else ()),t,ex("sad",lid=.6,look=(.3,.5)) if v<0 else ex("shout",lid=1,mo=.9),la=(-150,440),ra=ap((76,66),(262,322),dr(v,-.02,.12)),rh="drz" if v<0 else "mah",lean=-.08*(v<0 and v>-.4)+.16*q,head=.2*q,seed=5);zdela(c,1040,800,1.3,t,.97);kapi(c,985,360,v-.02,30,hx("c8d468"),420,120,8);L("9",t,T(5,"nine"),YL,190,420,320);L("ACHOO!",t,k,GR,850,180,125,1e9,.10);return LTT()
 @sh(T(6),(1.0,1.08,540,940))
 def _(c,t,u,d):
-    B(c,"vt");G_(c,900,560,1.34);e=T(6,"eleven",0,-.35);j=4 if t<e else 0;P(c,1110,VK[j],t,ex("grin",look=(-.7,.3)),s=.86,fl=-1,seed=j,la=(-96,372),ra=(96,372),lh="mah",rh="mah");zdela(c,1110,585,.62,t,1);A(c,690,t,ex("shock",look=(.9,.2),mo=0),s=.86,lean=-.04-.02*u);L("10" if t<e else "11",t,T(6) if t<e else e,YL,820,300,260);return LTT()
+    B(c,"vt");G_(c,900,560,1.34);e=T(6,"eleven",0,-.35);j=4 if t<e else 0;P(c,1110,VK[j],t,ex("grin",look=(-.7,.3)),s=.86,fl=-1,seed=j,la=(-96,372),ra=(96,372),lh="mah",rh="mah");zdela(c,1110,585,.62,t,1);A(c,690,t,ex("shock",look=(.9,.2),mo=0),s=.86,lean=-.04-.02*u);L("10" if t<e else "11",t,T(6) if t<e else e,YL,820,235,220);return LTT()
 def kam(c,t,x,who,F):kamila(c,x,GY,.95,t,1,1);c.save();c.rectangle(x-500,GY-330*.95-1000,1000,1012);c.clip();person(c,(x+6,GY+8*sin(t*6)),.70,who,t,F,shad=0,nolegs=1);c.restore()
 @sh(T(7),(1.0,1.04,540,960))
 def _(c,t,u,d):
-    k=t>T(7,"i've",1);B(c,"zim" if k else "pus");c.save();G_(c,960,560,1.30,960);kam(c,t,880+40*u,AHW if k else AH,ex("worry" if k else "calm",look=(.8,0)));c.restore()
+    k=t>T(7,"i've",1);B(c,"zim" if k else "pus");c.save();G_(c,960,560,1.30,960);jahanje(c,858+24*u,GY+20,1.0,AHW if k else AH,t,ex("worry" if k else "calm",look=(.8,0)));c.restore()
     if k:[(c.new_path(),c.arc((x_*1300+sin(t*1.1+p_)*30*v_-t*500*v_)%1300-90,(y_*2100+t*200*v_)%2100-60,3+8*v_*v_,0,2*pi),c.set_source_rgba(1,1,1,.55+.4*v_),c.fill()) for x_,y_,v_,p_ in SNF]
     L("ICE" if k else "DESERT",t,(T(7,"i've",1) if k else T(7))+.05,CR,540,300,170);return foc(540,960,900,(.82,.86,.96) if k else (.88,.86,.88),(.16,.13,.08),.26)
 SNF=[(random.Random(j).random(),random.Random(j+500).random(),random.Random(j+900).random()**1.5*.9+.35,j*1.7) for j in range(130)]
@@ -94,7 +94,7 @@ def _(c,t,u,d):
 @sh(T(11),(1.0,1.04,540,1000),"w")
 def _(c,t,u,d):
     B(c,"vt");k=T(11,"like");o=T(11,"and");p=dr(t,o,.2);bl=math.exp(-(((t+.4)%1.3-.6)/.07)**2)
-    P(c,540,AH,t,ex("smile",t,talk(11,t),look=(0,0)) if t<o else ex("worry",t,talk(11,t),look=(0,.2)),s=1.12,y=1690,la=(-190,352),ra=(190,352),lh="mah",rh="mah");zdela(c,540,1210,1.42,t,1);oci(c,540,1210,1.42,1,t,0,-.75 if t<k else -.1,bl)
+    P(c,540,AH,t,ex("smile",t,talk(11,t),look=(0,0)) if t<o else ex("worry",t,talk(11,t),look=(0,.2)),s=1.12,y=1690,la=(-186,424),ra=(186,424),lh="mah",rh="mah");zdela(c,540,1270,1.42,t,1);oci(c,540,1270,1.42,1,t,0,-.75 if t<k else -.1,bl)
     L("FULL STORY",t,T(11,"whole"),YL,540,250,150,k);L("ON YOUTUBE",t,T(11,"youtube"),RED,540,400,150,k);W3=(k,T(11,"share"),T(11,"subscribe"));lik.TX.append((lambda c,tt:lss(c,t,W3,M[11]["e"]-.12,540,235,1.0,1),0,0,0,t,0,0,0));return LTT()
 sh(M[12]["s"]-.10,(1.0,1.0,540,1040))(lambda c,t,u,d:prvi(c,t-END))
 S.sort(key=lambda q:q[0]);SHT=[q[0] for q in S];FN=[q[1] for q in S];CMS=[q[2] for q in S];WHIP.update(j for j,q in enumerate(S) if q[3]=="w")

@@ -10,4 +10,7 @@ def kapi(c,x,y,u,n,col,vx=300,vy=-300,seed=1):
     r_=random.Random(seed)
     for j in range(n):
         h=u-.03*j*.5
-        if 0<h<.8:X=x+vx*(.4+.9*r_.random())*h;Y=y+vy*(.3+r_.random())*h+1500*h*h;c.new_path();E(c,X,Y,5+7*r_.random(),6+7*r_.random());c.set_source_rgba(*col,.9);c.fill()
+        if 0<h<.8:
+            X=x+vx*(.4+.9*r_.random())*h;Y=y+vy*(.3+r_.random())*h+1500*h*h;c.new_path()
+            if Y>806:continue                                             # it has reached the water
+            E(c,X,Y,5+7*r_.random(),6+7*r_.random());c.set_source_rgba(*col,.9);c.fill()

@@ -11,7 +11,8 @@ def sk(t,t0,d=.30,pre=.14,am=.13,over=1.0):
     return 1-(1+am)*math.exp(-4.2*u)*cos(over*5.0*u)
 def kos(side,W_,tg):
     """two-bone arm: hand target -> elbow and wrist"""
-    S=(side*100*W_,204);l1,l2=146,163;dx,dy=tg[0]-S[0],tg[1]-S[1];d=max(60,min(l1+l2-6,hyp(dx,dy)));n=hyp(dx,dy) or 1;ux,uy=dx/n,dy/n;a=(l1*l1-l2*l2+d*d)/(2*d);h=max(0,l1*l1-a*a)**.5;c1=(S[0]+ux*a-uy*h,S[1]+uy*a+ux*h);c2=(S[0]+ux*a+uy*h,S[1]+uy*a-ux*h);E_=max((c1,c2),key=lambda q:side*q[0]+1.05*q[1]);Hx,Hy=S[0]+ux*d,S[1]+uy*d;v=hyp(Hx-E_[0],Hy-E_[1]) or 1;return S,E_,(E_[0]+(Hx-E_[0])/v*126,E_[1]+(Hy-E_[1])/v*126),(Hx,Hy)
+    r_=cl((250-tg[1])/150);S=(side*(100*W_-34*r_*(.6+.4*W_)),204+16*r_);l1,l2=146,163   # a raised arm starts deeper in the body, so the shoulder never opens
+    dx,dy=tg[0]-S[0],tg[1]-S[1];d=max(60,min(l1+l2-6,hyp(dx,dy)));n=hyp(dx,dy) or 1;ux,uy=dx/n,dy/n;a=(l1*l1-l2*l2+d*d)/(2*d);h=max(0,l1*l1-a*a)**.5;c1=(S[0]+ux*a-uy*h,S[1]+uy*a+ux*h);c2=(S[0]+ux*a+uy*h,S[1]+uy*a-ux*h);E_=max((c1,c2),key=lambda q:side*q[0]+1.05*q[1]);Hx,Hy=S[0]+ux*d,S[1]+uy*d;v=hyp(Hx-E_[0],Hy-E_[1]) or 1;return S,E_,(E_[0]+(Hx-E_[0])/v*126,E_[1]+(Hy-E_[1])/v*126),(Hx,Hy)
 def noge3(c,P,wk,ph,air,out=1):
     lc=P.get("leg",hx("6a5648"));bc=P.get("boot",hx("7a4e34"));L=mx.LW
     for k in(-1,1):
