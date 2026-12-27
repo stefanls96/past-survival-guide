@@ -51,7 +51,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube only | long video, 9:58 | SCHEDULED |
+| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 9:58 | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 4 | `fake-spies.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
@@ -486,7 +486,7 @@ Based on a true story.
 - File: `viking-diary.mp4` (9:58, HORIZONTAL 1920x1080, 95 MB)
 - Status: SCHEDULED in Metricool, Dec 27, 18:00
 - Day: Sunday, December 27, 2026, 18:00
-- Networks: YouTube only
+- Networks: YouTube and Facebook, in ONE Metricool post. Facebook added on Dec 27 at Stefan's request: add it to the post already scheduled for 18:00, same title and description, never make a second post
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
 - Thumbnail: `viking-diary-thumbnail.jpg` (1280x720). REPLACED on Dec 27 at Stefan's request, now says "12 VIKINGS, 1 WASHING BOWL". The scheduled post still has the old picture: change only the thumbnail, keep everything else, never make a second post
 - Title, chosen by Stefan: Living With the Vikings as an Arab
