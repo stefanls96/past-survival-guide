@@ -488,7 +488,7 @@ Based on a true story.
 - Day: Sunday, December 27, 2026, 18:00
 - Networks: YouTube only
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
-- Thumbnail: `viking-diary-thumbnail.jpg` (1280x720)
+- Thumbnail: `viking-diary-thumbnail.jpg` (1280x720). REPLACED on Dec 27 at Stefan's request, now says "12 VIKINGS, 1 WASHING BOWL". The scheduled post still has the old picture: change only the thumbnail, keep everything else, never make a second post
 - Title, chosen by Stefan: Living With the Vikings as an Arab
 - Description:
 
