@@ -18,7 +18,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
-9. From today every description has the line "Like, share and subscribe for more." It is already written in the items below.
+9. Call to action (Stefan, Dec 27): NEW shorts say "Like, share and follow for more." in the description and LIKE, SHARE, FOLLOW in the video, because only YouTube has "subscribe". Long videos keep "subscribe". Items 4, 5, 6, 7 and 8 stay as they are.
 
 **Every video from now on**
 
@@ -53,8 +53,8 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | SCHEDULED |
-| 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | SCHEDULED |
+| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | PUBLISHED |
+| 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
 | 6 | `island-warship.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
@@ -101,7 +101,7 @@ Rules for videos from Jan 7 on:
 
 ### Like, share, subscribe (Stefan, Dec 27)
 
-- In every new video: in a dramatic pause, or under a line of the story, three ribbons LIKE, SHARE, SUBSCRIBE fly in, get pressed and fly out, then the story goes on. Code: `code/lik/lss.py`. Best when the line is part of the joke ("Like, share, subscribe, and pray for me").
+- In every new video: in a dramatic pause, or under a line of the story, three ribbons LIKE, SHARE, FOLLOW (shorts) or SUBSCRIBE (long videos) fly in, get pressed and fly out, then the story goes on. Code: `code/lik/lss.py`. Best when the line is part of the joke ("Like, share, subscribe, and pray for me").
 - A big build-up needs a real payoff. "Thank you, but I've just eaten" was too weak after the whole bowl scene.
 - A man on a camel: `jahanje()` in `code/viking-diary/svet.py` (seat, blanket, a leg on this side). Never a person cut off flat.
 - Letters are held by the lower stick and books by the lower edge, so no hand shows through the paper.
@@ -502,7 +502,7 @@ Like, share and subscribe for more.
 ## 7. LONG VIDEO: the man who met the Vikings
 
 - File: `viking-diary.mp4` (10:06, HORIZONTAL 1920x1080, 95485120 bytes, FINAL. Older versions on GitHub had 95,466,823 and 95,039,664 bytes, do not use them)
-- Status: SCHEDULED in Metricool, Dec 27, 18:00, final file and description (checked Dec 27, 15:20)
+- Status: PUBLISHED on Dec 27, 18:00
 - Day: Sunday, December 27, 2026, 18:00
 - Networks: YouTube and Facebook, in ONE Metricool post. Facebook added on Dec 27 at Stefan's request: add it to the post already scheduled for 18:00, same title and description, never make a second post
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
@@ -527,7 +527,7 @@ Like, share and subscribe for more.
 ## 8. CLIP: twelve Vikings, one bowl
 
 - File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 32510034 bytes, FIXED drawing on Dec 27, do not use an older download; seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 27, 20:30
+- Status: PUBLISHED on Dec 27, 20:30 on all four networks
 - Day: Sunday, December 27, 2026, 20:30, after the long video
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Cover: frame at 39600 ms (the eyes in the bowl)
@@ -559,5 +559,7 @@ Like, share and subscribe for more.
 | `medieval-inn.mp4` | Would You Sleep in This Medieval Inn? | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/yk8lFbi1pGk), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722955489964854546), [Instagram](https://www.instagram.com/reel/DhV9WHesE9X/), [Facebook](https://facebook.com/reel/1668549915004255) |
 | `christmas-banned.mp4` | The Year Christmas Was Banned | Dec 25, 2026 | [YouTube](https://www.youtube.com/shorts/LqvJx72xjjs), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723326367668045842), [Instagram](https://www.instagram.com/reel/DhYiLygC9dd/), [Facebook](https://facebook.com/reel/1797582808007348) |
 | `roman-toilet.mp4` | What Romans Used Instead of Toilet Paper | Dec 26, 2026 | [YouTube](https://www.youtube.com/shorts/AEyzTdjkO_0), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723697540222192917), [Instagram](https://www.instagram.com/reel/DhbG_LwqHZ0/), [Facebook](https://facebook.com/reel/29077008545310461) |
+| `viking-diary.mp4` | Living With the Vikings as an Arab (long) | Dec 27, 2026 | [YouTube](https://www.youtube.com/watch?v=7yMQ4N3IdBM), [Facebook](https://facebook.com/122094170421604921/posts/1590829822852911) |
+| `viking-bowl.mp4` | 12 Vikings, 1 Washing Bowl | Dec 27, 2026 | [YouTube](https://www.youtube.com/shorts/0FmCoLFsv7k), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724068766010707207), [Instagram](https://www.instagram.com/reel/Dhdr3showt-/), [Facebook](https://facebook.com/reel/1724144039303214) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.

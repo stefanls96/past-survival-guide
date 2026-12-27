@@ -9,9 +9,10 @@ def _strela(c,k,f):
     c.save();c.translate(26*k,-10*k);obj(c,lambda:(path(c,[(-40,34),(-36,-2,-14,-18,6,-18),(6,-42),(44,-6),(6,30),(6,8),(-14,6,-30,14,-40,34)]),c.close_path()),f,_I,5);c.restore()
 def _zvono(c,k,f,t):
     c.save();c.translate(0,-36);c.rotate(.42*k*sin(t*34));c.translate(0,36);obj(c,lambda:E(c,0,32,10,9),f,_I,5);obj(c,lambda:(path(c,[(-38,24),(-24,12,-26,-6,-24,-14),(-22,-36,22,-36,24,-14),(26,-6,24,12,38,24)]),c.close_path()),f,_I,5);obj(c,lambda:E(c,0,-34,7,7),f,_I,5);c.restore()
-def lss(c,t,T3,out,x,y,s=1.,col=1):
-    WW=(300,340,470)
+def lss(c,t,T3,out,x,y,s=1.,col=1,kraj="SUBSCRIBE"):                    # kraj="FOLLOW" in shorts, "SUBSCRIBE" in long videos
+    WW=(300,340,470 if kraj=="SUBSCRIBE" else 390)
     for j,((nm,k_),t0) in enumerate(zip(_L,T3)):
+        if j==2:nm=kraj
         u=t-t0;o=t-out-.07*j
         if u<=0 or o>.3:continue
         q=bk(cl(u/.28));e=cl(o/.3)**2 if o>0 else 0;w_=WW[j];p=math.exp(-max(0,u-.30)*7) if u>.30 else 0;on=u>.30
