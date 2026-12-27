@@ -99,6 +99,11 @@ What our own numbers say (early, few videos):
 
 - CORRECTED Dec 27 with TikTok's second-by-second curve (Windsor.ai): people leave at the very START, not after 10 seconds. Of 100 viewers, still watching at second 2 / 5 / 10 / 20 / 30: inn 63 / 41 / 25 / 17 / 13, Christmas 51 / 31 / 21 / 15 / 12, Roman toilet 53 / 30 / 23 / 20 / 15. After second 10 the line is almost flat: whoever stays, mostly keeps watching. The first 2 seconds matter most, then seconds 2-5.
 - 92% of the inn's TikTok viewers were in Serbia and 5% in Bosnia, for a video in English. So TikTok is a weak judge of our stories. On Instagram 68-77% stay past 3 seconds.
+- YouTube is the real judge: only about 2% of its views are from Serbia; 30% USA, 8% UK, then Germany, India, Philippines, Canada, Ireland.
+- YouTube curve, inn (45 s): biggest fall at 4.5-6.8 s, from 120 to 83, when "It is 1396" and the innkeeper scene come. Second fall at 17-21 s, during the phrasebook explanation. After that it keeps viewers better than most videos of its length. 33 of 100 reach the end, average 24 s.
+- YouTube curve, "2 AM" (60 s): biggest fall at 4.2-7.2 s, from 108 to 90, before the choice is shown. Second fall at 32-40 s, during "in England from 1285, the night watch could arrest...". Average 36 s.
+- So in both videos people leave when a year or an explanation comes (a guess from two videos, not proof). Put the year on screen, do not say it. No explaining sentence longer than about 3 seconds.
+- Small animated history channels with big hits right now (vidIQ, Dec 27): "He Walked 1,600 Miles for a Haircut" (1K subscribers, 5.2M views), "The Worst Apartment In Ancient Rome" (35K, 14.1M, 34 s), "Priests Told The Pope Satan Invented Coffee" (20K, 4.4M, 34 s), "They Dug Out of Prison, Then All 40 Went Back" (1.1K, 118K in 4 days). Pattern: one person or place and one detail that makes no sense. Use the pattern, never their words, pictures or story text.
 - Pauses between sentences take about 29% of the Roman and Christmas videos. No pause at all in the first 5 seconds, and about half as much later.
 - "2 AM: A or B?" did best on Instagram: most views and likes, 31 s average watch time. The viewer is the main character and has to choose.
 - New and old drawing style: no clear winner yet. Compare all videos at the same age, 48 hours after posting.
