@@ -1,3 +1,5 @@
+NOT USED. Stefan chose another story for the first long video (Dec 27).
+
 # Long video for Dec 27: the island warship (text, NOT approved yet)
 
 For Duet: do not schedule. Horizontal 1920x1080, YouTube, about 8 minutes. Same story as the short of the same day.

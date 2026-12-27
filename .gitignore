@@ -5,3 +5,8 @@ tmp_*
 st*.jpg
 *.log
 code/viking-diary/cache/
+code/viking-diary/d/
+tmp_*
+code/viking-diary/mix.wav
+code/viking-diary/v.mp4
+ffmpeg2pass*
