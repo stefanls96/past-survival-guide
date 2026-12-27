@@ -371,7 +371,7 @@ Sponge or broken pot: what would you choose?
 
 ---
 
-## 4. He Lied to Hitler and Got a Medal
+## 4. The Spy Who Lied to Hitler and Got a Medal
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
 - Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
@@ -380,7 +380,7 @@ Sponge or broken pot: what would you choose?
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
 - Settings per network: see "Every video from now on"
-- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Lied to Hitler and Got a Medal
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): The Spy Who Lied to Hitler and Got a Medal
 - Description, the same on all networks:
 
 ```
@@ -404,7 +404,7 @@ Based on a true story.
 
 ---
 
-## 5. He Shipped Himself in a Box
+## 5. This Man Shipped Himself in a Box
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
 - Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
@@ -413,7 +413,7 @@ Based on a true story.
 - Story: single video, no other parts
 - Cover: frame at 500 ms
 - Settings per network: see "Every video from now on"
-- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Shipped Himself in a Box
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): This Man Shipped Himself in a Box
 - Description, the same on all networks:
 
 ```
@@ -439,7 +439,7 @@ Based on a true story.
 
 ---
 
-## 6. He Disguised a Warship as an Island
+## 6. A Warship Disguised as an Island
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
 - Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
@@ -448,7 +448,7 @@ Based on a true story.
 - Story: single video, no other parts
 - Cover: frame at 4300 ms
 - Settings per network: see "Every video from now on"
-- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Disguised a Warship as an Island
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): A Warship Disguised as an Island
 - Description, the same on all networks:
 
 ```
