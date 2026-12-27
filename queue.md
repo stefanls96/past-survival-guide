@@ -10,15 +10,15 @@ This replaces everything older, including "items 4-6 go through Buffer".
 
 **Now**
 
-1. Tonight's Roman toilet (item 3) is ready. Do not change or reschedule it. It is one Metricool post for all four networks, uuid `-8541037061842645449`, Dec 26, 20:30.
-2. Three older Roman toilet posts (Instagram only, TikTok only, Facebook only) are drafts. They are not waiting to go out and are not an error. Never turn them on, or the video goes out twice. Stefan may delete them.
-3. After 20:30 check that post and tell Stefan which networks are published, with links. Do not say that the next videos wait for Buffer.
-4. Ask Stefan which number the Metricool app shows in "You have X posts left this month". It was 8 before tonight's post. 7 = one post for four networks counts as one. 4 or less = every network counts. Still 8 = the counter is late, ask again on Dec 27.
+1. Roman toilet (item 3) went out on Dec 26, 20:30 on all four networks. Do not post it again.
+2. The three older draft posts for it were deleted by Stefan.
+3. Do not say that the next videos wait for Buffer.
+4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
 5. Items 4, 5 and 6 are on `HOLD`. Stefan wants them reworked first. Do not schedule the files that are in the repo now. Wait until the status here says `READY`.
 
 **Every video from now on**
 
-1. Use Metricool, not Buffer. Nothing is paid for now. If the test in point 4 shows that every network counts, stop and ask Stefan before scheduling more.
+1. Use Metricool, not Buffer. The free plan is enough: 20 posts per calendar month, one per video.
 2. Make ONE post with all networks of that item selected, never one post per network.
 3. The description, hashtags and first comment are the same on all networks.
 4. Set per network inside that one post:
@@ -48,7 +48,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 |---|---|---|---|---|---|
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED in Metricool as one post for all four networks |
+| 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
 | 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
 | 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
@@ -585,5 +585,6 @@ The true story of the Dutch minesweeper Abraham Crijnssen, 1942.
 | `medieval-winter-night-part-2.mp4` | One Medieval Winter Night, Part 2 | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/0KXIgoiQ2Zc), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722793597074165010), [Instagram](https://www.instagram.com/reel/DhU1h-JBInB/), [Facebook](https://facebook.com/reel/1828844941734250) |
 | `medieval-inn.mp4` | Would You Sleep in This Medieval Inn? | Dec 24, 2026 | [YouTube](https://www.youtube.com/shorts/yk8lFbi1pGk), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7722955489964854546), [Instagram](https://www.instagram.com/reel/DhV9WHesE9X/), [Facebook](https://facebook.com/reel/1668549915004255) |
 | `christmas-banned.mp4` | The Year Christmas Was Banned | Dec 25, 2026 | [YouTube](https://www.youtube.com/shorts/LqvJx72xjjs), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723326367668045842), [Instagram](https://www.instagram.com/reel/DhYiLygC9dd/), [Facebook](https://facebook.com/reel/1797582808007348) |
+| `roman-toilet.mp4` | What Romans Used Instead of Toilet Paper | Dec 26, 2026 | [YouTube](https://www.youtube.com/shorts/AEyzTdjkO_0), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723697540222192917), [Instagram](https://www.instagram.com/reel/DhbG_LwqHZ0/), [Facebook](https://facebook.com/reel/29077008545310461) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.
