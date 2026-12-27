@@ -1,6 +1,6 @@
 # Texts of the three reworked videos
 
-Stefan allowed drawing on Dec 27 ("Mozes da pocnes da ih crtas"). The videos are finished, he has not approved them yet.
+Stefan allowed drawing on Dec 27 ("Mozes da pocnes da ih crtas"). He approved the finished videos on Dec 27.
 
 For Duet: nothing here is ready to post. Do not schedule from this file.
 

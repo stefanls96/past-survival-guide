@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, but Stefan has not watched them, and the days, order and titles are not decided. Do not schedule them. Wait until the status here says `READY`.
+5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, and Stefan approved them on Dec 27, but the days, order and titles are not decided. Do not schedule them. Wait until the status here says `READY`.
 
 **Every video from now on**
 
@@ -49,9 +49,9 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
-| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
-| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
+| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
+| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
+| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -374,7 +374,7 @@ Sponge or broken pot: what would you choose?
 ## 4. He Invented 27 Spies. Germany Paid Them All.
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -417,7 +417,7 @@ Based on a true story.
 ## 5. He Mailed Himself to Freedom in a Wooden Box
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -462,7 +462,7 @@ Based on a true story.
 ## 6. This Island Is a Warship
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
