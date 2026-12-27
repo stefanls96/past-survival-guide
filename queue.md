@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, and Stefan approved them on Dec 27, but the days, order and titles are not decided. Do not schedule them. Wait until the status here says `READY`.
+5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, and Stefan approved them on Dec 27, titles are chosen, but the days and order are not decided. Do not schedule them. Wait until the status here says `READY`.
 
 **Every video from now on**
 
@@ -49,9 +49,9 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
-| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
-| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title and day not chosen yet |
+| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
+| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
+| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -371,26 +371,16 @@ Sponge or broken pot: what would you choose?
 
 ---
 
-## 4. He Invented 27 Spies. Germany Paid Them All.
+## 4. He Lied to Hitler and Got a Medal
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
 - Settings per network: see "Every video from now on"
-- Title, not chosen yet (YouTube adds " #shorts"): He Spied on London Without Ever Being There
-- Other titles for Stefan to choose from:
-  - He Invented 27 Spies. Germany Paid Them All.
-  - Germany Paid 27 Spies Who Didn't Exist
-  - The Spy Who Used a Tourist Guide
-  - I Spied on London From Portugal
-  - His Fake Spy Died. Germany Paid the Widow.
-  - The Worst Spy in London Was Not in London
-  - He Got a Medal From Both Sides
-  - How to Get Paid for a Job You Never Did
-  - Berlin Believed Everything He Wrote
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Lied to Hitler and Got a Medal
 - Description, the same on all networks:
 
 ```
@@ -414,26 +404,16 @@ Based on a true story.
 
 ---
 
-## 5. He Mailed Himself to Freedom in a Wooden Box
+## 5. He Shipped Himself in a Box
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 500 ms
 - Settings per network: see "Every video from now on"
-- Title, not chosen yet (YouTube adds " #shorts"): He Mailed Himself in a Wooden Box
-- Other titles for Stefan to choose from:
-  - He Mailed Himself to Freedom
-  - I Mailed Myself to Freedom
-  - Two Men Sat on This Box. Somebody Was Inside.
-  - 27 Hours Inside a Wooden Box
-  - "What's in the Box?" "Mail."
-  - The Box Said This Side Up. Nobody Cared.
-  - If He Coughs, It's Over
-  - The Most Dangerous Package in America
-  - Someone Knocked. The Box Answered.
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Shipped Himself in a Box
 - Description, the same on all networks:
 
 ```
@@ -459,26 +439,16 @@ Based on a true story.
 
 ---
 
-## 6. This Island Is a Warship
+## 6. He Disguised a Warship as an Island
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title and day are not chosen yet
+- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
 - Day: not decided
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 4300 ms
 - Settings per network: see "Every video from now on"
-- Title, not chosen yet (YouTube adds " #shorts"): He Turned His Warship Into an Island
-- Other titles for Stefan to choose from:
-  - This Island Is a Warship
-  - The Island That Moved Every Night
-  - How to Hide a Warship: Cut Down Every Tree
-  - The Pilot Saw This Island Twice
-  - Islands Don't Move. This One Did.
-  - The Craziest Order a Captain Ever Gave
-  - I Turned My Warship Into an Island
-  - They Laughed at His Trees
-  - The Enemy Flew Over It and Saw Nothing
+- Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): He Disguised a Warship as an Island
 - Description, the same on all networks:
 
 ```
