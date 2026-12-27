@@ -104,6 +104,14 @@ What our own numbers say (early, few videos):
 - YouTube curve, "2 AM" (60 s): biggest fall at 4.2-7.2 s, from 108 to 90, before the choice is shown. Second fall at 32-40 s, during "in England from 1285, the night watch could arrest...". Average 36 s.
 - So in both videos people leave when a year or an explanation comes (a guess from two videos, not proof). Put the year on screen, do not say it. No explaining sentence longer than about 3 seconds.
 - Small animated history channels with big hits right now (vidIQ, Dec 27): "He Walked 1,600 Miles for a Haircut" (1K subscribers, 5.2M views), "The Worst Apartment In Ancient Rome" (35K, 14.1M, 34 s), "Priests Told The Pope Satan Invented Coffee" (20K, 4.4M, 34 s), "They Dug Out of Prison, Then All 40 Went Back" (1.1K, 118K in 4 days). Pattern: one person or place and one detail that makes no sense. Use the pattern, never their words, pictures or story text.
+- SAME MISTAKE IN ALL OUR VIDEOS (frames checked Dec 27): at second 4-6 the inn, Roman toilet, spy, box and warship leave the exciting picture and cut to a calm one where people stand still, in four of the five with a big year. In the inn and "2 AM" that is where most YouTube viewers leave. So: no scene that only sets the time and place. The second scene must continue the action of the first.
+- Compared with four hit Shorts (texts read, two of them watched shot by shot): none says a year out loud. The haircut video speaks about 226 words a minute, the coffee one 231, the island one 181, the Rome one 146; ours 154-188. So speed alone is not the reason. In the two we watched, the first frame already shows an action, a picture lasts 2.4-3.5 s, and a new obstacle comes about every 10 seconds.
+- Those hits have very simple characters (ball heads, stick arms, big faces). More detail in our figures is not what is missing. Spend the work on action, faces and backgrounds.
+- LENGTH, corrected Dec 27: shorter is not proven better. The history hits last 34 to 98 seconds, most about 60. Studies contradict each other. Take as long as the story keeps giving something new.
+- Hits are partly luck: the channel with 5.2M for one Short got 3,266 for the next one; its middle result is about 29,000 (11 Shorts). Another has a middle result of about 7,000 (18 Shorts) and two above 500,000. Judge the channel after about 20 videos.
+- Demand for the three held stories (vidIQ title search, not complete): island warship is the strongest (851K on a channel with 1.2K subscribers, posted Dec 13). Mailed-in-a-box stories work (1.2M for Brian Robson), the Henry Brown ones we found only about 26K. Garbo is the weakest (best found 82K).
+- Our warship text is too close to that 851K video by accident (same first line idea, "islands do not move", "only the island made it"). It must get another structure before it goes out.
+- Proposed, NOT approved by Stefan yet: order warship, box, spy.
 - Pauses between sentences take about 29% of the Roman and Christmas videos. No pause at all in the first 5 seconds, and about half as much later.
 - "2 AM: A or B?" did best on Instagram: most views and likes, 31 s average watch time. The viewer is the main character and has to choose.
 - New and old drawing style: no clear winner yet. Compare all videos at the same age, 48 hours after posting.
@@ -112,7 +120,7 @@ Shorts:
 
 - First seconds: the most unbelievable fact, the same one the title and cover promise.
 - The most unbelievable picture is on screen in the very first frame, and the voice starts at once. By second 3 the viewer has a question or a choice, answered only at the end. Then a turn in the middle.
-- Try some shorter ones, 25-30 seconds, and some where the viewer chooses.
+- Try some where the viewer chooses.
 
 Long videos:
 
