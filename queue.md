@@ -97,14 +97,16 @@ Rules for videos from Jan 7 on:
 
 What our own numbers say (early, few videos):
 
-- The first 3 seconds work: about 72-77% stay on Instagram. People leave later: on TikTok after 10-11 seconds on average.
+- CORRECTED Dec 27 with TikTok's second-by-second curve (Windsor.ai): people leave at the very START, not after 10 seconds. Of 100 viewers, still watching at second 2 / 5 / 10 / 20 / 30: inn 63 / 41 / 25 / 17 / 13, Christmas 51 / 31 / 21 / 15 / 12, Roman toilet 53 / 30 / 23 / 20 / 15. After second 10 the line is almost flat: whoever stays, mostly keeps watching. The first 2 seconds matter most, then seconds 2-5.
+- 92% of the inn's TikTok viewers were in Serbia and 5% in Bosnia, for a video in English. So TikTok is a weak judge of our stories. On Instagram 68-77% stay past 3 seconds.
+- Pauses between sentences take about 29% of the Roman and Christmas videos. No pause at all in the first 5 seconds, and about half as much later.
 - "2 AM: A or B?" did best on Instagram: most views and likes, 31 s average watch time. The viewer is the main character and has to choose.
 - New and old drawing style: no clear winner yet. Compare all videos at the same age, 48 hours after posting.
 
 Shorts:
 
 - First seconds: the most unbelievable fact, the same one the title and cover promise.
-- A new question or surprise at about second 8, before people usually leave. Then a turn in the middle that changes the story.
+- The most unbelievable picture is on screen in the very first frame, and the voice starts at once. By second 3 the viewer has a question or a choice, answered only at the end. Then a turn in the middle.
 - Try some shorter ones, 25-30 seconds, and some where the viewer chooses.
 
 Long videos:
