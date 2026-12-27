@@ -103,6 +103,8 @@ Rules for videos from Jan 7 on:
 
 - In every new video: in a dramatic pause, or under a line of the story, three ribbons LIKE, SHARE, SUBSCRIBE fly in, get pressed and fly out, then the story goes on. Code: `code/lik/lss.py`. Best when the line is part of the joke ("Like, share, subscribe, and pray for me").
 - A big build-up needs a real payoff. "Thank you, but I've just eaten" was too weak after the whole bowl scene.
+- A man on a camel: `jahanje()` in `code/viking-diary/svet.py` (seat, blanket, a leg on this side). Never a person cut off flat.
+- Letters are held by the lower stick and books by the lower edge, so no hand shows through the paper.
 - Hands that touch the face go in FRONT of the head: `lice=(-1,1)` in the person (`code/lik/lik3.py`).
 
 ### Stefan's notes on the long Viking video (Dec 27), fix in every next video
@@ -499,7 +501,7 @@ Like, share and subscribe for more.
 
 ## 7. LONG VIDEO: the man who met the Vikings
 
-- File: `viking-diary.mp4` (10:06, HORIZONTAL 1920x1080, 95,466,823 bytes; the first version was 95,039,664 bytes)
+- File: `viking-diary.mp4` (10:06, HORIZONTAL 1920x1080, 95485120 bytes, FINAL. Older versions on GitHub had 95,466,823 and 95,039,664 bytes, do not use them)
 - Status: SCHEDULED in Metricool, Dec 27, 18:00, with the OLD file. Replace the video and the description, keep title, thumbnail, time and networks
 - Day: Sunday, December 27, 2026, 18:00
 - Networks: YouTube and Facebook, in ONE Metricool post. Facebook added on Dec 27 at Stefan's request: add it to the post already scheduled for 18:00, same title and description, never make a second post
@@ -524,7 +526,7 @@ Like, share and subscribe for more.
 
 ## 8. CLIP: twelve Vikings, one bowl
 
-- File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 32510034 bytes, FIXED drawing Dec 27, 13:10, do not use an older download; seamless loop: do not trim)
+- File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 32510034 bytes, FIXED drawing on Dec 27, do not use an older download; seamless loop: do not trim)
 - Status: READY. Made on Dec 27 at Stefan's request, he forwards it to Duet after watching it
 - Day: Sunday, December 27, 2026, 20:30, after the long video
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post

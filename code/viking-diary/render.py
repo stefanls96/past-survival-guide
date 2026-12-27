@@ -150,7 +150,7 @@ def ledb(c,x,y,s):
 @sh(T(17,"brick",0,-.75),(1.7,1.95,960,420))
 def _(c,t,u,d):B(c,"grad");k=T(17,"brick");P(c,960,AHN,t,ex("shock",look=(.1,1),mo=0),s=.95,ra=(150,290) if t<k else (120,110+14*abs(sin((t-k)*9))),rh="drz");ledb(c,962,950-800*.95+2,.90);t>k and L("TOK TOK",t,k,hx("bfe4ff"),1520,260,110,1e9,.1);sneg(c,t);return ZIM(960,480)
 @sh(T(17,"have",0,-.15),(1.25,1.35,900,600))
-def _(c,t,u,d):B(c,"vtent");P(c,760,AHN,t,ex("sad",look=(.7,.5)),s=.84,la=(40,300),ra=(210,300),lh="mah",rh="mah",lean=.08);ledb(c,772,950-800*.84+4,.80*(1-.25*sm(u/d)));[(c.new_path(),E(c,770+(j*31%90)-40,500+280*((t*1.2+j/4)%1)**2,5,8),c.set_source_rgba(.6,.85,1,.9),c.fill()) for j in range(4)];logor(c,1180,920,1.1,t);return TOP(1150,760,900,.35)
+def _(c,t,u,d):B(c,"vtent");P(c,760,AHN,t,ex("sad",look=(.7,.5)),s=.84,la=(40,300),ra=(210,300),lh="mah",rh="mah",lean=.08);ledb(c,796,950-800*.84+4,.80*(1-.25*sm(u/d)));[(c.new_path(),E(c,770+(j*31%90)-40,500+280*((t*1.2+j/4)%1)**2,5,8),c.set_source_rgba(.6,.85,1,.9),c.fill()) for j in range(4)];logor(c,1180,920,1.1,t);return TOP(1150,760,900,.35)
 @sh(T(18),(1.1,1.16,1000,540),"w")
 def _(c,t,u,d):
     B(c,"grad");k=T(18,"die");A(c,560,t,ex("worry",look=(.9,0)) if t<k else ex("shock",look=(.9,0),mo=.1),who=AHN);[P(c,x,NOM[j],t,ex("smile",t,j==0,look=(-.9,0)) if t<k else ex("grin",look=(-.9,0)),fl=-1,seed=j,ra=(180,200+20*sin(t*5)) if j==0 else None,rh="mah") for j,x in enumerate((1000,1280,1540))];sneg(c,t);L("WAIT FOR SPRING",t,T(18,"wait"),CR,960,110,110,T(18,"if"));L("OR YOU'LL DIE :)",t,k,RED,960,110,120);return ZIM()
@@ -189,7 +189,7 @@ def _(c,t,u,d):
 def _(c,t,u,d):B(c,"stepa");P(c,760,VOD,t,ex("shout",t,1,look=(.9,0)),s=.88,ra=(150,300+20*sin(t*8)),rh="mah");P(c,1190,AHN,t,ex("wow",look=(-.9,0),mo=.05),s=.88,fl=-1);return DAN(960,480,800)
 @sh(T(24,"they"),(1.0,1.04,960,560))
 def _(c,t,u,d):
-    B(c,"stepa");a=T(24,"if");[P(c,x,NOM[j],t,ex("shock" if t<a else "angry",look=(.9,.1),mo=.4 if t<a else 0),ra=(200,250),rh="pok" if j==0 else "drz",held=sekira if t>a and j==1 else None,seed=j) for j,x in enumerate((260,510,760))];P(c,1420,AHN,t,ex("smile",look=(-.6,.4)) if t<a else ex("shock",look=(-.9,0)),fl=-1,la=(-60,230),ra=(110,230),lh="mah",rh="mah")
+    B(c,"stepa");a=T(24,"if");[P(c,x,NOM[j],t,ex("shock" if t<a else "angry",look=(.9,.1),mo=.4 if t<a else 0),ra=(236,300),rh="pok" if j==0 else "drz",held=sekira if t>a and j==1 else None,seed=j) for j,x in enumerate((260,510,760))];P(c,1420,AHN,t,ex("smile",look=(-.6,.4)) if t<a else ex("shock",look=(-.9,0)),fl=-1,la=(-60,230),ra=(110,230),lh="mah",rh="mah")
     for j in range(9):h=(t*.8+j/9)%1;zv(c,1420+130*cos(j*2.4+t),620-330*h,16*sin(pi*h),hx("c8a0ff") if t>a else hx("a8dcea"))
     L("MAGIC?!",t,T(24,"magic"),hx("d8b0ff"),960,110,140,a);L("A SPELL!",t,a,RED,960,110,140);return DAN()
 def zv(c,x,y,z,col):fillp(c,[(x,y-z),(x+z*.25,y-z*.25),(x+z,y),(x+z*.25,y+z*.25),(x,y+z),(x-z*.25,y+z*.25),(x-z,y),(x-z*.25,y-z*.25)],col) if z>.5 else 0
@@ -248,7 +248,7 @@ def _(c,t,u,d):B(c,"kralj");k=T(36,"letter");q=sk(t,k,.2,.15,.2);kralj(c,1150,t,
 def _(c,t,u,d):
     B(c,"kralj");k=T(36,"about");q=sk(t,k,.2,.2,.2);kralj(c,1200,t,ex("shout",t,talk(36,t),look=(-.8,.1)),s=1.0,la=ap((-190,280),(-250,90),q),heldl=pismo if t<k+.12 else None,lh="mah",lean=-.08*q);h=cl((t-k-.12)/.6)
     A(c,560,t,ex("shock",look=(.9,-.1),mo=.1) if h<1 else ex("flat",look=(0,0)),s=.74)
-    if t>k+.12:c.save();c.translate(960-400*h,400-160*sin(pi*h)-60*h);c.rotate(-7*h if h<1 else -.3);pismo(c,0,30,0,0);c.restore()
+    if t>k+.12:c.save();c.translate(960-400*h,400-160*sin(pi*h)-60*h);c.rotate(-7*h if h<1 else -.3);pismo(c,0,106,0,0);c.restore()
     return TOP(1000,560,800)
 @sh(T(37),(1.5,1.6,700,420))
 def _(c,t,u,d):B(c,"kralj");A(c,700,t,ex("sad",look=(.1,.6)),s=.9);L("HE'S RIGHT",t,T(37,"right"),CR,1500,290,110,1e9,-.04);return TOP(700,480,600)
@@ -268,7 +268,7 @@ def _(c,t,u,d):
 @sh(T(41),(1.0,1.0,960,560),"w")
 def _(c,t,u,d):B(c,"obala");brod(c,1250-60*sm(u/d),760,.78,t);brod(c,420+50*sm(u/d),700,.5,t+1);x=lambda t:(hod(t,T(41),1.5,150,480),GY);A(c,x,t,ex("wow",look=(.9,-.3)),walk=ide(t,T(41),1.5));L("SHIPS...",t,T(41,"ships"),CR,960,110,130);return DAN()
 @sh(T(41,"and",1),(1.25,1.0,1200,430,1060,540))
-def _(c,t,u,d):B(c,"obala");brod(c,960,760,.85,t);[P(c,x,VK[j],t,ex("smug",look=(-.5,0)),s=.98,y=990,seed=j,ra=(190,250),held=(sekira,mac,sekira,mac)[j]) for j,x in enumerate((560,900,1240,1580))];L("VIKINGS",t,T(41,"vikings"),YL,960,840,170);return DAN(1000,540)
+def _(c,t,u,d):B(c,"obala");brod(c,960,760,.85,t);[P(c,x,VK[j],t,ex("smug",look=(-.5,0)),s=.98,y=990,seed=j,ra=(224,318),held=(sekira,mac,sekira,mac)[j]) for j,x in list(enumerate((470,850,1230,1610)))[::-1]];L("VIKINGS",t,T(41,"vikings"),YL,960,840,170);return DAN(1000,540)
 @sh(T(42),(1.5,1.75,760,420),"w")
 def _(c,t,u,d):B(c,"obala");A(c,760,t,ex("wow",look=(.9,-.4),mo=.5),s=.9,la=(-10,230),ra=(60,230),lh="mah",rh="mah");[zv(c,760+260*cos(j*1.05+t),330+190*sin(j*1.05+t),16+8*sin(t*5+j),YL) for j in range(6)];return DAN(760,480,700)
 @sh(T(43),(1.0,1.05,960,540))
@@ -338,7 +338,7 @@ def _(c,t,u,d):
     L("NICE HAIR",t,T(52,"comb"),YL,960,840,120,k);L("...IN THE BOWL",t,k,RED,960,840,130);return TOP(960,600)
 def cesalj(c,x,y,a,b):obj(c,lambda:c.rectangle(x-46,y-30,80,24),hx("f0e4cc"),LN,5);[tap(c,[(x-42+q*12,y-8),(x-42+q*12,y+8),(x-42+q*12,y+20)],6,hx("d8c8a8"),1,1,1) for q in range(7)]
 @sh(T(53),(1.35,1.5,760,480))
-def _(c,t,u,d):B(c,"vtent");e=T(53,"eleven",0,-.4);j=4 if t<e else 0;P(c,1180,VK[j],t,ex("grin",look=(-.7,.3)),s=.86,fl=-1,seed=j,la=(-60,300),ra=(90,300),lh="mah",rh="mah");zdela(c,1160,640,.85,t,1);A(c,640,t,ex("shock",look=(.9,.2),mo=0),s=.86,lean=-.04-.02*u);L("10" if t<e else "11",t,T(53) if t<e else e,YL,1180,170,190);return TOP(900,560,700)
+def _(c,t,u,d):B(c,"vtent");e=T(53,"eleven",0,-.4);j=4 if t<e else 0;P(c,1180,VK[j],t,ex("grin",look=(-.7,.3)),s=.86,fl=-1,seed=j,la=(-96,372),ra=(96,372),lh="mah",rh="mah");zdela(c,1180,585,.62,t,1);A(c,640,t,ex("shock",look=(.9,.2),mo=0),s=.86,lean=-.04-.02*u);L("10" if t<e else "11",t,T(53) if t<e else e,YL,1180,170,190);return TOP(900,560,700)
 @sh(T(54),(1.0,1.0,960,540))
 def _(c,t,u,d):
     a,b=T(54,"i've",1),T(54,"i've",2);k=0 if t<a else 1 if t<b else 2;B(c,("pust","zima","kralj")[k])
@@ -495,7 +495,7 @@ def pozar(c,t,g,vet=0,x=960):
     for j in range(60):h=(t*(.35+.5*r_.random())+r_.random())%1;X=x+(r_.random()-.5)*900+420*vet*h+30*sin(t*4+j);c.new_path();E(c,X,880-900*h,3+4*r_.random(),3+3*r_.random());c.set_source_rgba(1,.75,.3,(1-h)*g);c.fill()
 @sh(T(84),(1.2,1.35,800,500),"f")
 def _(c,t,u,d):B(c,"noc");A(c,760,t,ex("sad",look=(.8,-.1),mo=0),la=(-60,360),ra=(60,360),held=lambda c,x,y,a,b:prazna(c,x,y),s=.86);iskre(c,t);return VAT(1300,560,1100,0)
-def prazna(c,x,y):c.save();c.translate(x,y);c.rotate(-.1);obj(c,lambda:(path(c,[(-110,-50),(-60,-76,-20,-66,0,-46),(20,-66,60,-76,110,-50),(110,46),(60,24,20,30,0,50),(-20,30,-60,24,-110,46)]),c.close_path()),hx("f6ecd0"),hx("4a3020"),6,lambda:soft(c,0,0,18,70,hx("b89a6a"),.8));c.restore()
+def prazna(c,x,y):c.save();c.translate(x,y-46);c.rotate(-.1);obj(c,lambda:(path(c,[(-110,-50),(-60,-76,-20,-66,0,-46),(20,-66,60,-76,110,-50),(110,46),(60,24,20,30,0,50),(-20,30,-60,24,-110,46)]),c.close_path()),hx("f6ecd0"),hx("4a3020"),6,lambda:soft(c,0,0,18,70,hx("b89a6a"),.8));c.restore()
 def iskre(c,t):
     r_=random.Random(7)
     for j in range(40):h=(t*(.2+.3*r_.random())+r_.random())%1;c.new_path();E(c,1900-2000*h*(.4+.6*r_.random()),900-800*r_.random()-160*h,3,3);c.set_source_rgba(1,.72,.3,.8*(1-h));c.fill()

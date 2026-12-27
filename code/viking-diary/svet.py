@@ -118,7 +118,7 @@ def vatra(c,x,y,s,t,n=5,w=1):
 def logor(c,x,y,s,t):
     [obj(c,lambda:(c.save(),c.translate(x+q*30*s,y),c.rotate(r_),c.rectangle(-80*s,-13*s,160*s,26*s),c.restore()),hx("6a4228"),hx("2a180e"),4) for q,r_ in((-.6,.3),(.6,-.3),(0,0))];vatra(c,x,y-14*s,s,t,4,.8)
 def knj(c,x,y,a,b,rot=-.1,s=1):
-    c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);obj(c,lambda:(path(c,[(-110,-50),(-60,-76,-20,-66,0,-46),(20,-66,60,-76,110,-50),(110,46),(60,24,20,30,0,50),(-20,30,-60,24,-110,46)]),c.close_path()),hx("f6ecd0"),hx("4a3020"),6,lambda:(soft(c,0,0,18,70,hx("b89a6a"),.8),[tap(c,[(-94,-36+q*18),(-60,-46+q*18),(-20,-32+q*18)],4,hx("5a4434"),.8,1,1) for q in range(4)],[tap(c,[(20,-32+q*18),(60,-46+q*18),(94,-36+q*18)],4,hx("5a4434"),.8,1,1) for q in range(3)]));c.restore()
+    c.save();c.translate(x,y-46*s);c.rotate(rot);c.scale(s,s);obj(c,lambda:(path(c,[(-110,-50),(-60,-76,-20,-66,0,-46),(20,-66,60,-76,110,-50),(110,46),(60,24,20,30,0,50),(-20,30,-60,24,-110,46)]),c.close_path()),hx("f6ecd0"),hx("4a3020"),6,lambda:(soft(c,0,0,18,70,hx("b89a6a"),.8),[tap(c,[(-94,-36+q*18),(-60,-46+q*18),(-20,-32+q*18)],4,hx("5a4434"),.8,1,1) for q in range(4)],[tap(c,[(20,-32+q*18),(60,-46+q*18),(94,-36+q*18)],4,hx("5a4434"),.8,1,1) for q in range(3)]));c.restore()
 def pero(c,x,y,a,b):
     c.save();c.translate(x-4,y-10);c.rotate(.5);obj(c,lambda:(path(c,[(-3,30),(-16,-20,-18,-80,6,-120),(22,-80,16,-20,3,30)]),c.close_path()),hx("f4f0e6"),hx("4a4454"),4,lambda:tap(c,[(0,28),(0,-40),(4,-112)],3,hx("8a8490"),.9,1,1));c.restore()
 def sekira(c,x,y,a,b,s=1):
@@ -131,7 +131,7 @@ BT=[0]
 def rog(c,x,y,a,b):
     c.save();c.translate(x,y);obj(c,lambda:(path(c,[(-26,-70),(26,-70),(34,-10,20,40,-30,70),(-10,20,-18,-20,-26,-70)]),c.close_path()),hx("e4d4b0"),hx("4a3424"),5,lambda:soft(c,16,10,18,50,hx("8a7050"),.7));obj(c,lambda:E(c,0,-70,28,9),hx("d8a840"),hx("4a3010"),5);c.restore()
 def pismo(c,x,y,a,b):
-    c.save();c.translate(x+6,y-30);obj(c,lambda:c.rectangle(-70,-90,140,190),hx("f8ecca"),hx("5a3a20"),5,lambda:(soft(c,-60,60,60,70,hx("d0b484"),.8),[tap(c,[(-52,-62+q*22),(0,-65+q*22),(52-(q%3)*22,-62+q*22)],5,hx("6a4a34"),.85,1,1) for q in range(6)]));obj(c,lambda:c.rectangle(-80,-104,160,22),hx("a87040"),hx("3a2010"),5);obj(c,lambda:c.rectangle(-80,90,160,22),hx("a87040"),hx("3a2010"),5);obj(c,lambda:E(c,36,70,15,15),hx("b8322e"),hx("4a1014"),4);c.restore()
+    c.save();c.translate(x+6,y-106);obj(c,lambda:c.rectangle(-70,-90,140,190),hx("f8ecca"),hx("5a3a20"),5,lambda:(soft(c,-60,60,60,70,hx("d0b484"),.8),[tap(c,[(-52,-62+q*22),(0,-65+q*22),(52-(q%3)*22,-62+q*22)],5,hx("6a4a34"),.85,1,1) for q in range(6)]));obj(c,lambda:c.rectangle(-80,-104,160,22),hx("a87040"),hx("3a2010"),5);obj(c,lambda:c.rectangle(-80,90,160,22),hx("a87040"),hx("3a2010"),5);obj(c,lambda:E(c,36,70,15,15),hx("b8322e"),hx("4a1014"),4);c.restore()
 def zdelaR(c,x,y,a,b):zdela(c,x+30,y-60,.80,BT[0],BT[1] if len(BT)>1 else .6)
 BT.append(.6)
 def prsten(c,x,y,s,n,k=1):
