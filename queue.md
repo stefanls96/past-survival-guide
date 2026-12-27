@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. All three are `READY`. Show him the schedule, wait for his yes, then schedule. The long YouTube video for today (item 7) is finished and on `HOLD` until Stefan watches it. Shorts for Dec 30 and Dec 31 are not made yet.
+5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. All three are `READY`. Show him the schedule, wait for his yes, then schedule. The long YouTube video for today (item 7) is finished and on `HOLD` until Stefan chooses the title. Shorts for Dec 30 and Dec 31 are not made yet.
 6. December has 7 posts left: 5 shorts and the long video use 6.
 
 **Every video from now on**
@@ -51,7 +51,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 (proposed) | YouTube only | long video, 9:58 | HOLD, finished, waiting for Stefan to watch it and choose the title |
+| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 (proposed) | YouTube only | long video, 9:58 | HOLD, watched by Stefan, title not chosen yet |
 | 5 | `man-in-a-box.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 4 | `fake-spies.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
@@ -94,6 +94,12 @@ Rules for videos from Jan 7 on:
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
 - Things in the hands are drawn in front of the arm and the palm. Only the fingers go over a handle, and only the thumb over a flat or big thing (`ravno()` in `code/lik/lik3.py`).
+
+### Stefan's notes on the long Viking video (Dec 27), fix in every next video
+
+- Some parts are boring. Before drawing, mark every stretch of about 20 seconds without a new event, joke or surprise, and cut or change it.
+- The voices of the king and the other characters are bad. Try several voices for each character and send Stefan short samples before the whole recording. If none is good, the narrator says the line.
+- Drawing mistakes: arms on the wrong side of the body, hands visible through papers. Check every shot with a hand target or a held thing at FULL size, at the start, middle and end of the move, not only on small overview sheets.
 
 ### Learned until Dec 26 (use for reworking items 4-6 and for everything after)
 
@@ -478,7 +484,7 @@ Based on a true story.
 ## 7. LONG VIDEO: the man who met the Vikings
 
 - File: `viking-diary.mp4` (9:58, HORIZONTAL 1920x1080, 95 MB)
-- Status: HOLD. Finished Dec 27, Stefan has not watched it yet
+- Status: HOLD. Stefan watched it on Dec 27 and accepts it as it is. Title not chosen yet
 - Day: Sunday, December 27, 2026, 18:00 (proposed, not confirmed)
 - Networks: YouTube only
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
