@@ -14,7 +14,8 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, and Stefan approved them on Dec 27, titles are chosen, but the days and order are not decided. Do not schedule them. Wait until the status here says `READY`.
+5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. All three are `READY`. Show him the schedule, wait for his yes, then schedule. Shorts for Dec 30 and Dec 31 and a long YouTube video for today are being made; they are not in the table until they are finished.
+6. December has 7 posts left: 5 shorts and the long video use 6.
 
 **Every video from now on**
 
@@ -49,9 +50,9 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
-| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
-| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, video approved by Stefan Dec 27, title chosen, day not chosen yet |
+| 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 5 | `man-in-a-box.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 4 | `fake-spies.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -65,7 +66,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-OLD DATES, the days of items 4-6 are open again since Dec 27. First weeks: shorts on Dec 30 (spy, item 4), Dec 31 (man in a crate, item 5), Jan 1 (ship disguised as an island, item 6), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+OLD DATES, replaced on Dec 27 by the table above. First weeks: shorts on Dec 30 (spy, item 4), Dec 31 (man in a crate, item 5), Jan 1 (ship disguised as an island, item 6), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ### Next three shorts (stories agreed Dec 24, nothing made yet, do not schedule)
 
@@ -374,8 +375,8 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
-- Day: not decided
+- Status: READY. Stefan approved the video and the title on Dec 27
+- Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
@@ -407,8 +408,8 @@ Based on a true story.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
-- Day: not decided
+- Status: READY. Stefan approved the video and the title on Dec 27
+- Day: Monday, December 28, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 500 ms
@@ -442,8 +443,8 @@ Based on a true story.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: HOLD. Stefan approved the video on Dec 27. Title chosen, day not chosen yet
-- Day: not decided
+- Status: READY. Stefan approved the video and the title on Dec 27
+- Day: Sunday, December 27, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 4300 ms
