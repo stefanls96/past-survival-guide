@@ -151,7 +151,7 @@ Number twelve.
 
 And the girl walks up to me, and she holds it out. And everybody's looking.
 
-And I say, thank you so much. But I've just eaten.
+So I take the bowl. And I look inside. And something in there looks back at me.
 
 That night I wrote it down. The dirtiest people God ever made. I underlined it.
 
@@ -253,6 +253,8 @@ But a thousand years later, when somebody wants to know how the Vikings really b
 And if they want to know how they washed.
 
 Well. They have to ask me that, too.
+
+So like, share, and subscribe for more. And please. Get your own bowl.
 
 ## Invented for fun
 

@@ -1,4 +1,5 @@
 from svet import *
+from lss import lss
 TXT=json.load(open("txt.json"));VO=json.load(open("vo.json"))
 for q,m in enumerate(VO):
     if m["who"] in "KVGA":a=TXT[q].split();a[0]='"'+a[0];a[-1]+='"';TXT[q]=" ".join(a)
@@ -25,9 +26,10 @@ def zlo(c,t):logor(c,960,985,.0,t)
 # ================================================================ 1 the bowl
 def umiva(c,x,t,j,u,faza):
     """one Viking and what he does with the water: 0 face, 1 hair, 2 nose, 3 spit"""
-    if faza==0:q=abs(sin(u*7));person(c,(x,GY),.92,VK[j],t,ex("smile",lid=1),la=(-60,210-150*q),ra=(86,210-150*q),lh="mah",rh="mah",lean=.05,seed=j,head=.10*sin(u*7))
-    elif faza==1:person(c,(x,GY),.92,VK[j],t,ex("grin",lid=.8),la=(-120,-10+50*sin(u*13)),ra=(130,-10+50*cos(u*13)),lh="mah",rh="mah",lean=.05,seed=j,head=.12*sin(u*13))
-    elif faza==2:q=sm(u/.35);person(c,(x,GY),.92,VK[j],t,ex("angry",lid=1,mo=0),ra=(70,130),rh="mah",la=(-120,430),lean=.12*q,head=.16*q,seed=j,sq=1-.04*sin(max(0,u-.35)*30)*(u<.8))
+    N=dict(VK[j],lice=(-1,1))
+    if faza==0:q=.5+.5*sin(u*15);person(c,(x,GY),.92,N,t,ex("smile",lid=1),la=(-44,58-62*q),ra=(92,-4+62*q),lh="mah",rh="mah",lean=.05,seed=j,head=.06*sin(u*7.5))
+    elif faza==1:person(c,(x,GY),.92,N,t,ex("grin",lid=.8),la=(-104,-34+34*sin(u*13)),ra=(122,-34+34*cos(u*13)),lh="mah",rh="mah",lean=.05,seed=j,head=.10*sin(u*13))
+    elif faza==2:q=sm(u/.35);person(c,(x,GY),.92,dict(VK[j],lice=(1,)),t,ex("angry",lid=1,mo=0),ra=(74,64),rh="drz",la=(-120,430),lean=.12*q,head=.16*q,seed=j,sq=1-.04*sin(max(0,u-.35)*30)*(u<.8))
     else:q=dr(u,.0,.25);person(c,(x,GY),.92,VK[j],t,ex("wow",mo=.5) if u<.45 else ex("grin",look=(.8,0)),la=(-150,440),ra=(150,440),lean=.14*q-.10*dr(u,.5,.3),head=.18*q-.1*dr(u,.5,.3),seed=j)
 def kapi(c,x,y,u,n,col,vx=300,vy=-300,seed=1):
     r_=random.Random(seed)
@@ -38,7 +40,7 @@ def kapi(c,x,y,u,n,col,vx=300,vy=-300,seed=1):
 def _(c,t,u,d):
     B(c,"vtent");sator(c,t,6,lambda j:ex("grin" if (int(t*2)+j)%3 else "laugh",look=(-.3,.5)));A(c,200,t,ex("shock",look=(.9,.5),mo=.1));k=dr(t,T(0,"one"),.25);BT[1]=.55;zdela(c,960,770-20*sin(pi*k)*(k<1),1.25,t,.55);L("12 VIKINGS",t,-1,YL,960,110,120,T(0,"and"));L("1 BOWL",t,T(0,"one"),RED,960,110,150);return TOP(960,700)
 @sh(T(1),(1.25,1.32,1000,520),"w")
-def _(c,t,u,d):B(c,"vtent");umiva(c,900,t,0,u,0);zdela(c,1010,800,1.3,t,.2);kapi(c,1000,660,u%.45,12,hx("a8dcea"),200,-400,int(u/.45));[P(c,x,VK[j],t,ex("smile",look=(-.6,.4)),seed=j) for j,x in((1,1420),(2,1680))];return TOP(960,620)
+def _(c,t,u,d):B(c,"vtent");umiva(c,900,t,0,u,0);zdela(c,1010,800,1.3,t,.2);kapi(c,990,500,u%.45,12,hx("a8dcea"),200,-400,int(u/.45));[P(c,x,VK[j],t,ex("smile",look=(-.6,.4)),seed=j) for j,x in((1,1420),(2,1680))];return TOP(960,620)
 @sh(T(1,"then"),(1.35,1.38,1000,480))
 def _(c,t,u,d):B(c,"vtent");umiva(c,900,t,0,u,1);zdela(c,1010,800,1.3,t,.4);kapi(c,960,420,u%.3,10,hx("a8dcea"),500*(-1)**int(u/.3),-500,int(u/.3));return TOP(960,620)
 @sh(T(1,"blows")-.35,(1.5,1.62,1000,480))
@@ -324,7 +326,7 @@ def _(c,t,u,d):B(c,"vtent");k=T(49,"morning");[P(c,VX[j]+40,VK[j],t+j,ex("sleep"
 def _(c,t,u,d):B(c,"vtent");zdela(c,960,740,1.6,t,.95);L("THE BOWL",t,T(50,"bowl"),RED,960,420,130);return TOP(960,700)
 @sh(T(51),(1.3,1.4,1000,520))
 def _(c,t,u,d):
-    B(c,"vtent");k=T(51,"cold");v=t-k;q=sm(v/.3);person(c,(900,GY),.92,VK[5],t,ex("sad",lid=.6,look=(.3,.5)) if v<0 else ex("shout",lid=1,mo=.9),la=(-150,440),ra=(110,200),rh="mah",lean=-.08*(v<0 and v>-.4)+.16*q,head=.2*q,seed=5);zdela(c,1040,800,1.3,t,.97);kapi(c,985,360,v-.02,30,hx("c8d468"),420,120,8);L("9",t,T(51,"nine"),YL,440,300,240);L("ACHOO!",t,k,GR,1430,260,150,1e9,.12);return TOP(960,620)
+    B(c,"vtent");k=T(51,"cold");v=t-k;q=sm(v/.3);person(c,(900,GY),.92,dict(VK[5],lice=(1,)),t,ex("sad",lid=.6,look=(.3,.5)) if v<0 else ex("shout",lid=1,mo=.9),la=(-150,440),ra=ap((76,66),(214,300),dr(v,-.05,.12)),rh="drz" if v<0 else "mah",lean=-.08*(v<0 and v>-.4)+.16*q,head=.2*q,seed=5);zdela(c,1040,800,1.3,t,.97);kapi(c,985,360,v-.02,30,hx("c8d468"),420,120,8);L("9",t,T(51,"nine"),YL,440,300,240);L("ACHOO!",t,k,GR,1430,260,150,1e9,.12);return TOP(960,620)
 @sh(T(52),(1.2,1.25,960,520),"w")
 def _(c,t,u,d):
     B(c,"vtent");k=T(52,"into")
@@ -350,8 +352,18 @@ def _(c,t,u,d):
     B(c,"vtent");BT[0]=t;BT[1]=1.;x=lambda t:(hod(t,T(56),1.1,1300,870),GY);q=dr(t,T(56,"holds"),.4);P(c,x,ROB,t,ex("calm",look=(-.8,0)),fl=-1,walk=ide(t,T(56),1.1),s=.72,la=(-30,300),ra=(130,300),lh="mah",rh="mah");zdela(c,x(t)[0]-90-50*sm(q),640,.72,t,1);A(c,500,t,ex("shock",look=(.9,.4),mo=.1),s=.80,lean=-.10*sm(q));k=T(56,"and",1);[P(c,xx_,VK[j],t,ex("grin",look=(-.9,0)),fl=-1,seed=j) for j,xx_ in((0,1290),(1,1480),(2,1670),(5,1850))];L("13",t,T(56,"holds",0,.2),RED,500,130,190);return TOP(760,600,800)
 @sh(T(56,"and",2,-.15),(1.15,1.3,1240,440))
 def _(c,t,u,d):B(c,"vtent");[P(c,x,VK[j],t,ex("grin",look=(-.7,.1),mo=.5),s=.90,seed=j,fl=-1) for j,x in((0,800),(1,1030),(2,1260),(3,1490),(4,1720))];return TOP(1240,480,800)
-@sh(T(57),(1.45,1.45,740,470),"w")
-def _(c,t,u,d):B(c,"vtent");k=T(57,"but");A(c,620,t,ex("grin",t,talk(57,t),look=(.6,0)) if t<k else ex("smile",look=(.5,0),smile=1,mo=.35*(talk(57,t) and sin(t*14)>0)),s=.86,ra=(180,210+8*sin(t*6)) if t<k else (30,350+10*sin(t*9)),rh="mah");P(c,1040,ROB,t,ex("flat",look=(-.8,0)),fl=-1,s=.76);zdela(c,930,620,.72,t,1);L("I'VE EATEN!",t,T(57,"eaten",0,-.2),GR,1010,190,100);return TOP(760,520,700)
+@sh(T(57),(1.35,1.45,760,470),"w")
+def _(c,t,u,d):B(c,"vtent");q=sm(u/.55);A(c,560,t,ex("worry",look=(.7,.5)),s=.86,la=ap((-60,330),(14,372),q),ra=ap((230,340),(282,366),q),lh="mah",rh="mah");P(c,1080,ROB,t,ex("flat",look=(-.8,0)),fl=-1,s=.76);zdela(c,890-200*q,600-22*q,.74,t,1);return TOP(760,520,700)
+def pogled(c,t,x,yb,sb,sa,hy,F,la=(-322,352),ra=(326,352)):
+    """Ahmad leans over the big bowl"""
+    A(c,x,t,F,s=sa,y=hy+800*sa,lh="mah",rh="mah",la=la,ra=ra)
+@sh(T(57,"and"),(1.0,1.14,960,590))
+def _(c,t,u,d):B(c,"vtent");pogled(c,t,960,0,0,1.05,410-16*sm(u/d),ex("worry",look=(0,1),mo=.05));zdela(c,960,790,2.6,t,1);return TOP(960,600,760)
+@sh(T(57,"and",1),(1.14,1.34,960,610))
+def _(c,t,u,d):
+    B(c,"vtent");k=T(57,"something");m=T(57,"looks");z=M[57]["e"];q=.42*sm((t-k)/.5)+.58*sm((t-m)/.45);v=dr(t,z-.05,.18);bl=max(math.exp(-((t-z-.42)/.07)**2),math.exp(-((t-z-.72)/.07)**2))
+    lx=0 if t<k+.45 else -.9 if t<k+.8 else .9 if t<m+.15 else 0;ly=.1 if t<m+.35 else -.75
+    pogled(c,t,960,0,0,1.05,394-24*v,mixx(ex("worry",look=(0,1),mo=.05),ex("shock",look=(0,1),mo=.12),v));zdela(c,960,790,2.6,t,1);oci(c,960,790,2.6,q,t,lx,ly,bl);return TOP(960,640,760)
 @sh(T(58),(1.05,1.15,900,560),"f")
 def _(c,t,u,d):pisanje(c,t,ex("angry",look=(.2,.9),mo=0) if t<T(58,"underlined") else ex("smug",look=(.2,.7)),1);L("\"DIRTIEST. EVER.\"",t,T(58,"dirtiest"),CR,1350,300,110);t>T(58,"underlined") and lik.TX.append((lambda c,tt:tap(c,[(970,368),(970+380*cl((t-T(58,"underlined"))/.3),372),(970+760*cl((t-T(58,"underlined"))/.3),366)],12,RED,1,1,1),0,0,0,t,0,0,0));return TOP(760,560,650,.25)
 def pisanje(c,t,F,pis=1,bk_="vtent"):
@@ -548,6 +560,12 @@ def _(c,t,u,d):B(c,"vtent");sator(c,t,6,lambda j:ex("grin",look=(-.3,.5)));zdela
 @sh(T(100),(1.35,1.5,800,480))
 def _(c,t,u,d):
     B(c,"vtent");BT[0]=t;k=T(100,"too",0,-.05);P(c,1290,VK[0],t,ex("grin",look=(-.8,.1),mo=.5),s=.88,fl=-1,seed=0,la=(20,300),ra=(230,290),lh="mah",rh="mah");zdela(c,1040,620,.85,t,1);A(c,660,t,ex("flat",look=(0,0),mo=.25 if talk(100,t) and sin(t*13)>0 else 0) if t<k+.5 else ex("smug",look=(0,0),lid=.4),s=.88,head=.04*sin(t*2));lik.pil=0;return TOP(860,540,700)
+@sh(T(101),(1.0,1.04,960,560),"w")
+def _(c,t,u,d):
+    B(c,"vtent");k=T(101,"and",1);q=dr(t,k,.25);[P(c,x,VK[j],t,ex("grin",look=(-.7,.1)) if t<k else ex("sad",look=(-.8,.3)),s=.80,seed=j,fl=-1) for j,x in((0,1330),(2,1560),(3,1770))]
+    A(c,560,t,ex("smile",t,talk(101,t),look=(.1,0)) if t<k else ex("smug",t,talk(101,t),look=(.5,0)),s=.88,la=ap((-120,430),(-86,372),q),ra=ap((190,170+12*sin(t*6)),(122,366),q),lh="mah",rh="mah")
+    if q>0:zdela(c,576,574+60*(1-bk(q)),.62*bk(q),t,0,0)
+    W3=(T(101,"like"),T(101,"share"),T(101,"subscribe"));lik.TX.append((lambda c,tt:lss(c,t,W3,k+.15,960,840,.95,0),0,0,0,t,0,0,0));return TOP(860,560,900)
 S.sort(key=lambda q:q[0]);SHT=[q[0] for q in S];FN=[q[1] for q in S];CMS=[q[2] for q in S]
 import lik3
 for j,q in enumerate(S):

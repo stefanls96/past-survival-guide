@@ -14,8 +14,11 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. The warship and the long video are `SCHEDULED`, box and spy are `READY`. Show him the schedule, wait for his yes, then schedule. The long YouTube video for today (item 7) is `SCHEDULED`, 18:00, before the warship. Shorts for Dec 30 and Dec 31 are not made yet.
-6. December has 7 posts left: 5 shorts and the long video use 6.
+5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is not made yet. The long video (item 7) stays today at 18:00.
+6. The warship is still scheduled for today at 20:30. Order of work: first schedule the clip for today 20:30, then MOVE the warship post to Dec 28, 20:30. Never two shorts at the same time.
+7. The long video has a NEW FILE (new end of the bowl scene, "like, share, subscribe" at the end). Replace the video in the post scheduled for 18:00. If that cannot be finished before 17:30, leave the old one.
+8. December has 7 posts left: 5 shorts and the long video use 6.
+9. From today every description has the line "Like, share and subscribe for more." It is already written in the items below.
 
 **Every video from now on**
 
@@ -50,10 +53,11 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 9:58 | SCHEDULED |
-| 5 | `man-in-a-box.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 4 | `fake-spies.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | SCHEDULED, replace the video file |
+| 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | READY |
+| 6 | `island-warship.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED for Dec 27, move to Dec 28 |
+| 5 | `man-in-a-box.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -94,6 +98,12 @@ Rules for videos from Jan 7 on:
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
 - Things in the hands are drawn in front of the arm and the palm. Only the fingers go over a handle, and only the thumb over a flat or big thing (`ravno()` in `code/lik/lik3.py`).
+
+### Like, share, subscribe (Stefan, Dec 27)
+
+- In every new video: in a dramatic pause, or under a line of the story, three ribbons LIKE, SHARE, SUBSCRIBE fly in, get pressed and fly out, then the story goes on. Code: `code/lik/lss.py`. Best when the line is part of the joke ("Like, share, subscribe, and pray for me").
+- A big build-up needs a real payoff. "Thank you, but I've just eaten" was too weak after the whole bowl scene.
+- Hands that touch the face go in FRONT of the head: `lice=(-1,1)` in the person (`code/lik/lik3.py`).
 
 ### Stefan's notes on the long Viking video (Dec 27), fix in every next video
 
@@ -383,7 +393,7 @@ Sponge or broken pot: what would you choose?
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
 - Status: READY. Stefan approved the video and the title on Dec 27
-- Day: Tuesday, December 29, 2026, 20:30
+- Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
@@ -397,6 +407,8 @@ He was paid to spy on London. He had never been there. 🕵️
 Which lie would you never believe: the wine in Glasgow, or the widow's pension?
 
 Based on a true story.
+
+Like, share and subscribe for more.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
@@ -416,7 +428,7 @@ Based on a true story.
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
 - Status: READY. Stefan approved the video and the title on Dec 27
-- Day: Monday, December 28, 2026, 20:30
+- Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 500 ms
@@ -430,6 +442,8 @@ His friends nailed the lid shut and mailed him to Philadelphia. 📦
 Would you stay in that box for 27 hours?
 
 Based on a true story.
+
+Like, share and subscribe for more.
 ```
 
 - Hashtags: #history #blackhistory #storytime #historyfacts
@@ -450,8 +464,8 @@ Based on a true story.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 27, 20:30
-- Day: Sunday, December 27, 2026, 20:30
+- Status: SCHEDULED in Metricool for Dec 27, 20:30. MOVE to Dec 28, 20:30, and change the description to the one below
+- Day: Monday, December 28, 2026, 20:30 (moved from Dec 27)
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 4300 ms
@@ -465,6 +479,8 @@ Enemy planes everywhere, so the captain said: cut down the trees. 🌴
 Would you stay on the ship, or leave with the other half?
 
 Based on a true story.
+
+Like, share and subscribe for more.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
@@ -483,8 +499,8 @@ Based on a true story.
 
 ## 7. LONG VIDEO: the man who met the Vikings
 
-- File: `viking-diary.mp4` (9:58, HORIZONTAL 1920x1080, 95 MB)
-- Status: SCHEDULED in Metricool, Dec 27, 18:00
+- File: `viking-diary.mp4` (10:06, HORIZONTAL 1920x1080, 95,466,823 bytes; the first version was 95,039,664 bytes)
+- Status: SCHEDULED in Metricool, Dec 27, 18:00, with the OLD file. Replace the video and the description, keep title, thumbnail, time and networks
 - Day: Sunday, December 27, 2026, 18:00
 - Networks: YouTube and Facebook, in ONE Metricool post. Facebook added on Dec 27 at Stefan's request: add it to the post already scheduled for 18:00, same title and description, never make a second post
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
@@ -496,11 +512,39 @@ Based on a true story.
 He was sent north with a letter, some presents, and money that never arrived. Then he met the Vikings. And their bowl. 🥣
 
 Based on a true story: the travel report of Ahmad ibn Fadlan, who left Baghdad in 921. The jokes and most of the conversations are ours.
+
+Like, share and subscribe for more.
 ```
 
 - Hashtags: #history #vikings #medieval
 - First comment: Be honest: would you use the bowl?
 - Text, facts, what is invented and sources: `draft-long-vikings.md`
+
+---
+
+## 8. CLIP: twelve Vikings, one bowl
+
+- File: `viking-bowl.mp4` (46 s, vertical 1080x1920, 33 MB, seamless loop: do not trim)
+- Status: READY. Made on Dec 27 at Stefan's request, he forwards it to Duet after watching it
+- Day: Sunday, December 27, 2026, 20:30, after the long video
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- Cover: frame at 39600 ms (the eyes in the bowl)
+- Settings per network: see "Every video from now on"
+- Title, the same on all networks (YouTube adds " #shorts"): 12 Vikings, 1 Washing Bowl
+- Description, the same on all networks:
+
+```
+Twelve Vikings washed in this bowl. I'm number thirteen. 🥣
+
+The whole story is on our YouTube channel: Living With the Vikings as an Arab
+
+Like, share and subscribe for more.
+```
+
+- Hashtags: #history #vikings #medieval #historyfacts
+- First comment: What do you think is living in that bowl?
+- After it is out on YouTube, Stefan adds the long video by hand as "Related video" in YouTube Studio.
+- Based on Ibn Fadlan's report (the shared bowl). Invented: that the bowl came to him, the eyes. Sources: `draft-long-vikings.md`
 
 ---
 

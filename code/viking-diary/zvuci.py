@@ -70,7 +70,9 @@ lavor(S(50)+.3);frk(g_(51,"cold")-.35,.18);noise(300,5000,.40,.9,g_(51,"cold"),8
 for k in range(14):srce(S(53)+k*.62,.15+.008*k) if S(53)+k*.62<g_(54,"i've")-.1 else 0
 [pop(g_(54,"i've",k),.1) for k in(0,1,2)];vetar(g_(54,"i've",1),1.6,.18)
 for k in range(16):srce(g_(54,"and")+k*.52,.22) if g_(54,"and")+k*.52<S(57)-.2 else 0
-frk(S(55)+.75,.35);pljuv(S(55)+1.3,.25);[cipela(S(56)+.05+k*.26,.13) for k in range(4)];lavor(g_(56,"holds"),.6);zv4(g_(57,"eaten"),.06);ljudi("haha",g_(57,"eaten")+.7,.20)
+frk(S(55)+.75,.35);pljuv(S(55)+1.3,.25);[cipela(S(56)+.05+k*.26,.13) for k in range(4)];lavor(g_(56,"holds"),.6);pljus(S(57)+.3,.10)
+def blub(t,g=.2):sw(140,420,.16,g,t);sw(180,520,.10,g*.7,t+.13)
+blub(g_(57,"something"),.22);blub(g_(57,"looks"),.26);[pop(M[57]["e"]+k,.13) for k in(.42,.72)];ljudi("gasp",M[57]["e"]+.02,.28);sfx(modes([(98,1),(104,.8)],.9,3),g_(57,"something"),.16);blub(M[57]["e"]+1.05,.16)
 [noise(2400,7000,.07,.05,S(58)+k*.22) for k in range(13)];noise(1800,6000,.35,.14,g_(58,"underlined"))
 # 8 god
 ljudi("party",S(59),.10);[korak(S(60)+.4+k*.3,.12) for k in range(7)];drvo(g_(60,"big"),.6,.7);sfx(modes([(98,1),(147,.6)],1.2,2),g_(60,"big")+.1,.14);skripa(g_(60,"bows"),.25,.04)
@@ -96,3 +98,9 @@ plamen(S(84),S(91)-S(84),.22);plamen(S(90),S(91)-S(90),.45);vetar(S(90),S(91)-S(
 [noise(2400,7000,.07,.04,S(94)+k*.26) for k in range(6)];[pop(g_(94,z)) for z in("wild",)];pop(g_(94,"and"));papir(S(95),.5,.13);[pop(g_(95,z),.09) for z in("faces","silver","door")];lavor(g_(95,"bowl"),.6)
 sw(700,120,1.0,.07,g_(96,"lost"));papir(g_(96,"little")-.4,.9,.16);[cipela(g_(96,"until")+k*.22,.13) for k in range(6)];papir(g_(96,"opened"),.5,.16);noise(300,2500,.5,.10,g_(96,"opened"));zv4(g_(96,"there",1),.05)
 vetar(S(97),S(98)-S(97),.12);[korak(S(97)+.2+k*.5,.09) for k in range(9)];plamen(S(98),S(99)-S(98),.28);[noise(2400,7000,.07,.05,g_(98,"i'm")+k*.24) for k in range(8)];voda(S(99),S(100)-S(99)+2,.05);lavor(S(99)+.2,.5);frk(S(99)+1.1,.25);zv4(g_(100,"too")+.25,.06)
+
+# like, share, subscribe
+def lssz(T3,out):
+    for k,z_ in enumerate(T3):sw(420,1300,.16,.09,z_-.02);pop(z_+.30,.16);sfx(modes([((1046,1318,1568)[k],1),((2093,2637,3136)[k],.4)],.35,9),z_+.31,.07)
+    sw(1200,380,.22,.08,out)
+if len(M)>101:lssz([g_(101,q) for q in("like","share","subscribe")],g_(101,"and",1)+.15);lavor(g_(101,"bowl"),.5);zv4(g_(101,"bowl")+.1,.05);ljudi("haha",M[101]["e"]+.1,.18)

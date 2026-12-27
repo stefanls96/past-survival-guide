@@ -5,8 +5,9 @@ from math import atan2
 import numpy as np
 from lik3 import *
 from lik import PAPER as _P
-W,H=1920,1080
+W,H=(1080,1920) if os.environ.get("USPRAVNO") else (1920,1080)   # USPRAVNO=1: the same people, places and light for a vertical short
 for m_ in(lik,lik3):m_.W,m_.H=W,H
+KV="-crf 24 -maxrate 1500k -bufsize 4000k -g 60" if W>H else "-preset fast -crf 19 -maxrate 6000k -bufsize 9000k"
 PAP=cv2.resize(cv2.rotate(np.ascontiguousarray(_P),cv2.ROTATE_90_CLOCKWISE),(W,H)) if hasattr(_P,"shape") and _P.shape[0]!=H else _P
 Q_=8;yy,xx=np.mgrid[0:H//Q_,0:W//Q_].astype(np.float32)*Q_;VIG=np.clip(((xx/W-.5)**2*1.9+(yy/H-.47)**2*1.5)-.10,0,1)
 sf=C.ImageSurface(C.FORMAT_RGB24,W,H);cx=C.Context(sf)
@@ -33,6 +34,7 @@ lik3.hat=hat
 # ---------------------------------------------------------------- frame
 CAM=[None];SH=[];SCENE=[None];WHIP=set();FADE=set()
 def words(c,q,t,y=1012):
+    if H>W:return lik.words(c,q,t)
     c.select_font_face("Lilita One");z=60;c.set_font_size(z);s=" ".join(a for a,_ in q);tw=c.text_extents(s)[4]+.09*z*(len(q)-1);x=W/2-tw/2;sp_=c.text_extents(" ")[4]+.09*z
     for j,(a,ts) in enumerate(q):
         on=ts-.05<=t and (j+1==len(q) or t<q[j+1][1]-.05);c.select_font_face("Lilita One");c.set_font_size(z);wd=c.text_extents(a)[4];txt(c,a,x+wd/2,y,z,YL if on else (1,1,1),k=1+(.05*(1-cl((t-ts)/.18)) if on else 0));x+=wd+sp_
@@ -64,12 +66,12 @@ def go(scene,shots,cam):
         if A and A[0]=="shots":T=[SH[i]+((SH+[G.END])[i+1]-SH[i])*q for i in range(int(A[1]),min(int(A[2]),len(SH))) for q in((.3,.85) if len(A)>3 else (.6,))]
         else:T=[float(x) for x in A]
         r_=[]
-        for t in T:im=cv2.resize(frame(t),(480,270),interpolation=3);cv2.putText(im,f"{sum(t>=k for k in SH)-1}  {t:.1f}",(8,22),0,.6,(255,255,255),2);r_.append(im)
+        for t in T:im=cv2.resize(frame(t),(480,270) if W>H else (324,576),interpolation=3);cv2.putText(im,f"{sum(t>=k for k in SH)-1}  {t:.1f}",(8,22),0,.6,(255,255,255),2);r_.append(im)
         while len(r_)%5:r_.append(r_[0]*0)
         cv2.imwrite("st.jpg",np.vstack([np.hstack(r_[j:j+5]) for j in range(0,len(r_),5)]),[1,88]);print(len(SH),"shots",N,"frames")
-    elif md=="b":cv2.imwrite("big.jpg",np.vstack([cv2.resize(frame(float(x)),(1280,720),interpolation=3) for x in sys.argv[2:]]),[1,92])
+    elif md=="b":cv2.imwrite("big.jpg",np.vstack([cv2.resize(frame(float(x)),(1280,720) if W>H else (1080,1920),interpolation=3) for x in sys.argv[2:]]),[1,92])
     else:
-        a,b,o=int(sys.argv[2]),min(int(sys.argv[3]),N),sys.argv[4];p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r 30 -i - -vf scale=out_color_matrix=bt709 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -preset veryfast -crf 24 -maxrate 1500k -bufsize 4000k -g 60 -pix_fmt yuv420p tmp_{o}",shell=True,stdin=subprocess.PIPE)
+        a,b,o=int(sys.argv[2]),min(int(sys.argv[3]),N),sys.argv[4];p=subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r 30 -i - -vf scale=out_color_matrix=bt709 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -preset veryfast {KV} -pix_fmt yuv420p tmp_{o}",shell=True,stdin=subprocess.PIPE)
         for i in range(a,b):p.stdin.write(cv2.cvtColor(frame(i/30),cv2.COLOR_BGR2RGB).tobytes())
         p.stdin.close();assert p.wait()==0;os.rename("tmp_"+o,o)
 # ---------------------------------------------------------------- wide backgrounds

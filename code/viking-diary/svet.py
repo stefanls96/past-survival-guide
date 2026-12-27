@@ -36,6 +36,19 @@ def zdela(c,x,y,s,t,mut=.5,bubl=1):
         for j in range(4):h=(t*.7+j/4)%1;c.new_path();E(c,-90+j*58,-6-26*h,9*(1-h*.4),9*(1-h*.4));c.set_source_rgba(*lic(wt_,.4),.8*(1-h));c.fill_preserve();c.set_source_rgba(*shc(wt_,.6),.8*(1-h));c.set_line_width(3);c.stroke()
         for j in range(3):h=(t*.4+j/3)%1;tap(c,[(-60+j*60,-30-90*h),(-46+j*60+14*sin(t*3),-60-90*h),(-64+j*60,-92-90*h)],8,hx("9aa84a"),.55*sin(pi*h),.2,.2)
     c.restore()
+def oci(c,x,y,s,q,t,lx=0,ly=0,bl=0):
+    """two eyes that come up out of the dirty water; call right after zdela with the same x,y,s. q 0-1 how far up, bl 0-1 closed"""
+    if q<=0:return
+    c.save();c.translate(x,y);c.scale(s,s);g=hx("8a9a4a");dk=hx("2c3214")
+    for j in(1,.6):c.new_path();E(c,0,6,(74+26*sin(t*2)*.3)*q/j*.9,13*q/j*.9);c.set_source_rgba(*lic(g,.45),.7);c.set_line_width(3);c.stroke()
+    for h in(-1,1):
+        c.save();c.new_path();c.rectangle(-150,-140,300,140+8);c.clip();X,Y=h*31,34-52*q+1.5*sin(t*3+h)
+        obj(c,lambda:E(c,X,Y,29,31),hx("fbf6da"),dk,5,lambda:soft(c,X-14,Y+20,34,14,hx("b8b878"),.8))
+        c.new_path();E(c,X+10*lx,Y+10*ly,11,13);c.set_source_rgb(*hx("a83a2a"));c.fill();c.new_path();E(c,X+10*lx,Y+10*ly,6,9);c.set_source_rgb(.06,.04,.05);c.fill();c.new_path();E(c,X+10*lx-4,Y+10*ly-6,3.4,3.4);c.set_source_rgb(1,1,1);c.fill()
+        c.save();c.new_path();E(c,X,Y,29,31);c.clip();c.rectangle(X-40,Y-40,80,16+62*bl);c.set_source_rgb(*g);c.fill();tap(c,[(X-32,Y-24+62*bl),(X,Y-20+62*bl),(X+32,Y-24+62*bl)],5,dk,1,1,1);c.restore();c.new_path();E(c,X,Y,29,31);c.set_source_rgb(*dk);c.set_line_width(5);c.stroke();c.restore()
+        for m in range(3):h_=(t*.5+m/3+h*.2)%1;tap(c,[(X-20+m*18,Y-26),(X-20+m*18,Y-20+14*h_)],6,lic(g,.2),.9*q,1,.6)
+        c.new_path();E(c,X,9,34*q,6*q);c.set_source_rgba(*mix(g,(1,1,.8),.2),.95);c.fill()
+    c.restore()
 def brod(c,x,y,s,t,jed=1,st=1,fl=1,rot=0,senk=0):
     """a Viking ship; y is the water line"""
     c.save();c.translate(x,y);c.scale(fl*s,s);c.rotate(rot);w=hx("8a5a34");ln=hx("2e1c12")

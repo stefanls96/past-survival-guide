@@ -34,6 +34,10 @@ def times(a,words):
     return t,miss,[q[0] for q in h]
 import hashlib
 def get(m,tx):
+    if "//" in tx:
+        a,b=tx.split("//");q=[get(m,a.strip()),get(b[0],b[2:].strip())];n_=[z/np.sqrt((z[np.abs(z)>.01]**2).mean())*.1*10**(d/20) for z,d,_ in q];return np.concatenate([n_[0],np.zeros(int(.28*24000),np.float32),n_[1]]).astype(np.float32),0,0
+    return get1(m,tx)
+def get1(m,tx):
     """every line is kept in cache/, so changing one line records only that line"""
     os.makedirs("cache",exist_ok=True);f="cache/"+hashlib.md5(repr((m,tx,MOOD.get(m),WHO.get(m),SAY)).encode()).hexdigest()+".npz"
     if os.path.exists(f):z=np.load(f);return z["a"],float(z["db"]),float(z["s"])
@@ -43,7 +47,7 @@ if len(sys.argv)>1:
 M=[];O=[];t=0.;ch="";TX=[]
 for x in T:
     if isinstance(x,str):ch=x[2:];CH=t;print("==",x,round(t,1));continue
-    m,tx,gap=x;a,db,s=get(m,tx);a=librosa.resample(a,orig_sr=24000,target_sr=SR);on=np.where(np.abs(a)>.01*np.abs(a).max())[0];a=a[max(0,on[0]-900):on[-1]+3000].copy();a*=.1/np.sqrt((a[np.abs(a)>.01]**2).mean())*10**(db/20);z=np.linspace(0,1,600);a[:600]*=z;a[-1500:]*=np.linspace(1,0,1500)
+    m,tx,gap=x;a,db,s=get(m,tx);tx=re.sub(r"//. ","",tx);a=librosa.resample(a,orig_sr=24000,target_sr=SR);on=np.where(np.abs(a)>.01*np.abs(a).max())[0];a=a[max(0,on[0]-900):on[-1]+3000].copy();a*=.1/np.sqrt((a[np.abs(a)>.01]**2).mean())*10**(db/20);z=np.linspace(0,1,600);a[:600]*=z;a[-1500:]*=np.linspace(1,0,1500)
     w=tx.split();T0,mi,h=times(a,w);print(f"{t:6.1f} {m} {len(w)/(len(a)/SR)*60:4.0f} wpm r{s:5.1f} {tx[:60]}",("| MISSING "+str(mi)+" heard: "+" ".join(h)) if mi else "",flush=True)
     M.append(dict(s=t,e=t+len(a)/SR,who=m,ch=ch,w=[(cl(q),t+z) for q,z in zip(w,T0)]));O+=[a,np.zeros(int(gap*SR))];t+=len(a)/SR+int(gap*SR)/SR;TX.append(tx)
 v=np.concatenate(O);np.save("vo.npy",v.astype(np.float32));json.dump(M,open("vo.json","w"));json.dump(TX,open("txt.json","w"));print("length",round(t,1),"s",round(sum(len(q.split()) for q in TX)/t*60),"wpm")

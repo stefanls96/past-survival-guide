@@ -1,5 +1,6 @@
 """The narration, one line per breath: (mood, text on screen, text to say if different, pause after)
-moods: n normal, f fast/annoyed, w whisper, s slow/serious, h happy/amazed, d dry joke, and other people: K king, V viking, G guide (interpreter), A old man from Baghdad"""
+moods: n normal, f fast/annoyed, w whisper, s slow/serious, h happy/amazed, d dry joke, and other people: K king, V viking, G guide (interpreter), A old man from Baghdad
+"//w" inside a line: short silence, then the rest in another mood"""
 T=[
 "# 1 The bowl",
 ("n","There are twelve Vikings in this tent. And one bowl of water.",.25),
@@ -65,7 +66,7 @@ T=[
 ("n","I've crossed deserts. I've crossed frozen rivers. I've stood in front of an angry king with no money. And I have never been this scared.",.40),
 ("w","Number twelve.",.45),
 ("n","And the girl walks up to me, and she holds it out. And everybody's looking.",.50),
-("n","And I say, thank you so much. But I've just eaten.",.60),
+("n","So I take the bowl. And I look inside. //w And something in there looks back at me.",1.50525),
 ("d","That night I wrote it down. The dirtiest people God ever made. I underlined it.",.80),
 "# 8 The wooden god",
 ("n","But you know what? I stayed. Because the longer I looked, the less I understood.",.40),
@@ -113,5 +114,6 @@ T=[
 ("n","The last page is missing. So nobody knows if I ever got home.",.55),
 ("n","But a thousand years later, when somebody wants to know how the Vikings really burned their dead, they have to ask me. I'm the only one who was standing there with a pen.",.55),
 ("n","And if they want to know how they washed.",.45),
-("d","Well. They have to ask me that, too.",.6),
+("d","Well. They have to ask me that, too.",.55),
+("n","So like, share, and subscribe for more. //d And please. Get your own bowl.",.6),
 ]

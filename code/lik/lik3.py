@@ -152,9 +152,9 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
         if h=="open":return "mah"
         return "mir" if q is None or q[1]>400 else "drz"
     ho=held
-    for side,tg in((-1,la),(1,ra)):
+    def _ruk(side,tg):
         if tg is None:
-            if K:continue                                       # arms rest inside the cloak
+            if K:return                                       # arms rest inside the cloak
             if wk>.05:tg=(side*(128*W_)+sw*70*(1 if side<0 else -1),462-abs(sw)*20)
             elif sit:tg=(side*78,474+2*sin(t*2+side))
             elif P["top"]=="suit" and side<0:tg="dz"
@@ -172,6 +172,9 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
         else:rukav(c,side,S,El,Wr,sc,k_,sk_,None if P["top"] in("shirt","uniform") and not P.get("cuff") else cu if P["top"]!="coat" else hx("f8f2e4"),w0=68*(.4+.6*W_),w1=48,btn=GOLD if P["top"]=="uniform" else shc(sc,.6) if P["top"] in("suit","coat") else sc,stripe=P.get("prug",0))
         c.restore()
         if ho_:g_=T2.GDE[0];ho_(c,Hn[0],Hn[1],a,b);ruka(c,g_[0],g_[1],g_[2],"palac" if getattr(ho_,"ravno",0) else "prsti",*g_[3:])   # the thing is in front of the arm, only fingers cover it
+    _nap=P.get("lice",())                                             # sides whose arm goes in FRONT of the head (washing the face, holding the nose)
+    for side,tg in((-1,la),(1,ra)):
+        if side not in _nap:_ruk(side,tg)
     if K:plast3(c,P,a,b,yb)
     okovr(c,P)
     c.save();c.translate(a*.10,br+b*.10);c.translate(2,8);c.translate(0,130);c.rotate(head+a*.0012+wk*.03*sin(ph*2));c.scale(hc,hc);c.translate(0,-130);hood=P.get("hat")=="hood";hat(c,P,a,b,0);face(c,P,F["sho"],F["smile"],F["mo"],F["lid"],F["look"],F["brow"],F["frown"],F["turn"],seed)
@@ -182,6 +185,8 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
         extras(c,dict(P,hat=None),F,1);monm(c,P,a,b)
     else:extras(c,P,F,1);hat(c,P,a,b,1)
     c.restore();c.save();c.translate(0,br*.5);hat(c,P,a,b,2);c.restore()
+    for side,tg in((-1,la),(1,ra)):
+        if side in _nap:_ruk(side,tg)
     if K:obj(c,lambda:E(c,22,224,12,12),GOLD,hx("5a3a10"),L*.8,lambda:soft(c,18,219,6,6,(1,1,.9),.9))
     c.restore();mx.LW=3.4
 lik_person=person
