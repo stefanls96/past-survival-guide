@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. All three are `READY`. Show him the schedule, wait for his yes, then schedule. The long YouTube video for today (item 7) is finished and `READY`, 18:00, before the warship. Shorts for Dec 30 and Dec 31 are not made yet.
+5. NEW, Stefan, Dec 27: one video every day from today until Dec 31, at 20:30. Order: warship (item 6) TODAY, box (item 5) Dec 28, spy (item 4) Dec 29. The warship and the long video are `SCHEDULED`, box and spy are `READY`. Show him the schedule, wait for his yes, then schedule. The long YouTube video for today (item 7) is `SCHEDULED`, 18:00, before the warship. Shorts for Dec 30 and Dec 31 are not made yet.
 6. December has 7 posts left: 5 shorts and the long video use 6.
 
 **Every video from now on**
@@ -50,8 +50,8 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
-| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube only | long video, 9:58 | READY |
+| 6 | `island-warship.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube only | long video, 9:58 | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 | 4 | `fake-spies.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
@@ -450,7 +450,7 @@ Based on a true story.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: READY. Stefan approved the video and the title on Dec 27
+- Status: SCHEDULED in Metricool, Dec 27, 20:30
 - Day: Sunday, December 27, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -484,7 +484,7 @@ Based on a true story.
 ## 7. LONG VIDEO: the man who met the Vikings
 
 - File: `viking-diary.mp4` (9:58, HORIZONTAL 1920x1080, 95 MB)
-- Status: READY. Stefan accepted the video and chose the title on Dec 27. He has not confirmed the time yet, ask him together with the schedule
+- Status: SCHEDULED in Metricool, Dec 27, 18:00
 - Day: Sunday, December 27, 2026, 18:00
 - Networks: YouTube only
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
