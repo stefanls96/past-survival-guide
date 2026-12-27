@@ -42,6 +42,7 @@ The five newer videos (`christmas-banned`, `roman-toilet`, `fake-spies`, `man-in
 | `glumci.py`, `town.py` | The cast and their clothes |
 | `rprops.py`, `sprops.py`, `props.py`, `xprops.py` | Objects and backgrounds |
 | `zvuk.py`, `ljudi.npz` | Sound effects and crowd voices |
+| `glas.py`, `petlja.py`, `muz.py`, `vrh.py` | Newer way (Dec 27, last three videos): several voices, word times, music and sound that wrap around for a seamless loop, peak limiter |
 
 Each video folder also has `PLAN.md` (what moves, where the light is, camera and sound for every shot) and `zvuci.py` (its sound effects). `render.py` writes the times of all events to `ev.json`, so picture and sound always match.
 

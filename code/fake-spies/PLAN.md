@@ -1,19 +1,21 @@
-# Fake spies: plan for every shot
-| Moment | Movement | Light on | Camera | Sound |
-|---|---|---|---|---|
-|Two medals|each medal drops in and swings|Juan and the medals|slow push, jolt|medal, bell|
-|Three times no|walks in, asks, the officer's hand cuts the air three times, Juan shrinks|the officer|closer with every no|steps, three stamps|
-|Send me to London|asks, then jumps with joy when he gets the ticket|Juan, then the ticket|small push|steps, paper, bell|
-|Never went|the plane turns around and goes home, cross lands on London|the plane|jolt|engine, thud|
-|Tourist guide|the book fills the picture, then he writes and new agents appear on the wall|the book, then his desk|in and out|book, pencil|
-|Wine in Glasgow|words land one by one, then three men dance and clink|the paper, the glasses|slow push|pencil, glasses, cheer|
-|They believed it|stamp lands, he nods|the report|jolt|stamp|
-|Invented helpers|ghosts pop out of his hand, then 27, then all vanish|the ghosts|pulls back|pops, rising count, falling sound|
-|Paid for all|coins fly to people who are not there|the coins|push|coins|
-|Sick, then dead|he coughs in bed, the stone falls, Juan takes off his hat|the bed, the moon|jolt|cough, heavy thud, sad notes|
-|Pension for a widow|the bag swings forward, the widow fades away|the bag, then the empty place|small push|coins, falling sound|
-|Hired|they walk up and shake hands|the hands|jolt|steps, cheer|
-|D-Day|boats roll in, water and sand jump|the beach|rocking|sea, engines, booms|
-|Only a trick|Juan talks on the radio, waves leave the antenna|Juan|slow push|Morse|
-|Wrong place|soldiers sleep, a butterfly passes, then they jump|the soldiers|pulls back, jolt|snoring, gasp|
-|Two medals again|same picture as the start, so the video loops|Juan|still|medals, laugh|
+# Fake spies: plan for every shot (new version, Dec 27)
+
+Fast comedy, many short pictures and dialogue. Trick at the start: "London" is a painted board that falls over. First picture = a photo on the wall in Berlin, the camera flies into it at the end. No swastikas; Hitler and the King are never drawn, only gloved hands with medals.
+
+| Second | What happens | Text on screen |
+|---|---|---|
+| 0 | Juan writes in front of London, a hand drops money | SPY IN LONDON |
+| 3.0 | the painted London falls over, there is a sunny room behind it | NEVER BEEN THERE |
+| 3.6 | he waves, then shows a tourist guide | PORTUGAL / HIS ONLY SOURCE |
+| 6.1-10.6 | asks the British, three stamps | HIRE ME! / NO. NO. NO. |
+| 10.6-16 | Germans give ink and money | INVISIBLE INK / AND CASH |
+| 16-20.7 | no secrets, then a light bulb | ZERO SECRETS / MAKE IT UP! |
+| 20.7-24.9 | dancing Scots with wine, a German writes it down | SECRET NO. 1 / WINE?! |
+| 24.9-30.4 | paper boats in a bowl, the navy finds one paper boat | HUGE CONVOY / NO CONVOY. |
+| 30.4-34.6 | the British find him | WHO IS THIS? / HIRED! |
+| 34.6-39 | 27 ghosts, paid one by one | 27 SPIES / SALARY x 27 |
+| 39-43.2 | a ghost sleeps through a fleet | BERLIN IS MAD |
+| 43.2-46.7 | phone call, split screen | "DEAD." |
+| 46.7-53.1 | newspaper, pension, the widow is Juan | SO SORRY / NO WIDOW. |
+| 53.1-59.1 | two medals | SAME JOB |
+| 59.1 | Berlin smiles at the photo, camera flies into it = first picture | SPY IN LONDON |

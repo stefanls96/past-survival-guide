@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. Items 4, 5 and 6 are on `HOLD`. Stefan wants them reworked first. Do not schedule the files that are in the repo now. Wait until the status here says `READY`.
+5. Items 4, 5 and 6 are on `HOLD`. The new versions are in the repo since Dec 27, but Stefan has not watched them, and the days, order and titles are not decided. Do not schedule them. Wait until the status here says `READY`.
 
 **Every video from now on**
 
@@ -49,9 +49,9 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 1 | `medieval-inn.mp4` | Thu, Dec 24, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 2 | `christmas-banned.mp4` | Fri, Dec 25, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
-| 5 | `man-in-a-box.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
-| 6 | `island-warship.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, will be reworked |
+| 4 | `fake-spies.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
+| 5 | `man-in-a-box.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
+| 6 | `island-warship.mp4` | not decided | YouTube, Instagram, TikTok, Facebook | single video | HOLD, new version finished Dec 27, waiting for Stefan to watch it |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -65,7 +65,7 @@ Only items in the table above are ready to post. This is the plan for what comes
 | Sunday | Long video, 8-10 min | YouTube, Facebook as a test | 15:00 |
 | Sunday | One clip from it, leads to the long video | all four | 20:30 |
 
-First weeks: shorts on Dec 30 (spy, item 4), Dec 31 (man in a crate, item 5), Jan 1 (ship disguised as an island, item 6), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
+OLD DATES, the days of items 4-6 are open again since Dec 27. First weeks: shorts on Dec 30 (spy, item 4), Dec 31 (man in a crate, item 5), Jan 1 (ship disguised as an island, item 6), Jan 7, Jan 8 and Jan 9. The others are not finished yet; do not schedule them until they appear in the table above as READY. First long video and its clip on Jan 10, made from the best of the first three shorts. The best of the Jan 7-9 shorts becomes the long video on Jan 17, and so on every week.
 
 ### Next three shorts (stories agreed Dec 24, nothing made yet, do not schedule)
 
@@ -111,7 +111,7 @@ What our own numbers say (early, few videos):
 - LENGTH, corrected Dec 27: shorter is not proven better. The history hits last 34 to 98 seconds, most about 60. Studies contradict each other. Take as long as the story keeps giving something new.
 - Hits are partly luck: the channel with 5.2M for one Short got 3,266 for the next one; its middle result is about 29,000 (11 Shorts). Another has a middle result of about 7,000 (18 Shorts) and two above 500,000. Judge the channel after about 20 videos.
 - Demand for the three held stories (vidIQ title search, not complete): island warship is the strongest (851K on a channel with 1.2K subscribers, posted Dec 13). Mailed-in-a-box stories work (1.2M for Brian Robson), the Henry Brown ones we found only about 26K. Garbo is the weakest (best found 82K).
-- Our warship text is too close to that 851K video by accident (same first line idea, "islands do not move", "only the island made it"). It must get another structure before it goes out.
+- The old warship text was too close to that 851K video by accident. The new version (Dec 27) follows a pilot who sees the island twice, and has other jokes and another ending.
 - Proposed, NOT approved by Stefan yet: order warship, box, spy.
 - Pauses between sentences take about 29% of the Roman and Christmas videos. No pause at all in the first 5 seconds, and about half as much later.
 - "2 AM: A or B?" did best on Instagram: most views and likes, 31 s average watch time. The viewer is the main character and has to choose.
@@ -373,68 +373,37 @@ Sponge or broken pot: what would you choose?
 
 ## 4. He Invented 27 Spies. Germany Paid Them All.
 
-- File: `fake-spies.mp4` (59 s, vertical 1080x1920, 33 MB)
-- Day: Wednesday, December 30, 2026, 20:30
-- Networks: YouTube, Instagram, TikTok, Facebook
+- File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
+- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Day: not decided
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
-- Cover: frame at 4300 ms
-
-### YouTube
-
-- Type: Short, public, not made for kids, category Education
-- Title: He Invented 27 Spies. Germany Paid Them All. #shorts
-- Description:
-
-```
-Juan Pujol García, codename Garbo, spied on London without ever being there. He made it all up, and got a medal from both sides.
-
-```
-
-- Hashtags: #history #ww2 #spy
-- First comment: Which lie would you never have believed: the wine in Glasgow, or the widow's pension?
-
-### Instagram
-
-- Type: Reel, also shown in feed, AI label on
-- Title: none
-- Description:
+- Cover: frame at 1000 ms
+- Settings per network: see "Every video from now on"
+- Title, not chosen yet (YouTube adds " #shorts"): He Spied on London Without Ever Being There
+- Other titles for Stefan to choose from:
+  - He Invented 27 Spies. Germany Paid Them All.
+  - Germany Paid 27 Spies Who Didn't Exist
+  - The Spy Who Used a Tourist Guide
+  - I Spied on London From Portugal
+  - His Fake Spy Died. Germany Paid the Widow.
+  - The Worst Spy in London Was Not in London
+  - He Got a Medal From Both Sides
+  - How to Get Paid for a Job You Never Did
+  - Berlin Believed Everything He Wrote
+- Description, the same on all networks:
 
 ```
-27 spies. Not one of them was real. And he still got paid for all of them. 🕵️
+He was paid to spy on London. He had never been there. 🕵️
 
-The true story of Juan Pujol García, codename Garbo.
+Which lie would you never believe: the wine in Glasgow, or the widow's pension?
+
+Based on a true story.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
-- First comment: none
-
-### TikTok
-
-- AI label on, public
-- Title: He invented 27 spies and Germany paid them all
-- Description:
-
-```
-27 spies. Not one was real. 🕵️ The true story of Juan Pujol García, codename Garbo.
-```
-
-- Hashtags: #history #ww2 #spy #historyfacts
-- First comment: none
-
-### Facebook
-
-- Type: Reel
-- Title: He Invented 27 Spies. Germany Paid Them All.
-- Description:
-
-```
-He never went to London. He never met his 27 agents, because they did not exist. And he got a medal from both sides. 🕵️
-
-The true story of Juan Pujol García, codename Garbo.
-```
-
-- Hashtags: #history #ww2 #spy
-- First comment: none
+- First comment: Which lie would you never believe: the wine in Glasgow, or the widow's pension?
+- Invented for fun: the phone call ("How sick?"), that Berlin felt bad. The wine line is close to his real report, not word for word.
 
 ### Sources
 
@@ -442,72 +411,42 @@ The true story of Juan Pujol García, codename Garbo.
 - English Heritage (27 invented agents, all paid for by the Germans): https://english-heritage.org.uk/visit/blue-plaques/juan-pujol-garcia
 - The agent who "died" and the widow's pension: https://www.barcelona-metropolitan.com/features/a-master-of-disguise/
 
+
 ---
 
 ## 5. He Mailed Himself to Freedom in a Wooden Box
 
-- File: `man-in-a-box.mp4` (58 s, vertical 1080x1920, 30 MB)
-- Day: Thursday, December 31, 2026, 20:30
-- Networks: YouTube, Instagram, TikTok, Facebook
-- Story: single video, no other parts. The end runs into the start, so do not trim it.
-- Cover: frame at 3000 ms
-
-### YouTube
-
-- Type: Short, public, not made for kids, category Education
-- Title: He Mailed Himself to Freedom in a Wooden Box #shorts
-- Description:
-
-```
-In 1849, Henry Brown shipped himself from slavery in Virginia to freedom in Philadelphia. 27 hours in a box marked "this side up".
-
-```
-
-- Hashtags: #history #blackhistory #truestory
-- First comment: 27 hours in a three-foot box, and you cannot make a sound. Would you have dared?
-
-### Instagram
-
-- Type: Reel, also shown in feed, AI label on
-- Title: none
-- Description:
+- File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
+- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Day: not decided
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- Story: single video, no other parts
+- Cover: frame at 500 ms
+- Settings per network: see "Every video from now on"
+- Title, not chosen yet (YouTube adds " #shorts"): He Mailed Himself in a Wooden Box
+- Other titles for Stefan to choose from:
+  - He Mailed Himself to Freedom
+  - I Mailed Myself to Freedom
+  - Two Men Sat on This Box. Somebody Was Inside.
+  - 27 Hours Inside a Wooden Box
+  - "What's in the Box?" "Mail."
+  - The Box Said This Side Up. Nobody Cared.
+  - If He Coughs, It's Over
+  - The Most Dangerous Package in America
+  - Someone Knocked. The Box Answered.
+- Description, the same on all networks:
 
 ```
-The box said "this side up". Nobody read it. 📦
+His friends nailed the lid shut and mailed him to Philadelphia. 📦
 
-The true story of Henry "Box" Brown, 1849.
+Would you stay in that box for 27 hours?
+
+Based on a true story.
 ```
 
-- Hashtags: #history #blackhistory #truestory #historyfacts
-- First comment: none
-
-### TikTok
-
-- AI label on, public
-- Title: He mailed himself to freedom
-- Description:
-
-```
-The box said "this side up". Nobody read it. 📦 The true story of Henry "Box" Brown, 1849.
-```
-
-- Hashtags: #history #blackhistory #truestory #historyfacts
-- First comment: none
-
-### Facebook
-
-- Type: Reel
-- Title: He Mailed Himself to Freedom in a Wooden Box
-- Description:
-
-```
-His wife and children were sold away. So Henry Brown had himself nailed into a box and mailed to freedom. 📦
-
-Virginia to Philadelphia, 1849. 27 hours.
-```
-
-- Hashtags: #history #blackhistory #truestory
-- First comment: none
+- Hashtags: #history #blackhistory #storytime #historyfacts
+- First comment: Would you stay in that box for 27 hours?
+- Invented for fun: that he falls right back into the box (he did faint), "Who cares".
 
 ### Sources
 
@@ -517,72 +456,42 @@ Virginia to Philadelphia, 1849. 27 hours.
 - The two men who sat on the box: https://www.historynet.com/henry-box-brown-a-slave-signed-sealed-and-delivered
 - William Still, The Underground Rail Road, 1872 (opening the box, first words): https://hd.housedivided.dickinson.edu/node/22492
 
+
 ---
 
 ## 6. This Island Is a Warship
 
-- File: `island-warship.mp4` (57 s, vertical 1080x1920, 35 MB)
-- Day: Friday, January 1, 2027, 20:30
-- Networks: YouTube, Instagram, TikTok, Facebook
-- Story: single video, no other parts. The end runs into the start, so do not trim it.
-- Cover: frame at 2600 ms
-
-### YouTube
-
-- Type: Short, public, not made for kids, category Education
-- Title: This Island Is Actually a Warship #shorts
-- Description:
-
-```
-In 1942, the crew of the Dutch minesweeper Abraham Crijnssen covered their ship in trees and escaped to Australia as an island.
-
-```
-
-- Hashtags: #history #ww2 #navy
-- First comment: Would you have stayed on board, or gone when the captain said you could?
-
-### Instagram
-
-- Type: Reel, also shown in feed, AI label on
-- Title: none
-- Description:
+- File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
+- Status: HOLD. New version finished Dec 27, Stefan has not watched it yet
+- Day: not decided
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- Story: single video, no other parts
+- Cover: frame at 4300 ms
+- Settings per network: see "Every video from now on"
+- Title, not chosen yet (YouTube adds " #shorts"): He Turned His Warship Into an Island
+- Other titles for Stefan to choose from:
+  - This Island Is a Warship
+  - The Island That Moved Every Night
+  - How to Hide a Warship: Cut Down Every Tree
+  - The Pilot Saw This Island Twice
+  - Islands Don't Move. This One Did.
+  - The Craziest Order a Captain Ever Gave
+  - I Turned My Warship Into an Island
+  - They Laughed at His Trees
+  - The Enemy Flew Over It and Saw Nothing
+- Description, the same on all networks:
 
 ```
-Four ships tried to escape. Only the one dressed as an island made it. 🏝️
+Enemy planes everywhere, so the captain said: cut down the trees. 🌴
 
-The true story of the Abraham Crijnssen, 1942.
+Would you stay on the ship, or leave with the other half?
+
+Based on a true story.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
-- First comment: none
-
-### TikTok
-
-- AI label on, public
-- Title: This island is a warship
-- Description:
-
-```
-Four ships tried to escape. Only the one dressed as an island made it. 🏝️ The true story of the Abraham Crijnssen, 1942.
-```
-
-- Hashtags: #history #ww2 #navy #historyfacts
-- First comment: none
-
-### Facebook
-
-- Type: Reel
-- Title: This Island Is Actually a Warship
-- Description:
-
-```
-The captain gave the craziest order of the war: cut down trees. Eight days later, an island arrived in Australia. 🏝️
-
-The true story of the Dutch minesweeper Abraham Crijnssen, 1942.
-```
-
-- Hashtags: #history #ww2 #navy
-- First comment: none
+- First comment: Would you stay on the ship, or leave with the other half?
+- Invented for fun: the pilot, "Which ones?", the laughing captains.
 
 ### Sources
 
@@ -590,6 +499,7 @@ The true story of the Dutch minesweeper Abraham Crijnssen, 1942.
 - Australian Register of Historic Vessels (Captain Van Miert let men leave, arrival on March 15): https://arhv.sea.museum/en/objects/147219/abraham-crijnssen
 - Australian War Memorial: https://www.awm.gov.au/exhibitions/alliesinadversity/australia/crijnssen
 - The escape in detail: https://tracesofwar.com/articles/2728/Escape-of-Hr-Ms-Abraham-Crijnssen.htm
+
 
 ---
 

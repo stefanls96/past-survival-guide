@@ -134,7 +134,7 @@ def hat(c,P,a,b,layer):
             for Q,o in(([(-122,150),(-60,206),(20,220),(96,196),(128,140),(118,122),(60,158),(0,166),(-60,152),(-106,120)],0),([(-132,172),(-80,232),(10,252),(104,226),(140,168),(134,150),(92,198),(14,218),(-70,196),(-122,146)],1)):obj(c,lambda:smooth(c,Q),col,ln,L,lambda:(c.new_path(),path(c,[(-160,280),(-160,110),(-70,110),(-76,200,-40,240,-20,290)]),c.close_path(),c.set_source_rgb(*sd),c.fill(),soft(c,104,176+o*20,46,36,lt,.9)))
         return
     if layer==0:
-        if k=="coif" or P.get("long_hair"):
+        if (k=="coif" and not P.get("bezkose")) or P.get("long_hair"):
             obj(c,lambda:(path(c,[(-86,-60),(-120,10,-112,110,-92,176),(-66,180,-50,150,-48,100),(50,100),(54,150,70,172,88,164),(106,90,104,0,84,-70)]),c.close_path()),hc,dkn(hc,.36),L,lambda:soft(c,-90,60,50,130,shc(hc,.5),.9))
         return
     if layer!=1:return

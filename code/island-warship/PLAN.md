@@ -1,21 +1,22 @@
-# Island warship: plan for every shot
-| Moment | Movement | Light on | Camera | Sound |
-|---|---|---|---|---|
-|Just an island?|leaves fly off and it is a warship, then it hides again|the ship|jolt|leaves, gasp|
-|Don't look here|the captain comes out of the bush, looks left and right, finger on his lips|his eyes|slow push|leaves, shh|
-|Enemy everywhere|ships roll in, planes cross the sky|the fleet|pulls back|engines, low horn|
-|4 ships|appear one by one, lean back, then go|the ships|push|pops, horn|
-|Ship 1|the crew rows away first, then the ship blows up and sinks|the ship|jolt|oars, boom, bubbles|
-|Go if you want|the captain points, two walk away, one salutes|the captain|push to him|steps|
-|Craziest order|finger up, both sailors jump|the captain|jumps closer|bell, gasp|
-|Cut down trees|three axe hits with chips, the palm falls, dust|the palm|jolt at each hit|axe, creak, crash|
-|Branches, rocks|bushes land one by one, a sailor on a board paints the hull|the hull|slides with him|leaves, brush|
-|An island|a seagull believes it and lands|the island|push|seagull, bells|
-|One problem|the island moves, the seagull flies away|the island|still|splash, seagull|
-|Freeze|a plane passes, only the captain's eyes move|the plane, the captain|slow push|engine, cold bell|
-|Run|leans back, then hops over the waves|the moon and the island|rocks|splashes|
-|Two ships lost|one is hit, the other crew leaves first|each ship|jolt|gun, boom|
-|Water, beach, island|binoculars, a green check each time|inside the binoculars|whip between them|engine, pops|
-|Australia|kangaroo hops in, the captain jumps out and waves|both|slow push|hops, cheer|
-|Only 1 made it|three crosses land, the fourth picture grows|the fourth picture|jolts|stamps, bells|
-|Loop|same picture as the start|the island|same as the start|leaves|
+# Island warship: plan for every shot (new version, Dec 27)
+
+Pilot comedy. The viewer knows the island is a ship, the pilot does not. First picture = last picture: at the end the museum ship travels back in time (sky changes, planes come, the captain appears).
+
+| Second | What happens | Text on screen |
+|---|---|---|
+| 0 | planes and bombs, captain on the roof | NOWHERE TO HIDE |
+| 2.3 | the ship gets covered in trees | ...AN ISLAND?! |
+| 4.5 | the island sails at night | SHHH... |
+| 6.1-9.5 | the order, "Which ones?", "All of them." | NEW ORDER / EVERY TREE. |
+| 9.5 | half the crew rows away | HE'S CRAZY / WE QUIT! |
+| 12.3-16 | axe, palm falls, bushes swallow the sailor | CHOP CHOP / MORE!! |
+| 16 | the ship parks, a seagull believes it | PARKING... / DON'T MOVE |
+| 19.3-23.9 | pilot looks down, waves | JUST AN ISLAND / BYE ISLAND! |
+| 23.9 | engine starts | BRRRUM! |
+| 27-36 | pilot sees it again, today/yesterday, imagines the others laughing | WAIT. / ...RIGHT? / HA HA HA! |
+| 36-41.8 | other captains laugh, then the bottom of the sea | 2 DAYS LATER / OOPS. |
+| 41.8-48.5 | last island, red arrows point at the jungle | UH-OH. / WORST HIDING SPOT |
+| 48.5 | trees fly overboard | PLAN B: / RUN!!! |
+| 50.9-55.7 | nine days, kangaroo | DAY 9 / WE MADE IT |
+| 55.7-59.3 | museum, disappointed visitor | REAL SHIP / 0 TREES |
+| 59.3 | back in time = first picture | NOWHERE TO HIDE |

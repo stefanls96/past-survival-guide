@@ -1,12 +1,23 @@
-import supertonic,numpy as np,json,soundfile as sf,librosa
-from faster_whisper import WhisperModel
-T=supertonic.TTS();SR=44100
-L=['This man got a medal from Hitler. And a medal from Britain. For the same job.', 'Nineteen forty one. Hwan wants to spy for Britain. They say no. Three times.', 'So he goes to the Germans, and says: send me to London!', 'They say yes. But Hwan never goes to London. He sits in Portugal, with a tourist guide, and makes everything up.', 'He even writes that men in Glasgow would do anything for a leeter of wine. In Scotland!', 'And the Germans believe him.', 'So he invents a helper. Then another. In the end, he has twenty seven. Not one of them exists. And the Germans pay for them all.', 'One day, a fake agent misses big news. Hwan says he got sick. Then, that he died.', 'So the Germans agree to pay a pension. To his widow. Who also does not exist.', 'By now, Britain has finally hired him.', 'Then comes D-Day. Hwan tells the Germans: Normandy is only a trick! And they keep whole divisions waiting in the wrong place.', 'For that, Germany gives him a medal. And so does Britain.']
-
-st=T.get_voice_style("M5");m=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=2);t=.15;out=[np.zeros(int(.15*SR))];M=[]
-for l in L:
-    w,_=T.synthesize(l,st,total_steps=16,speed=1.12,lang="en",silence_duration=.22);a=np.asarray(w).ravel();on=np.where(np.abs(a)>.01)[0];a=a[max(0,on[0]-2500):on[-1]+4000].copy();a*=.1/np.sqrt((a[np.abs(a)>.01]**2).mean())
-    x,_=m.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),language="en",word_timestamps=True);M.append(dict(s=t,e=t+len(a)/SR,w=[(q.word.strip().lower().strip(".,:?!'"),float(q.start)+t) for y in x for q in y.words]));print(round(t,1),round(t+len(a)/SR,1)," ".join(q[0] for q in M[-1]["w"]))
-    out+=[a,np.zeros(int(.2*SR))];t+=len(a)/SR+.2
-np.save("vo.npy",np.concatenate(out));json.dump(M,open("vo.json","w"))
-print(t)
+import sys;sys.path.insert(0,"../lik")
+from glas import make
+J="bm_fable"
+make([("N","A man is getting paid to spy on London, and he has never been there. He's sitting in Portugal, with a tourist guide.",None,1,.12),
+("N","See, Hwan wanted to spy for the British, but they turned him down. Three times.","See, Juan wanted to spy for the British, but they turned him down. Three times.",1,.12),
+("N","So he told the Germans he was moving to London, and they gave him invisible ink, and a bag of cash.",None,1,.12),
+("N","Now he has to send them secrets, from a country he's never seen. So he makes them up.",None,1,.10),
+(J,"Men in Glasgow will do anything, for a litre of wine!","\"Men in Glasgow will do anything for a litre of wine!\"",1,.10),
+("N","Berlin writes that down.",None,1,.14),
+(J,"There's a huge convoy at sea!","\"There's a huge convoy at sea!\"",1,.08),
+("N","The German navy goes out to hunt it. There is no convoy.",None,1,.18),
+("N","That's when the British go:",None,1,.05),
+("bm_george","Okay, who is this guy?","\"Okay, who is this guy?\"",1.03,.08),
+("N","And they hire him.",None,1,.14),
+("N","Together, they invent twenty seven spies. And Germany pays for every single one.","Together, they invent 27 spies. And Germany pays for every single one.",1,.14),
+("N","Then one of them forgets to report an entire fleet. And Berlin is furious.",None,1,.12),
+(J,"He was sick.","\"He was sick.\"",1,.10),
+("bm_daniel","How sick?","\"How sick?\"",1,.22),
+(J,"Dead.","\"Dead.\"",.92,.26),
+("N","He even puts it in the newspaper. And the Germans feel so bad, that they pay his widow a pension.","He even puts it in the newspaper. And the Germans feel so bad that they pay his widow a pension.",1,.16),
+("N","There is no widow.",None,1,.24),
+("N","By the end of the war, he has a medal from Hitler, and a medal from the King of England. For the same job.",None,1,.14)],
+"And Berlin still has no idea, that")

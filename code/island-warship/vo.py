@@ -1,12 +1,18 @@
-import supertonic,numpy as np,json,soundfile as sf,librosa
-from faster_whisper import WhisperModel
-T=supertonic.TTS();SR=44100
-L=['This island is a warship. And its captain hopes that nobody will notice.', 'March, nineteen forty two. The Japanese navy is everywhere. Four Dutch ships must escape to Australia.', 'The first one never leaves. Its own crew sinks it.', 'On the fourth one, Captain Van Meert tells his men: if you want to go, go.', 'Then, he gives the others the craziest order of their lives. Cut down trees!', 'They cover the whole ship in branches. They paint the hull to look like rocks. And the ship becomes an island.', 'There is just one problem. Islands do not move.', 'So by day, they stay near the shore, and freeze. And at night, the island runs away.', 'The other two ships go without branches. The Japanese sink one. The other is sunk by its own crew.', 'Only the island is left.', 'Day after day, planes search the sea for ships. They see water. They see a beach. They see an island.', 'Eight days later, the island arrives in Australia.', 'Four ships. Only one made it. Because nobody noticed, that']
-
-st=T.get_voice_style("M5");m=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=2);t=.05;out=[np.zeros(int(.05*SR))];M=[]
-for l in L:
-    w,_=T.synthesize(l,st,total_steps=16,speed=1.12,lang="en",silence_duration=.22);a=np.asarray(w).ravel();on=np.where(np.abs(a)>.01)[0];a=a[max(0,on[0]-2500):on[-1]+4000].copy();a*=.1/np.sqrt((a[np.abs(a)>.01]**2).mean())
-    x,_=m.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),language="en",word_timestamps=True);M.append(dict(s=t,e=t+len(a)/SR,w=[(q.word.strip().lower().strip(".,:?!'"),float(q.start)+t) for y in x for q in y.words]));print(round(t,1),round(t+len(a)/SR,1)," ".join(q[0] for q in M[-1]["w"]))
-    out+=[a,np.zeros(int(.2*SR))];t+=len(a)/SR+.2
-np.save("vo.npy",np.concatenate(out));json.dump(M,open("vo.json","w"))
-print(t)
+import sys;sys.path.insert(0,"../lik")
+from glas import make
+make([("N","A captain is trapped by enemy planes, so he turns his warship into an island, and sails it away at night.",None,1,.12),
+("bm_george","Cut down the trees!","\"Cut down the trees!\"",1.05,.08),
+("am_puck","Which ones?","\"Which ones?\"",1.05,.12),
+("bm_george","All of them.","\"All of them.\"",.95,.16),
+("N","Half the crew thinks he's lost his mind, and they leave. The other half cuts, until there's a jungle, where the deck used to be.","Half the crew thinks he's lost his mind, and they leave. The other half cuts, until there's a jungle where the deck used to be.",1,.14),
+("N","In the morning, they park next to the shore, and nobody moves. A pilot flies over, looks down, and sees an island.",None,1,.12),
+("am_eric","Nothing to report.","\"Nothing to report.\"",1,.16),
+("N","That night, the island starts its engine, and disappears.",None,1,.14),
+("N","The next day, the same pilot sees an island again. He's pretty sure it wasn't there yesterday. But islands don't move. So he says nothing, because who would believe him?",None,1,.16),
+("N","The other captains thought trees were a stupid idea. Two days later, their ships are at the bottom of the sea.",None,1,.16),
+("N","And then, the islands run out. It's just open ocean. And a jungle in the middle of the ocean, looks a lot worse than a ship.","And then, the islands run out. It's just open ocean. And a jungle in the middle of the ocean looks a lot worse than a ship.",1,.12),
+("N","So they throw the whole thing overboard, and run.",None,1,.16),
+("N","Nine days after they left, a tired little warship pulls into Australia, with half a crew.",None,1,.16),
+("N","It's a museum now. You can walk around on it.",None,1,.24),
+("N","No trees.",None,1,.16)],
+"And it's only there, because")
