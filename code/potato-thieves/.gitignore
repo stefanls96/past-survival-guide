@@ -5,4 +5,4 @@ takes/
 *.jpg
 ev.json
 __pycache__/
-!glas2_ref.wav
+!glas_ref.wav
