@@ -482,11 +482,11 @@ Like, share and subscribe for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 28, 20:30. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
+- Status: SCHEDULED in Metricool, Dec 28, 20:30. FILE REPLACED AGAIN on Dec 28 at 16:45 Belgrade (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again, replace the video in the existing Metricool post and set the cover to 4000 ms. Title and description stay. Do not create a second post. If it cannot be replaced before 20:30, let the old one go out.
 - Day: Monday, December 28, 2026, 20:30 (moved from Dec 27)
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
-- Cover: frame at 4300 ms
+- Cover: frame at 4000 ms (the ship as an island, new since Dec 28)
 - Settings per network: see "Every video from now on"
 - Title, chosen by Stefan on Dec 27, the same on all networks (YouTube adds " #shorts"): Is It an Island? Is It a Warship?
 - Description, the same on all networks:

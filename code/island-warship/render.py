@@ -35,7 +35,7 @@ def bombe(c,t):
         if 0<u<1 and t>-1.0:bomba(c,x-60*(1-u),520+660*u*u,1.0,.3*(1-u))
         if u>=1:splash(c,x,1190,(t-b-.75)*1.2,.95)
 g=lambda i,wd,n=0,d=.12:w(i,wd,n)-d
-SH=[0,g(0,"so"),g(0,"and"),M[1]["s"]-.06,M[2]["s"]-.06,M[3]["s"]-.06,M[4]["s"]-.06,g(4,"other",0,.20),g(4,"until"),M[5]["s"]-.06,g(5,"pilot",0,.18),M[6]["s"]-.06,M[7]["s"]-.06,M[8]["s"]-.06,g(8,"he's"),g(8,"but"),g(8,"because"),M[9]["s"]-.06,g(9,"two"),M[10]["s"]-.06,g(10,"and",1),M[11]["s"]-.06,M[12]["s"]-.06,g(12,"pulls",0,.3),M[13]["s"]-.06,M[14]["s"]-.06,M[15]["s"]-.06]
+SH=[0,g(0,"so"),g(0,"sails",0,.03),M[1]["s"]-.06,M[2]["s"]-.06,M[3]["s"]-.06,M[4]["s"]-.06,g(4,"other",0,.20),g(4,"until"),M[5]["s"]-.06,g(5,"pilot",0,.18),M[6]["s"]-.06,M[7]["s"]-.06,M[8]["s"]-.06,g(8,"he's"),g(8,"but"),g(8,"because"),M[9]["s"]-.06,g(9,"two"),M[10]["s"]-.06,g(10,"and",1),M[11]["s"]-.06,M[12]["s"]-.06,g(12,"pulls",0,.3),M[13]["s"]-.06,M[14]["s"]-.06,M[15]["s"]-.06]
 EV=dict(cov=SH[1]+.10,isl=g(0,"island",0,.1),night=SH[2],cut=M[1]["s"],which=M[2]["s"],all=M[3]["s"],leave=g(4,"leave",0,.5),axe=[SH[7]+.14+.26*q for q in range(3)],fall=SH[7]+.74,crash=SH[7]+1.12,bush=[SH[8]+.08+q*.17 for q in range(11)],still=g(5,"nobody"),look=g(5,"looks"),noth=M[6]["s"],engine=g(7,"starts"),gone=g(7,"disappears"),again=g(8,"island",0,.1),wasnt=g(8,"wasn"),dont=g(8,"don"),says=g(8,"says"),bel=g(8,"who"),stupid=g(9,"stupid"),sunk=g(9,"bottom"),out=g(10,"run"),open=g(10,"open"),worse=g(10,"worse",0,.5),throw=g(11,"throw"),run=M[11]["e"]-.40,day9=g(12,"nine",0,.05),aus=g(12,"australia"),half=g(12,"half"),mus=g(13,"museum"),walk=g(13,"walk"),notr=g(14,"no",0,.04),back=SH[26]+.55)
 def cam(i,t,u,d):
     q=u/d;s=sm(q);j=(0,0)
