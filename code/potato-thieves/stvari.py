@@ -60,14 +60,14 @@ def okovr(c,P,y0=120):
         obj(c,lambda:(path(c,[(12+d*30,146),(12+d*52,154,12+d*66,160,12+d*70,170),(12+d*64*W_,214,12+d*70*W_,250,12+d*92*W_,276),(12+d*94*W_,420),(12+d*2,420),(12+d*2,300),(12+d*8,240,12+d*22,190,12+d*30,146)]),c.close_path()),vc,vl,L,lambda:senka(c,[(-120,140),(-60,140),(-60,500),(-120,520)],vc,.5) if d<0 else soft(c,80,330,26,110,lic(vc,.5),.4));c.restore()
 lik3.okovr=okovr;lik3.POSLE[0]=lambda c,P:okovr(c,P,178)
 # ---------------------------------------------------------------- people
-PAR=folk(S1,hx("efe9df"),hx("8a5a3c"),top="suit",perika=1,tie=hx("fbf6ea"),trous=1,leg=hx("6a5040"),boot=hx("2e2630"),iris=hx("5a7a9a"),bulb=1)
+PAR=folk(S1,hx("efe9df"),hx("8a5a3c"),top="suit",perika=1,tie=hx("fbf6ea"),trous=1,leg=hx("6a5040"),boot=hx("2e2630"),iris=hx("5a7a9a"))
 PARZ=dict(PAR,col=hx("d8ccb0"),top="shirt",perika=0,hair=hx("8a6a4a"),hat="short",leg=hx("8a7a64"),boot=hx("6a5040"))   # in prison
 PARB=dict(PARZ,beard=hx("8a6a4a"))
 FR=[folk((S1,S3,S2)[j],hx("ece6dc"),hx("3f62a8"),top="uniform",perika=1,hat="tricorn",hcol=hx("2e2a38"),must=hx(("4a3226","a8602a","2a2024")[j]),mw=1.4,trous=1,leg=hx("f0ebe0"),boot=hx("2a2630"),rever=hx("c8443c"),cuff=hx("c8443c"),collar=hx("c8443c"),ep=hx("e8c25a"),belt=hx("f4efe4"),iris=hx(("5a88b0","6a8a5a","5a3a22")[j])) for j in range(3)]
 PRU=[folk((S3,S1)[j],hx(("d8b070","6a4a2f")[j]),hx("34406e"),top="uniform",hat="mitra",hcol=hx("b83a3a"),must=hx(("d8b070","6a4a2f")[j]),mw=1.6,trous=1,leg=hx("e8dcc0"),boot=hx("2a2630"),rever=hx("c8443c"),cuff=hx("c8443c"),collar=hx("c8443c"),iris=hx("5a88b0")) for j in range(2)]
 SEL=[folk(S1,hx("6a4a2f"),hx("7a8a5a"),top="vest",shirt=hx("efe4cc"),hat="cap",hcol=hx("c04a3e"),beard=hx("7a5236"),trous=1,leg=hx("7a6a5a"),boot=hx("5a4030"),iris=hx("5a7a4a")),
 folk(S3,hx("c07a34"),hx("5a86a0"),top="dress",fem=1,hat="coif",hcol=hx("f3ead6"),w=.93,fr=FR2,iris=hx("5f8a46")),
-folk(S2,hx("b8b2aa"),hx("a8784a"),top="vest",shirt=hx("e4d8c0"),hat="short",must=hx("c4beb6"),mw=1.7,trous=1,leg=hx("6a5a50"),boot=hx("4a382c"),bulb=1,iris=hx("6a8a9a")),
+folk(S2,hx("b8b2aa"),hx("a8784a"),top="vest",shirt=hx("e4d8c0"),hat="short",must=hx("c4beb6"),mw=1.7,trous=1,leg=hx("6a5a50"),boot=hx("4a382c"),iris=hx("6a8a9a")),
 folk(S4,hx("2a2020"),hx("c0703e"),top="dress",fem=1,hat="coif",hcol=hx("dfe6f0"),w=.93,fr=FR2,iris=hx("5a3a22")),
 folk(S3,hx("d8a850"),hx("8a6298"),top="vest",shirt=hx("f3ead8"),hat="cap",hcol=hx("5a7a9a"),freck=1,trous=1,leg=hx("5a5a6a"),boot=hx("4a382c"),iris=hx("5a88b0"))]
 KRALJ=folk(S3,hx("f4f0e8"),hx("8a3a6a"),top="suit",perika=1,hat="krzno",kruna=1,hcol=hx("c04a5a"),krzcol=hx("f0e8dc"),tie=hx("fbf6ea"),trous=1,leg=hx("f0ebe0"),boot=hx("2e2630"),fat=1.15,iris=hx("5a88b0"))
@@ -97,7 +97,10 @@ def cinija(c,x,y,s,n=3,w="a8703c"):
     if not n:obj(c,lambda:E(c,0,-4,130,30),shc(k,.35),LN,6,lambda:soft(c,0,8,90,14,shc(k,.7),.8))
     c.restore()
 def zdr(n=0,s=.62):
-    return lambda c,x,y,a,b:cinija(c,x+10,y-62*s,s,n)
+    return lik3.iza(lambda c,x,y,a,b:cinija(c,x-6,y-78*s,s,n))          # it stands on the palm
+def zdr2(n=0,s=.62):
+    """bowl held with both hands, hands behind its sides"""
+    return lik3.iza(lambda c,x,y,a,b:cinija(c,x-62,y-22*s,s,n))
 def biljka(c,x,y,s,t,j=0,cv=1):
     if s<=.02:return
     c.save();c.translate(x,y);c.rotate(.05*sin(t*1.7+j*1.3));c.scale(s,s);g=hx(("5f9a48","6ba852","558c44")[j%3]);d=hx("2a4a22")

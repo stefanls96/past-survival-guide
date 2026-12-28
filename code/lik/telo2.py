@@ -126,7 +126,6 @@ def detalj(c,P,F):
     """small things that make a face: ear, hat shadow, jaw, lower lip"""
     sk=P["skin"];l2=dkn(mix(sk,(.6,.3,.2),.4),.45);w=P.get("w",1)
     if P.get("ear"):crta(c,[(-92*w,6),(-98*w,16),(-93*w,30),(-87*w,26),(-90*w,17)],2.6,l2,.75)
-    c.new_path();path(c,[(-82*w,-72),(86*w,-72),(84*w,-34),(40,-20,-20,-18,-80*w,-26)]);c.close_path();c.set_source_rgba(*mix(sk,(.50,.18,.24),.55),.42);c.fill()
     crta(c,[(-60,74),(-48,96),(-28,110)],2.4,l2,.35);crta(c,[(18,104),(32,107),(44,102)],3,l2,.45);crta(c,[(-6,52),(-14,62),(-15,72)],2.4,l2,.35)
 def lik2(c,x,g,s,P,F,poza="mirno",held=None,fl=1,seed=1,a=0,head=0,over=None):
     p1,p2=over or POZ[poza];LWs(s);mx.LW*=1.08;soft(c,x+8*s,g,170*s,26*s,(.10,.05,.14),.55);c.save();c.translate(x,g);c.scale(fl*s,s);c.translate(0,-800);sk=P["skin"];col=P["col"];wh=hx("fffaf0") if P["top"]=="suit" else None

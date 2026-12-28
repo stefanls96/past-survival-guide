@@ -53,7 +53,7 @@ def _(c,t,u,d):
     B(c,"bojiste");k=T(2,"captured");n=T(2,"parmentier");q=sm(dr(t,k-.02,.18));boca=lambda c,x,y,a,b:(obj(c,lambda:(path(c,[(x-10,y-66),(x+10,y-66),(x+10,y-40),(x+28,y-26,x+28,y+24,x+22,y+26),(x-22,y+26),(x-28,y+24,x-28,y-26,x-10,y-40)]),c.close_path()),hx("7ac0a8"),LN,5,lambda:(soft(c,x-12,y+6,10,26,(1,1,1),.6))),obj(c,lambda:c.rectangle(x-12,y-82,24,18),hx("b8824e"),LN,4))
     for j,z in enumerate((.35,1.5,2.6)):h=u-z;x,y=((820,900),(230,860),(880,820))[j];(oblik(c,x,y,230*bk(cl(h/.12))*max(0,1-h/.45),(1,.86,.45)),oblik(c,x,y,130*bk(cl(h/.12))*max(0,1-h/.45),(1,1,.86)),puff(c,x,y+60,h-.08,230,11,(.72,.67,.66),j,.9)) if 0<h<1 else 0
     P(c,540,PAR,t,(ex("shock",look=(.9 if u<1.5 else -.9,-.1)) if min(abs(u-.55),abs(u-1.7))<.28 else ex("calm",look=(.8,0))) if t<k else ex("shock",look=(.9*sin(t*4),0)),s=1.06,y=1490,ra=ap((196,190+8*sin(t*3)),(200,50),q),la=lk((-132,470),(-200,50),q),lh=H(q),rh="mah",held=boca if t<k else None,seed=4)
-    for x0,x,j,f in((-640,190,0,1),(1720,890,1,-1)):X=lambda u_,x0=x0,x=x:(hod(u_,k-.38,.40,x0,x),GY+20);P(c,X,PRU[j],t,ex("angry",look=(.9,0),mo=.25),fl=f,walk=1. if k-.38<t<k+.02 else 0.,ra=(96,330),held=lambda c,x,y,a,b:puska(c,x,y,rot=1.22),la=(60,372),lh="drz",s=.96,seed=j)
+    for x0,x,j,f in((-640,190,0,1),(1720,890,1,-1)):X=lambda u_,x0=x0,x=x:(hod(u_,k-.38,.40,x0,x),GY+20);P(c,X,PRU[j],t,ex("angry",look=(.9,0),mo=.25),fl=f,walk=1. if k-.38<t<k+.02 else 0.,ra=(96,330),held=lambda c,x,y,a,b:puska(c,x,y,rot=1.22),la=(30,372),lh="drz0",s=.96,seed=j)
     L("PARMENTIER",t,n,YL,540,300,150,k+.05);L("CAPTURED!",t,k+.06,RED,540,300,160);return LT((.84,.76,.74),[(540,1000,860,(.34,.24,.14),0)],.30)
 @sh(T(3),(1.0,1.05,540,1000),"w")
 def _(c,t,u,d):
@@ -89,7 +89,7 @@ def _(c,t,u,d):
 @sh(T(6),(1.06,1.0,540,960),"w")
 def _(c,t,u,d):
     B(c,"ulica")
-    for x,j,s_,y in((330,2,.80,1390),(780,4,.80,1390),(150,0,.96,1500),(560,1,.96,1500),(930,3,.96,1500)):P(c,x,SEL[j],t,ex("sad",look=(.1,.8)),s=s_,y=y,seed=j,ra=(60,352),rh="drz",held=zdr(0,.62),head=.05+.03*sin(t*1.6+j),lean=.03*sin(t*1.2+j))
+    for x,j,s_,y in((330,2,.80,1390),(780,4,.80,1390),(150,0,.96,1500),(560,1,.96,1500),(930,3,.96,1500)):P(c,x,SEL[j],t,ex("sad",look=(.1,.8)),s=s_,y=y,seed=j,la=(-52,352),lh="drz0",ra=(80,352),rh="drz",held=zdr2(0,.62),head=.05+.03*sin(t*1.6+j),lean=.03*sin(t*1.2+j))
     return D_()
 @sh(T(6,"so"),(1.0,1.06,500,950))
 def _(c,t,u,d):

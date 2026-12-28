@@ -120,6 +120,9 @@ def monm(c,P,a,b):
 def ravno(fn):
     """mark a flat or big thing (paper, map, cup): it covers the hand, only the thumb is on top"""
     g=lambda *a:fn(*a);g.ravno=1;return g
+def iza(fn):
+    """mark a thing that hides the hand completely (bowl, box): no thumb on it"""
+    g=lambda *a:fn(*a);g.iza=1;return g
 def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",lean=0,sq=1,seed=1,shad=1,half=0,held=None,air=0,head=0,blink=True,lr=None,rr_=None,nolegs=0,sit=0,kasni=0,heldl=None,sp=1):
     TR=bool(P.get("trous") or P.get("kilt"));K2=P["top"] in("suit","uniform") or (TR and P["top"] in("shirt","vest"))
     p=pos(t) if callable(pos) else pos;a,b=lag(pos,t) if callable(pos) else (0,0);a=a/s*.8*fl;b=b/s*.6;F=dict(F or ex("calm"));P=dict(P,noneck=1);W_=P.get("fat",1)
@@ -149,7 +152,7 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
     def kd(q,side):
         h=lh if side<0 else rh;tg=q
         if q is None:return "mir"
-        if h in("pok","mah","drz","mir"):return h
+        if h in("pok","mah","drz","drz0","mir"):return h
         if h=="open":return "mah"
         return "mir" if q is None or q[1]>400 else "drz"
     ho=held
@@ -172,7 +175,7 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
             rukav(c,side,S,El,Wr,sk_,k_,sk_,None,w0=56,w1=38,btn=sk_);m_=(S[0]+(El[0]-S[0])*.66,S[1]+(El[1]-S[1])*.66);Q=cen(S,((S[0]+m_[0])/2,(S[1]+m_[1])/2),m_,12);U,V=sides(Q,lambda u:70+14*u);obj(c,lambda:(c.move_to(*U[1]),[c.line_to(*q) for q in U[2:]],[c.line_to(*q) for q in V[::-1][:-1]]),sc,lin(sc),L,lambda:soft(c,V[8][0],V[8][1],24,40,shc(sc,.5),.6));c.new_path();E(c,S[0],S[1]+4,33,33);c.set_source_rgb(*sc);c.fill()
         else:rukav(c,side,S,El,Wr,sc,k_,sk_,None if P["top"] in("shirt","uniform") and not P.get("cuff") else cu if P["top"]!="coat" else hx("f8f2e4"),w0=68*(.4+.6*W_),w1=48,btn=GOLD if P["top"]=="uniform" else shc(sc,.6) if P["top"] in("suit","coat") else sc,stripe=P.get("prug",0))
         c.restore()
-        if ho_:g_=T2.GDE[0];ho_(c,Hn[0],Hn[1],a,b);ruka(c,g_[0],g_[1],g_[2],"palac" if getattr(ho_,"ravno",0) else "prsti",*g_[3:])   # the thing is in front of the arm, only fingers cover it
+        if ho_:g_=T2.GDE[0];ho_(c,Hn[0],Hn[1],a,b);None if getattr(ho_,"iza",0) else ruka(c,g_[0],g_[1],g_[2],"palac",*g_[3:])   # the thing is ALWAYS in front of the hand; at most the thumb lies on it (never fingers), with .iza nothing
     _nap=P.get("lice",())                                             # sides whose arm goes in FRONT of the head (washing the face, holding the nose)
     for side,tg in((-1,la),(1,ra)):
         if side not in _nap:_ruk(side,tg)

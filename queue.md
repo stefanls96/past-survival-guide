@@ -120,7 +120,9 @@ Rules for videos from Jan 7 on:
 - Every sentence must cause the next one ("so", "but", "that's when"). No side jokes, no scene that can be cut without breaking the story.
 - Take topics that already got millions on other channels (his model: Historically, @HeyHistorically) and tell the true story in our own words and drawings. Do not copy or reword their script.
 - Loop: first and last scene are ONE uninterrupted scene, nothing moves or pops at the cut. The voice is cut in a real silence between two words. Listen to the first 3 seconds alone: they must start with a clean word.
-- Things in a hand: the thing sits on the palm, fingers behind it, only the thumb in front (`drk` in `code/potato-thieves/stvari.py`). Never a fist in the middle of it.
+- Things in a hand (Stefan, Dec 28, asked twice): the thing is ALWAYS drawn in front of the hand. Fingers never show on its front side, at most the thumb. This holds for everything: guns, bottles, bowls, plants, spoons. It is now the default in `code/lik/lik3.py`; bowls use `iza` (no thumb) and two hands.
+- Faces: no dark band across the forehead (removed from `detalj` in `code/lik/telo2.py`) and no round ball nose (`bulb`), it looks like a clown nose.
+- Before sending a video, zoom in on every hand that holds something and on every face.
 - One surprise at the end that explains the whole story, then the pause with LIKE, SHARE, FOLLOW, then the loop line.
 - Narrator (Stefan, Dec 28): the British narrator of our first three videos, now with emotion: Chatterbox (MIT licence) in his colour (`code/potato-thieves/glas_ref.wav`, made with Supertonic M5), emotion .6 to .8, cfg .45. He does not like "Michael" (heavy American accent, chops sentences, ends them high like a question). Code: `tekst.py`, `glas.py`, `vo.py` in `code/potato-thieves`.
 - Picking takes: the voice must fall at the end of a sentence, no pause over .42 s inside it, and no extra commas, dots or exclamation marks in the text for the voice.
@@ -567,7 +569,7 @@ Like, share and subscribe for more.
 ## 9. How to Make a Country Eat Potatoes
 
 - File: `potato-thieves.mp4` (60.9 s, vertical 1080x1920, 46 MB, seamless loop: do not trim)
-- Status: READY. Stefan approved it on Dec 28, not scheduled yet. New version pushed on Dec 28 with the British narrator (his choice): download the file again, do not use an older copy
+- Status: READY. Stefan approved it on Dec 28, not scheduled yet. Newest version pushed on Dec 28 in the afternoon (British narrator, hands, faces and noses fixed): download the file again, do not use an older copy
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
