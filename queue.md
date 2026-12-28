@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is item 9 (potato), made and approved by Stefan on Dec 28, READY to schedule. The long video (item 7) stays today at 18:00.
+5. NEW ORDER, Stefan, Dec 28 at 19:20: the potato (item 9) goes TONIGHT, Mon Dec 28, 20:30, and the other three move one day: warship (item 6) Tue Dec 29, box (item 5) Wed Dec 30, spy (item 4) Thu Dec 31. One short a day at 20:30. Move the existing Metricool posts, do not create copies. This replaces every older order.
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
@@ -55,10 +55,10 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | PUBLISHED |
 | 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
-| 6 | `island-warship.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 5 | `man-in-a-box.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 9 | `potato-thieves.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -410,8 +410,8 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 30, 20:30. Stefan approved the title on Dec 27. FILE REPLACED AGAIN on Dec 28 in the evening (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again and replace ONLY the video in the existing Metricool post. Title, description, cover and time stay. Do not create a second post.
-- Day: Wednesday, December 30, 2026, 20:30
+- Status: SCHEDULED in Metricool on the old date (Dec 30). MOVE the existing post to Dec 31, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
@@ -445,8 +445,8 @@ Like, share and subscribe for more.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 29, 20:30. Stefan approved the title on Dec 27. FILE REPLACED AGAIN on Dec 28 in the evening (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again and replace ONLY the video in the existing Metricool post. Title, description, cover and time stay. Do not create a second post.
-- Day: Tuesday, December 29, 2026, 20:30
+- Status: SCHEDULED in Metricool on the old date (Dec 29). MOVE the existing post to Dec 30, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 500 ms
@@ -482,8 +482,8 @@ Like, share and subscribe for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 28, 20:30. FILE REPLACED AGAIN on Dec 28 at 16:45 Belgrade (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again, replace the video in the existing Metricool post and set the cover to 4000 ms. Title and description stay. Do not create a second post. If it cannot be replaced before 20:30, let the old one go out.
-- Day: Monday, December 28, 2026, 20:30 (moved from Dec 27)
+- Status: SCHEDULED in Metricool on the old date (Dec 28). MOVE the existing post to Dec 29, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 4000 ms (the ship as an island, new since Dec 28)
@@ -569,8 +569,8 @@ Like, share and subscribe for more.
 ## 9. How to Make a Country Eat Potatoes
 
 - File: `potato-thieves.mp4` (60.9 s, vertical 1080x1920, 46 MB, seamless loop: do not trim)
-- Status: READY. Stefan approved it on Dec 28, not scheduled yet. Newest version pushed on Dec 28 in the afternoon (British narrator, hands, faces and noses fixed): download the file again, do not use an older copy
-- Day: Thursday, December 31, 2026, 20:30
+- Status: READY, final. Schedule it for TONIGHT, Mon Dec 28, 20:30. Stefan approved it on Dec 28.
+- Day: Monday, December 28, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 2500 ms (the ILLEGAL stamp)
