@@ -1,8 +1,8 @@
 #!/bin/bash
-# Renders out.mp4. Add "voice" to also record the narration again (KOKORO=folder with the Kokoro model files).
+# Renders out.mp4. Voice: tekst.py -> ../lik/izraz.py 3 (records) -> ../lik/spoji.py (picks, joins) -> ../lik/tacno.py. vo.py made only the characters' voices (vo_likovi).
 set -e
 cd "$(dirname "$0")"
-if [ "$1" = voice ]; then python3 vo.py; fi
+if [ "$1" = voice ]; then python3 ../lik/izraz.py 3; python3 ../lik/spoji.py; python3 ../lik/tacno.py; fi
 python3 render.py s 0 > /dev/null   # writes ev.json, the times of the sounds
 python3 mus.py
 python3 ../lik/vrh.py mix.wav 3.6

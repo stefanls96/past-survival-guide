@@ -410,7 +410,7 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 30, 20:30. Stefan approved the video and the title on Dec 27. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
+- Status: SCHEDULED in Metricool, Dec 30, 20:30. Stefan approved the title on Dec 27. FILE REPLACED AGAIN on Dec 28 in the evening (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again and replace ONLY the video in the existing Metricool post. Title, description, cover and time stay. Do not create a second post.
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -445,7 +445,7 @@ Like, share and subscribe for more.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 29, 20:30. Stefan approved the video and the title on Dec 27. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
+- Status: SCHEDULED in Metricool, Dec 29, 20:30. Stefan approved the title on Dec 27. FILE REPLACED AGAIN on Dec 28 in the evening (new narrator voice with more expression, cleaner faces and hands). Duet: download the file again and replace ONLY the video in the existing Metricool post. Title, description, cover and time stay. Do not create a second post.
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts

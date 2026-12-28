@@ -1,4 +1,4 @@
-"""python3 ../lik/spoji.py [part:take ...]: picks the best take of every part (all words heard, same voice colour, lively, the tone falls at the end), keeps the characters' own voices from the first recording (vo_likovi), closes the loop, writes vo.npy, vo.json, txt.json."""
+"""python3 ../lik/spoji.py [part:take ...]: picks the best take of every part (all words heard, same voice colour, lively, the tone falls at the end, no halting), keeps the characters' own voices from the first recording (vo_likovi), closes the loop, writes vo.npy, vo.json, txt.json."""
 import numpy as np,json,re,difflib,librosa,sys
 sys.path.insert(0,".")
 import tekst as X
@@ -16,7 +16,7 @@ sim={k:float(np.dot(e:=emb(A[k],24000),c)/np.linalg.norm(e)) for k in K}
 RUC=dict(a.split(":") for a in sys.argv[1:]);P={}
 for i in D_:
     B=[]
-    for n,q in enumerate(R[i]):s=(q["q"]>=.97)*5+12*sim[(i,n)]+.10*min(q["r"],18)-.35*max(0,q["k"]+1);B.append((s,n));print(i,n,f"q{q['q']:.2f} sim{sim[(i,n)]:.3f} r{q['r']:.1f} f{q['f']:.0f} end{q['k']:+.1f} {q['d']:.1f}s {s:.2f}","" if q["q"]>=.97 else q["h"])
+    for n,q in enumerate(R[i]):s=(q["q"]>=.97)*5+12*sim[(i,n)]+.10*min(q["r"],18)-.35*max(0,q["k"]+1)-8*max(0,q["d"]/len(D_[i][0].split())-.33);B.append((s,n));print(i,n,f"q{q['q']:.2f} sim{sim[(i,n)]:.3f} r{q['r']:.1f} f{q['f']:.0f} end{q['k']:+.1f} {q['d']:.1f}s {s:.2f}","" if q["q"]>=.97 else q["h"])
     P[i]=int(RUC.get(i,max(B)[1]));print("   ->",P[i])
 W=WhisperModel("medium.en",device="cpu",compute_type="int8")
 def times(a,words):
