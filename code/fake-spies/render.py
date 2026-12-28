@@ -143,7 +143,7 @@ def scene(c,i,t):
     if i==8:
         ptw(c,HI);wn=EV["wine"]
         def casa(c,x,y,a,b):
-            c.save();c.translate(x+4,y-14);crta(c,[(0,-22),(0,22)],9,hx("5a6a80"));sl=5*sin(t*11);obj(c,lambda:(path(c,[(-30,-92),(-36,-20,36,-20,30,-92)]),c.close_path()),hx("eaf2f8"),hx("4a5a70"),mx.LW,lambda:(c.new_path(),path(c,[(-44,-66+sl),(44,-66-sl),(44,-10),(-44,-10)]),c.close_path(),c.set_source_rgb(*hx("a8283e")),c.fill(),soft(c,-14,-70,8,24,(1,1,1),.9)));c.restore()
+            c.save();c.translate(x+4,y-14);crta(c,[(0,-40),(0,22)],9,hx("5a6a80"));sl=5*sin(t*11);obj(c,lambda:(path(c,[(-30,-92),(-36,-20,36,-20,30,-92)]),c.close_path()),hx("eaf2f8"),hx("4a5a70"),mx.LW,lambda:(c.new_path(),path(c,[(-44,-66+sl),(44,-66-sl),(44,-10),(-44,-10)]),c.close_path(),c.set_source_rgb(*hx("a8283e")),c.fill(),soft(c,-14,-70,8,24,(1,1,1),.9)));c.restore()
         for j,x in enumerate((205,540,875)):
             hp=60*abs(sin(t*6.5+j*.9));person(c,lambda t,x=x,j=j:(x,1448-60*abs(sin(t*6.5+j*.9))),.76,SCOT[j],t,ex("laugh" if (int(t*3)+j)%2 else "grin",look=(.5,-.3)),fl=-1 if j==2 else 1,ra=(180,70),held=casa,la=(-172,90+34*sin(t*8+j)),lh="mah",seed=j+2,shad=1452,air=hp/70)
         Lb("SECRET NO. 1",540,300,132,t,SH[8]+.05,YL,wn);Lb("WINE?!",540,300,200,t,wn,RED);return DY(540,900,760)
@@ -159,7 +159,7 @@ def scene(c,i,t):
         if i==11:
             sl=1-sm(u/.5);[ship(c,x+sl*700+36*u,y+6*sin(t*2+j),s) for j,(x,y,s) in enumerate(((150,940,.55),(560,960,.60),(900,935,.52)))]
         else:[ship(c,x+8*sin(t*2+j),y+6*sin(t*2+j),s) for j,(x,y,s) in enumerate(((120,900,.40),(540,860,.36),(950,900,.40)))]
-        yy_=1230 if not nn else 1250;c.save();person(c,(300,1700+8*sin(t*2)),.92,dict(GERM),t,ex("angry",look=(.9*sin(t*3),-.1)) if not nn else ex("flat",look=(.1,0),lid=.3),ra=(150,60) if not nn else (214,300),rh="mah" if nn else "drz",la=(20,70) if not nn else (-214,300),lh="mah" if nn else "drz",held=(lambda c,x,y,a,b:[obj(c,lambda:c.rectangle(x-130+q*62,y-40,50,62),hx("3a3844"),hx("14121a"),mx.LW) for q in(0,1)]) if not nn else None,seed=5,shad=0,nolegs=1);c.restore()
+        yy_=1230 if not nn else 1250;c.save();person(c,(300,1700+8*sin(t*2)),.92,dict(GERM,lice=() if nn else (1,)),t,ex("angry",look=(.9*sin(t*3),-.1)) if not nn else ex("flat",look=(.1,0),lid=.3),ra=(150,60) if not nn else (214,300),rh="mah" if nn else "drz",la=None if not nn else (-214,300),lh="mah" if nn else "drz",held=(lambda c,x,y,a,b:[obj(c,lambda:c.rectangle(x-98,y-44,24,26),hx("2a2834"),hx("14121a"),mx.LW)]+[(obj(c,lambda:(path(c,[(x-170+q*76,y-52),(x-104+q*76,y-52),(x-98+q*76,y+22),(x-176+q*76,y+22)]),c.close_path()),hx("3a3844"),hx("14121a"),mx.LW),obj(c,lambda:E(c,x-137+q*76,y+2,29,24),hx("8fc0d8"),hx("14121a"),mx.LW*.8,lambda:soft(c,x-146+q*76,y-6,10,8,(1,1,1),.9))) for q in(0,1)]) if not nn else None,seed=5,shad=0,nolegs=1);c.restore()
         wood(c,-100,1395,1300,46,hx("98a6b8"),0,2);[obj(c,lambda:c.rectangle(x,1395,22,560),hx("8494a8"),hx("2a3444"),4) for x in range(-40,1200,190)];c.rectangle(-100,1560,1300,500);c.set_source_rgb(*hx("7a8a9e"));c.fill();tap(c,[(-100,1560),(540,1562),(1200,1560)],8,hx("2a3444"),1,1,1)
         if nn:
             b=t-EV["none"];brodic(c,770,1130+10*sin(t*3),1.25*max(.01,bk(b/.3)),.08*sin(t*3)) if b>0 else 0;[tap(c,[(680-m*30,1170+m*16),(770,1176+m*16),(860+m*30,1170+m*16)],6,(1,1,1),.6) for m in range(2)] if b>0 else 0

@@ -410,7 +410,7 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 30, 20:30. Stefan approved the video and the title on Dec 27
+- Status: SCHEDULED in Metricool, Dec 30, 20:30. Stefan approved the video and the title on Dec 27. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -445,7 +445,7 @@ Like, share and subscribe for more.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 29, 20:30. Stefan approved the video and the title on Dec 27
+- Status: SCHEDULED in Metricool, Dec 29, 20:30. Stefan approved the video and the title on Dec 27. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -482,7 +482,7 @@ Like, share and subscribe for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool, Dec 28, 20:30
+- Status: SCHEDULED in Metricool, Dec 28, 20:30. FILE REPLACED on Dec 28 in the afternoon (cleaner faces, hands and sleeves; same length, sound, title and text). Duet: download the file again and replace ONLY the video in the existing Metricool post, do not create a second post. If it cannot be replaced before the publish time, let the old one go out.
 - Day: Monday, December 28, 2026, 20:30 (moved from Dec 27)
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts

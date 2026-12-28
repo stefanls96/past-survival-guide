@@ -77,10 +77,16 @@ def rukav(c,sd_,S,El,Wr,col,kind=None,sk=None,cuff=None,rot=None,fl=None,w0=68,w
     for i0,i1,m_ in((12,10,.35),(14,15,.15)):nabor(c,[inn[i0],(inn[(i0+i1)//2][0]*.62+Q[(i0+i1)//2][0]*.38,inn[(i0+i1)//2][1]*.62+Q[(i0+i1)//2][1]*.38),(Q[i1][0]*(1-m_)+out[i1][0]*m_,Q[i1][1]*(1-m_)+out[i1][1]*m_)],10,col)
     if kind:[(c.new_path(),E(c,Q[24-2*q][0]*.45+out[24-2*q][0]*.55,Q[24-2*q][1]*.45+out[24-2*q][1]*.55,3.6,3.6),c.set_source_rgb(*btn),c.fill()) for q in range(3)]
     e=Q[13];0 and [line(c,[(e[0]+(inn[13][0]-e[0])*.95,e[1]+(inn[13][1]-e[1])*.95+k*13-6),(e[0]+(inn[13][0]-e[0])*.4,e[1]+(inn[13][1]-e[1])*.4+k*8),(e[0]+(out[13][0]-e[0])*.15,e[1]+(out[13][1]-e[1])*.15+k*12)],L*.7,shc(col,.62)) for k in(0,)];c.restore()
-    c.new_path();a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);st=-pi/2-.1*sd_;(c.arc if sd_>0 else c.arc_negative)(S[0],S[1],w0/2,st,a0) if ((a0-st)*sd_)%(2*pi)<4.4 else None;[c.line_to(*q) for q in out];c.line_to(*inn[-1]);pen=1
-    for q in inn[::-1][:-(6 if not behind else 2)]:                   # in a tightly bent elbow the inner line runs inside the sleeve: leave that part out
-        if hyp(Wr[0]-S[0],Wr[1]-S[1])<95 or any(hyp(q[0]-Q[j][0],q[1]-Q[j][1])<.42*wf(j/26) for j in range(27)):pen=0;continue
-        (c.line_to if pen else c.move_to)(*q);pen=1
+    ln_=lambda X:sum(hyp(X[k+1][0]-X[k][0],X[k+1][1]-X[k][1]) for k in range(len(X)-1))
+    kr=out if ln_(out)<ln_(inn) else inn;uz=hyp(Wr[0]-S[0],Wr[1]-S[1])<95
+    def skr(X,q):
+        """the inside of a tightly bent elbow lies within the sleeve: that part gets no line (it made a knot)"""
+        return X is kr and (uz or any(hyp(q[0]-Q[j][0],q[1]-Q[j][1])<.42*wf(j/26) for j in range(27)))
+    c.new_path();a0=math.atan2(out[0][1]-S[1],out[0][0]-S[0]);st=-pi/2-.1*sd_;(c.arc if sd_>0 else c.arc_negative)(S[0],S[1],w0/2,st,a0) if ((a0-st)*sd_)%(2*pi)<4.4 and sin(a0)<.6 else None;pen=1
+    for X,R_ in((out,out),(inn,[inn[-1]]+inn[::-1][:-(6 if not behind else 2)])):
+        for q in R_:
+            if q is not X[-1] and skr(X,q):pen=0;continue
+            (c.line_to if pen else c.move_to)(*q);pen=1
     c.set_source_rgb(*ln);c.set_line_width(L);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND);c.stroke()
 # poses, body units; each side: elbow, wrist, hand
 POZ=dict(mirno=(((-146,344),(-134,452),"mir"),((146,344),(136,452),"mir")),dzep=(((-164,336),(-96,424),None),((164,336),(98,424),None)),

@@ -49,9 +49,9 @@ def face(c,P,sho=0,smile=0,mo=0,lid=0,look=(0,0),brow=0,frown=0,turn=0,seed=1):
     else:tap(c,[(mx-21,82-3*smile),(mx-4,88),(mx+12,86),(mx+25,79-4*smile)],4.8,ln,1,.2,.2)
     if bc:
         up=5*smile;ML=[lambda c:lock(c,mx,62,mx-20,58,mx-48,82-up*2,23),lambda c:lock(c,mx+1,62,mx+20,57,mx+44,75-up*2,20)];mass(c,ML,bc,dkn(bc,.36),LW*.85,lambda c:[tap(c,Q,3.8,bd,.8) for Q in([(mx-6,65),(mx-22,67),(mx-38,79)],[(mx+8,65),(mx+22,65),(mx+34,73)])])
-    # nose
+    # nose: always the ordinary one; the round ball ("bulb") looked like a clown nose
     c.save();c.translate(-6+tx*.6,2)
-    if P.get("bulb"):obj(c,lambda:(c.save(),c.translate(46,38),c.scale(22,17),c.new_sub_path(),c.arc(0,0,1,0,2*pi),c.restore()),mix(sk,(.95,.42,.34),.34),ln,LW,lambda:(soft(c,36,46,18,14,shd,.8),soft(c,53,32,7,6,(1,1,.95),.8)))
+    if 0:obj(c,lambda:(c.save(),c.translate(46,38),c.scale(22,17),c.new_sub_path(),c.arc(0,0,1,0,2*pi),c.restore()),mix(sk,(.95,.42,.34),.34),ln,LW,lambda:(soft(c,36,46,18,14,shd,.8),soft(c,53,32,7,6,(1,1,.95),.8)))
     else:
         c.new_path();path(c,[(50,14),(57,24,64,32,63,39),(61,49,50,51,42,49)]);c.set_source_rgb(*mix(sk,shd,.25));c.fill_preserve();c.set_source_rgb(*ln);c.set_line_width(3.6);c.set_line_cap(C.LINE_CAP_ROUND);c.stroke();tap(c,[(30,46),(35,49),(41,47)],3.6,ln,.85);soft(c,54,37,6,7,(1,1,.95),.6)
     c.restore()

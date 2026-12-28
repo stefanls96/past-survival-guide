@@ -104,7 +104,10 @@ def okovr(c,P):
     elif k=="dress":
         s_=P.get("sal",hx("e8dcc6"));obj(c,lambda:(path(c,[(-66,132),(-104*W_,158,-122*W_,190,-122*W_,232),(-80,250,-30,262,8,286),(44,262,88,248,122*W_,230),(122*W_,190,104*W_,158,74,132),(40,168,-24,168,-66,132)]),c.close_path()),s_,lin(s_),L,lambda:(senka(c,[(-140,120),(-60,120),(-76,190,-60,240,-40,300),(-140,300)],s_,.42),[tap(c,q,8,shc(s_,.5),.6,0,1) for q in([(-40,160),(-30,210),(2,270)],[(60,160),(44,210),(12,270)])]));obj(c,lambda:E(c,8,272,12,12),GOLD,hx("4a3010"),L*.7)
     elif P.get("hat")=="sailor":kragna(c,P)
+    elif k=="uniform" and not P.get("rever"):[obj(c,lambda:c.rectangle(24+q*10.5,224,10.5,14),hx(("c0392f","4a7ab0","e0b850","5a8a50")[q]),lin(P["col"]),L*.5) for q in range(4)]   # the sleeve must not cut the ribbon bar
     elif k=="toga":c.save();c.rectangle(-40,120,140,210);c.clip();sarfa(c,P);c.restore()
+    elif k=="shirt" and P.get("trous") and P.get("hat")!="sailor":               # braces lie over the root of the sleeve
+        br=P.get("treg",hx("6a4430"));c.save();c.rectangle(-200,170,430,150);c.clip();[obj(c,lambda:(path(c,[(14+d*36,166),(14+d*50,164),(14+d*56,300,14+d*62,400,14+d*68,500),(14+d*53,504),(14+d*47,400,14+d*41,300,14+d*36,166)]),c.close_path()),br,lin(br),L*.75) for d in(-1,1)];c.restore()
     elif k in("apron","tunic") or k=="shirt" and not(P.get("trous") or P.get("kilt")):
         w_=P.get("collar",hx("f3e8d2"));obj(c,lambda:smooth(c,[(-58,132),(-36,158),(-8,166),(14,160),(40,166),(62,154),(78,130),(56,142),(14,150),(-34,144)]),w_,lin(w_),L*.85)
 def plast3(c,P,a,b,yb,opn=0):
