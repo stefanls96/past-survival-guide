@@ -24,22 +24,22 @@ def znoj(c,x,y,t,s=1):
     for j in range(3):z=(t*1.1+j/3)%1;c.new_path();E(c,x+j*22*s+12*z,y+130*z*z,9*s,14*s);c.set_source_rgba(.65,.88,1,.95*(1-z));c.fill()
 # ---------------------------------------------------------------- first = last picture
 def poc(c,t):
-    """t<0: the soldiers run in; t>=0: they have him"""
-    B(c,"ulica");k=T(0,"illegal",0,0);v=t-k;a=t+3
-    x1=lambda u:(hod(u-3,-.95,.90,-280,156),GY);x2=lambda u:(hod(u-3,-.95,.90,1360,924),GY);wk=1. if -.95<t<-.06 else 0.;p=sk(t,-.17,.20,.10,.14)
-    F=ex("grin",look=(.9,.0)) if t<-.35 else ex("shock",look=(.9*sin(t*5),.1),mo=.5) if v<0 else ex("worry",look=(.2,.3))
-    q=sm(dr(t,k-.02,.16));P(c,540,SEL[0],a,F,s=1.0,ra=ap((196,168+6*sin(a*3)),(166,40),q),rh="mah",held=drk(1.35) if v<0 else None,la=lk((-132,470),(-166,40),q),lh=H(q),seed=2,lean=.02*sin(a*4))
-    if v>=0:letk(c,540+176,GY-760*1.0,10,-1000,v,1.35)
-    for x,j,f in((x1,0,1),(x2,1,-1)):P(c,x,FR[j],a,ex("shout",mo=.55+.3*abs(sin(a*11+j)),look=(.9,-.1)) if t>-.1 and v<.6 else ex("angry",look=(.9,0)),fl=f,walk=wk,la=(-150,330),heldl=puska,ra=ap((130,440),(222,214),p),rh="pok" if p>.3 else "mir",lean=.05*p,seed=3+j)
+    """one uninterrupted scene: it runs from the last line (t<0) over the cut into the first line, nothing starts or stops at t=0"""
+    B(c,"ulica");k=T(0,"illegal",0,0);z=T(0,"france",0,0);v=t-k;a=t+3;p=sk(t,z,.30,.12,.10)
+    F=mixx(ex("smile",look=(.75,.1)),ex("shock",look=(-.9,.1),mo=.4),sm(dr(t,z,.18))) if v<0 else ex("worry",look=(.2,.3))
+    q=sm(dr(t,k-.02,.16));P(c,540,SEL[0],a,F,s=1.0,ra=ap((206,172+6*sin(a*3)),(166,40),q),rh="mah",held=drk(1.25) if v<0 else None,la=lk((-132,470),(-166,40),q),lh=H(q),seed=2,lean=.02*sin(a*2))
+    if v>=0:letk(c,540+230,GY-815,10,-1000,v,1.25)
+    P(c,130,FR[0],a,ex("shout",mo=.55+.3*abs(sin(a*11)),look=(.9,-.1)) if z<t and v<.6 else ex("angry",look=(.9,0)),la=(-150,330),heldl=puska,ra=lk((132,470),(196,236),p),rh="pok" if p>.45 else "mir",lean=.05*p,seed=3)
+    P(c,968,FR[1],a,ex("angry",look=(.9,0)),fl=-1,la=(-150,330),heldl=puska,seed=4)
     pecat(c,540,372,v) if v>-.12 else 0
-    L("1748",t,-.30 if t<0 else -1,YL,540,300,230,k-.10);return D_()
-sh(0,(1.0,1.06,540,980))(poc)
+    L("1748",t,T(0,"1748",0,-.12),YL,540,300,230,k-.10);return D_()
+sh(0,(1.03,1.09,540,980))(poc)
 # ---------------------------------------------------------------- leprosy, pigs
 @sh(T(1),(1.0,1.07,560,930))
 def _(c,t,u,d):
     B(c,"ulica");k=T(1,"leprosy");v=t-k;q=sm(dr(t,k,.16));bx=120*sm(dr(t,k,.25))
-    for x,j,f in((170-bx*.5,1,1),(930+bx*.5,4,-1)):P(c,x,SEL[j],t,ex("worry",look=(.9,.1)) if v<0 else ex("shock",look=(.9,.1)),s=.84,y=1400,fl=f,seed=j,la=lk((-132,470),(-196,80),q),ra=lk((132,470),(196,80),q),lh=H(q),rh=H(q),lean=-.10*q)
-    P(c,540,SEL[2],t,ex("worry",t,0,look=(.9,.1),mo=.1) if v<0 else ex("shock",look=(.7*sin(t*8),.2)),s=1.30,y=1640,ra=(220,180) if v<0 else (186,80+8*sin(t*40)),rh="mah",held=drk(1.3) if v<0 else None,la=None if v<0 else (-186,80+8*sin(t*40+1)),lh="mah",seed=5,lean=-.04*q)
+    for x,j,f in((130-bx*.5,1,1),(965+bx*.5,4,-1)):P(c,x,SEL[j],t,ex("worry",look=(.9,.1)) if v<0 else ex("shock",look=(.9,.1)),s=.84,y=1400,fl=f,seed=j,lean=-.10*q)
+    P(c,500,SEL[2],t,ex("worry",t,0,look=(.9,.1),mo=.1) if v<0 else ex("shock",look=(.7*sin(t*8),.2)),s=1.30,y=1640,ra=(206,176) if v<0 else (186,80+8*sin(t*40)),rh="mah",held=drk(1.3) if v<0 else None,la=None if v<0 else (-186,80+8*sin(t*40+1)),lh="mah",seed=5,lean=-.04*q)
     if v>=0:letk(c,540+214*1.3,1640-610*1.3,330,-700,v,1.7,3)
     L("LEPROSY?!",t,k+.02,RED,540,290,170);return D_(560,950)
 @sh(T(1,"so"),(1.0,1.08,560,1080),"w")
@@ -90,12 +90,11 @@ def _(c,t,u,d):
 def _(c,t,u,d):
     B(c,"ulica")
     for x,j,s_,y in((330,2,.80,1390),(780,4,.80,1390),(150,0,.96,1500),(560,1,.96,1500),(930,3,.96,1500)):P(c,x,SEL[j],t,ex("sad",look=(.1,.8)),s=s_,y=y,seed=j,ra=(60,352),rh="drz",held=zdr(0,.62),head=.05+.03*sin(t*1.6+j),lean=.03*sin(t*1.2+j))
-    for j,(x,y) in enumerate(((560,1040),(150,1040),(930,1040))):h=(t*.9+j*.33)%1;[(c.new_path(),c.arc(x-120,y-60,30+q*18+20*h,-2.4,-1.2),c.set_source_rgba(1,1,1,.8*(1-h)),c.set_line_width(7),c.stroke()) for q in(0,1)]
     return D_()
 @sh(T(6,"so"),(1.0,1.06,500,950))
 def _(c,t,u,d):
-    B(c,"ulica");k=T(6,"potatoes",0,-.08);q=sk(t,k-.02,.26,.14,.12);[P(c,x,SEL[j],t,ex("wow",look=(.9,.1)) if t<k+.15 else ex("yuck",look=(.9,.2)),s=.86,y=1420,fl=-1,seed=j) for x,j in((930,0),(760,3))]
-    P(c,330,PAR,t,ex("smile",t,talk(6,t),look=(.9,0)) if t<k else ex("grin",look=(.8,0)),s=1.22,y=1620,ra=lk((132,470),(230,200),q),rh=H(q),held=drk(1.6) if t>k-.10 else None,seed=4);return D_(480,950)
+    B(c,"ulica");k=T(6,"potatoes",0,-.08);q=sk(t,k-.02,.26,.14,.12);[P(c,x,SEL[j],t,ex("wow",look=(.9,.1)) if t<k+.15 else ex("yuck",look=(.9,.2)),s=.86,y=1420,fl=-1,seed=j) for x,j in((985,0),(835,3))]
+    P(c,290,PAR,t,ex("smile",t,talk(6,t),look=(.9,0)) if t<k else ex("grin",look=(.8,0)),s=1.22,y=1620,ra=lk((132,470),(212,180),q),rh=H(q),held=drk(1.4) if t>k-.10 else None,seed=4);return D_(480,950)
 @sh(T(7),(1.0,1.08,540,920))
 def _(c,t,u,d):
     B(c,"ulica");k=T(7,"rather");[P(c,x,SEL[j],t,ex("yuck",look=(-.9 if j!=2 else .9,-.4),lid=.55),s=1.18,y=y,fl=f,seed=j,head=.10*sin(t*9+j)*(t>k-.1),ra=(192,70) if j==2 else None,rh="mah" if j==2 else "mir") for x,j,f,y in((220,0,-1,1610),(870,3,1,1610),(540,2,1,1690))];L("NO.",t,k,RED,540,330,260);return D_()
@@ -107,7 +106,7 @@ def _(c,t,u,d):
 @sh(T(8,"they"),(1.0,1.04,540,980))
 def _(c,t,u,d):
     B(c,"ulica");a=T(8,"they");X1=lambda u_:(hod(u_,a-.1,1.7,760,-260),1400);X2=lambda u_:(hod(u_,a+1.0,1.3,-260,1340),1400);P(c,X1,SEL[1],t,ex("yuck",look=(-.8,-.5),lid=.6),s=.92,fl=-1,walk=1,seed=1);t2=t>a+1.0
-    P(c,X2,SEL[4],t,ex("shock",look=(-.5,.1)),s=.92,walk=1.3,sp=1.5,la=(-170,110),ra=(170,110),lh="mah",rh="mah",seed=6) if t2 else 0
+    P(c,X2,SEL[4],t,ex("shock",look=(-.5,.1)),s=.92,walk=1.3,sp=1.5,seed=6) if t2 else 0
     f=-1 if t<a+1.35 else 1;P(c,540,PAR,t,ex("smile",look=(.9,0)) if t<a+1.0 else ex("worry",look=(.9,0)) if t<a+1.7 else ex("sad",look=(.7,.4)),s=1.04,y=1530,fl=f,ra=ap((226,215),(180,400),sm(dr(t,a+1.8,.3))),rh="mah",held=drk(1.45),seed=4);return D_()
 @sh(T(9),(1.0,1.26,540,790))
 def _(c,t,u,d):B(c,"ulica");k=T(9,"want");q=sm(dr(t,k,.3));P(c,540,PAR,t,mixx(ex("calm",look=(.6,.2)),ex("smug",look=(0,0)),q),s=1.62,y=1930,seed=4,head=-.06*q,lean=.02*q);return LT((.72,.66,.72),[(540,760,560,(.44,.36,.22),0)],.46)
@@ -136,10 +135,10 @@ def _(c,t,u,d):
             [krug(c,x,y,((t-k)*.9+j*.4)%1,YL,8,10,46) for j,(x,y) in enumerate(((330,380),(760,400),(560,330)))]
     return D_()
 WLN=hx("2a1a22")
-def lopov(c,x,j,t,s=.84,y=1370,dz=1,fl=1,v=1.,F=None):
+def lopov(c,x,j,t,s=.84,y=1370,dz=1,fl=1,v=1.,F=None,ra=(240,120)):
     """thief on tiptoe with a sack over the shoulder"""
     X=x if callable(x) else (lambda u_:(x,y));xx,_y=X(t)
-    P(c,X,SEL[j],t,F or ex("worry",look=(.9*sin(t*2.4+j),.1),mo=0),s=s,fl=fl,walk=.75*v,sp=.8,lean=.12,la=(-30,300) if dz else (-196,150),lh="drz" if dz else "mah",ra=(240,120),rh="mah",seed=j)
+    P(c,X,SEL[j],t,F or ex("worry",look=(.9*sin(t*2.4+j),.1),mo=0),s=s,fl=fl,walk=.75*v,sp=.8,lean=.12,la=(-30,300) if dz else (-196,150),lh="drz" if dz else "mah",ra=ra,rh="mah",seed=j)
     if dz:dzak(c,xx-fl*92*s,_y-520*s,1.05*s,-.35*fl+.05*sin(t*8))
 @sh(T(12),(1.0,1.05,540,1000),"w")
 def _(c,t,u,d):
@@ -150,41 +149,33 @@ def _(c,t,u,d):
 def _(c,t,u,d):
     B(c,"poljen");redovi(c,t,r0=0,r1=2);k=T(12,"stole",0,-.12);q=sk(t,k,.18,.22,.20);h=t-k
     P(c,430,SEL[0],t,ex("worry",look=(.8,.8),mo=0) if h<0 else ex("grin",look=(.8,-.1)),s=1.16,y=1560,lean=.16*(1-cl(q))-.05*cl(q),ra=ap((170,420),(196,190),q),rh="drz",seed=0,held=lambda c,x,y,a,b:(c.save(),c.translate(x+4,y+30),biljka(c,0,0,1.5,t,1),[tap(c,[(0,0),(-30+q_*30,34),(-40+q_*40,70)],6,hx("7a5a3a"),1,.6,.6) for q_ in range(3)] if h>-.05 else 0,[krompir(c,-46+q_*46,76+16*(q_%2),.95,q_,q_) for q_ in range(3)] if h>-.05 else 0,c.restore()))
-    c.new_path();E(c,628,1520,110,26);c.set_source_rgb(*hx("1a1428"));c.fill();puff(c,628,1510,h,200,10,hx("6a5a6a"),3);P(c,900,FR[1],t,ex("flat",look=(.8,0)),s=.84,y=1380,fl=1,la=(-150,330),heldl=puska,seed=2);L("YOINK!",t,k+.02,YL,540,300,190,1e9,-.05);return N_(560,1050)
+    c.new_path();E(c,628,1520,110,26);c.set_source_rgb(*hx("1a1428"));c.fill();puff(c,628,1510,h,200,10,hx("6a5a6a"),3);P(c,955,FR[1],t,ex("flat",look=(.8,0)),s=.84,y=1380,fl=1,la=(-150,330),heldl=puska,seed=2);L("YOINK!",t,k+.02,YL,540,300,190,1e9,-.05);return N_(560,1050)
 # ---------------------------------------------------------------- they like it
 @sh(T(13),(1.0,1.05,560,980),"w")
 def _(c,t,u,d):B(c,"koliba");lonac(c,795,1090,.95,t);P(c,250,SEL[3],t,ex("smile",look=(.9,.3)),s=.96,y=1440,seed=3);P(c,470,SEL[0],t,ex("worry",look=(.9,.5)),s=1.02,y=1500,ra=(258+12*sin(t*5),236+8*cos(t*5)),rh="drz",held=lambda c,x,y,a,b:[tap(c,[(x-18,y-46),(x+16,y+30),(x+46-14*sin(t*5),y+118)],w_,k_,1,1,1) for w_,k_ in((19,LN),(10,hx("b8824e")))],seed=0);return LT((.72,.62,.62),[(790,1060,680,(.60,.38,.16),.6)],.36)
 @sh(T(13,"and"),(1.0,1.12,540,860))
 def _(c,t,u,d):
     B(c,"koliba");k=T(13,"liked");b_=T(13,"and")+.22;h=t-k;q=sk(t,b_,.25,.12,.06);v=sm(dr(t,k-.03,.18));sjaj(c,540,820,t,v,1200,al=.30);ch=.28*abs(sin(t*12)) if b_+.2<t<k else 0
-    P(c,540,dict(SEL[0],lice=(1,) if v<.5 else ()),t,mixx(ex("worry",look=(.5,.6),mo=.45 if t<b_+.2 else ch),ex("grin",look=(0,-.1),mo=.7),v),s=1.46,y=1820,ra=ap(ap((150,330),(74,112),q),(200,110),v),rh="mah",held=lambda c,x,y,a,b:(krompir(c,x,y,1.45,.3,2),[(c.new_path(),c.arc(x-52+g_*7,y-38+g_*24,18,0,2*pi),c.set_source_rgb(*hx("fbeec0")),c.fill()) for g_ in range(3)] if t>b_+.25 else 0),seed=0);L("MMM!",t,k+.03,YL,540,300,220);return C_(540,860,800)
+    P(c,540,dict(SEL[0],lice=(1,) if v<.5 else ()),t,mixx(ex("worry",look=(.5,.6),mo=.45 if t<b_+.2 else ch),ex("grin",look=(0,-.1),mo=.7),v),s=1.46,y=1820,ra=ap(ap((214,176),(168,150),q),(200,150),v),rh="mah",head=.10*cl(q)*(1-v),held=drk(1.5,0,2,lambda c,x,y:[(c.new_path(),c.arc(x-57+g_*8,y-26+g_*22,19,0,2*pi),c.set_source_rgb(*hx("fbeec0")),c.fill()) for g_ in range(3)] if t>b_+.25 else 0),seed=0);L("MMM!",t,k+.03,YL,540,300,220);return C_(540,860,800)
 @sh(T(14),(1.06,1.0,540,960),"w")
 def _(c,t,u,d):
     B(c,"ulica")
     for j in range(9):z=(t*.75+j*.111)%1;x=90+j*113+40*sin(j*2);krompir(c,x,1300-1100*sin(pi*z)*(.75+.25*((j*7)%4)/3),.95,t*4+j,j) if z<.96 else 0
-    for m,(x,j,s_,y) in enumerate(((300,2,.82,1380),(790,4,.82,1380),(130,0,.98,1500),(950,3,.98,1500))):jp=60*abs(sin(t*7+m*1.3));P(c,x,SEL[j],t,ex("laugh" if m%2 else "grin",look=(.3*sin(t*3+m),-.5)),s=s_,y=y-jp,air=jp/90,shad=y+4,la=(-186,50+20*sin(t*9+m)) if m!=3 else None,ra=(186,50+20*cos(t*9+m)) if m!=2 else None,lh="mah",rh="mah" if m!=2 else "mir",held=drk(1.3) if m==3 else None,seed=j)
-    P(c,540,KRALJ,t,ex("grin",look=(.8,-.1)),s=1.10,y=1590,ra=(196,130+10*sin(t*6)),rh="mah",held=drk(1.6),seed=7)
+    for m,(x,j,s_,y) in enumerate(((300,2,.82,1380),(790,4,.82,1380),(130,0,.98,1500),(950,3,.98,1500))):jp=60*abs(sin(t*7+m*1.3));P(c,x,SEL[j],t,ex("laugh" if m%2 else "grin",look=(.3*sin(t*3+m),-.5)),s=s_,y=y-jp,air=jp/90,shad=y+4,la=(-186,50+20*sin(t*9+m)) if m==2 else None,lh="mah",seed=j)
+    P(c,540,KRALJ,t,ex("grin",look=(.8,-.1)),s=1.10,y=1590,ra=(214,262+8*sin(t*6)),rh="mah",held=drk(1.4),seed=7)
     L("POTATOES!",t,T(14,"everybody"),YL,540,280,170);return D_()
-# ---------------------------------------------------------------- the guard who sees nothing
-@sh(T(15),(1.0,1.10,500,930),"w")
+# ---------------------------------------------------------------- the trick worked: guards look away, sacks go by, he smiles
+@sh(T(15),(1.0,1.06,540,980),"w")
 def _(c,t,u,d):
-    B(c,"poljen");redovi(c,t,r0=0,r1=3);a=T(15);k=T(15,"didn't");s1=T(15,"single")
-    for m,j in enumerate((4,1,0)):lopov(c,lambda u_,m=m:(hod(u_,a+m*1.05-.6,2.9,-300,1380),1370),j,t,s=.86) if a+m*1.05-.7<t<a+m*1.05+2.4 else 0
-    e=ex("flat",look=(0,0)) if t<k else ex("flat",look=(-.95,0)) if t<s1 else ex("flat",look=(0,0),lid=.35);wh=t>s1
-    P(c,650,FR[0],t,dict(e,mo=.10 if wh else e["mo"]),s=1.36,y=1760,la=(-150,330),heldl=puska,seed=1)
-    if wh:[txt(c,"\u266a",700+60*z+20*sin(z*8),760-190*z,90,YL) if 0 else (obj(c,lambda:E(c,850+60*z+18*sin(z*9),770-200*z,17,13),YL,WLN,5),tap(c,[(865+60*z+18*sin(z*9),770-200*z),(866+60*z+18*sin(z*9),735-200*z),(866+60*z+18*sin(z*9),712-200*z)],7,YL,1,1,1)) for q in(0,1) for z in[((t-s1)*.8+q*.5)%1] if (t-s1)*.8+q*.5>=.5*q]
-    return N_(540,1000)
-@sh(T(16),(1.0,1.05,540,980))
-def _(c,t,u,d):
-    B(c,"poljen");redovi(c,t,r0=0,r1=3);a=T(16);k=T(16,"ordered");e=M[16]["e"];o=sm(dr(t,a+.05,.5))
-    obj(c,lambda:c.rectangle(790,1190,230,190),hx("8a5a36"),LN,6,lambda:wood(c,790,1190,230,190,hx("8a5a36"),0,4));P(c,905,PAR,t,ex("smug",look=(-.8,.3)) if t<k else ex("smug",look=(0,0)),s=.92,y=1196,fl=-1,ra=lk((132,470),(196,70+14*sin(t*8)),sm(dr(t,e+.2,.25))) if t>e+.2 else None,rh=H(dr(t,e+.2,.25)),seed=4)
-    ograda(c,1490,rupa=(400,760));kapija(c,400,1490,o,330)
+    B(c,"poljen");redovi(c,t,r0=0,r1=2);a=T(15);k=T(15,"worked");e=M[15]["e"]
+    P(c,150,FR[0],t,ex("flat",look=(-.9,-.3),lid=.2),s=.80,y=1370,fl=1,la=(-150,330),heldl=puska,seed=1)
+    P(c,930,FR[1],t,ex("flat",look=(-.9,-.3),lid=.2),s=.80,y=1370,fl=-1,la=(-150,330),heldl=puska,seed=2)
     for m,j in enumerate((0,1,4)):
-        t0=a+.7+m*1.05
-        if t>t0:lopov(c,lambda u_,t0=t0:(hod(u_,t0,2.1,520,1380),1500+30*sm((u_-t0)/.6)),j,t,s=.98,F=ex("grin" if m else "worry",look=(-.6 if t<t0+1.3 else .6,-.1),mo=.2 if m else 0))
-    q=sk(t,a+.7,.25,.12,.12);P(c,232,FR[1],t,ex("smile" if t>a+.7 else "flat",look=(.8,0)),s=1.08,y=1560,ra=lk((132,470),(134,-14),q),rh=H(q),la=(-150,330),heldl=puska,seed=2)
-    W3=(e+.10,e+.32,e+.54);lik.TX.append((lambda c,tt:lss(c,t,W3,M[17]["s"]-.38,540,190,.86,1,"FOLLOW"),0,0,0,t,0,0,0));return N_(520,1050)
-sh(T(17),(1.0,1.0,540,980),"w")(lambda c,t,u,d:poc(c,t-END))
+        t0=a+.1+m*1.35
+        if t0<t<t0+3.4:lopov(c,lambda u_,t0=t0:(hod(u_,t0,3.2,-260,1340),1440),j,t,s=.84,F=ex("grin",look=(.7,-.1)),ra=None)
+    q=sk(t,k-.1,.30,.12,.12);P(c,540,PAR,t,mixx(ex("smug",look=(-.8,.1)),ex("grin",look=(0,-.05)),sm(dr(t,k-.05,.2))),s=1.20,y=1710,head=.06*sin((t-k)*8)*(0<t-k<1.2),seed=4,lean=.02*sin(t*1.8))
+    W3=(e+.12,e+.36,e+.60);lik.TX.append((lambda c,tt:lss(c,t,W3,M[16]["s"]-.34,540,190,.86,1,"FOLLOW"),0,0,0,t,0,0,0));return N_(540,1000,820)
+sh(T(16),(1.0,1.03,540,980),"w")(lambda c,t,u,d:poc(c,t-END))
 S=[(a,(lambda c,t,u,d,f=f:f(c,t)) if f is poc else f,cm,fl) for a,f,cm,fl in S]
 S.sort(key=lambda q:q[0]);SHT=[q[0] for q in S];FN=[q[1] for q in S];CMS=[q[2] for q in S];WHIP.update(j for j,q in enumerate(S) if q[3]=="w")
 UD=[(T(0,"illegal",0,0),22),(T(1,"leprosy"),14),(T(2,"captured"),20),(T(3,"every")+.10,16),(T(3,"single")+.10,18),(T(3,"day")+.10,26)]+[(T(10,"and")+.08+.40*m,16+4*m) for m in range(3)]+[(T(12,"stole",0,-.12),14)]

@@ -119,8 +119,10 @@ Rules for videos from Jan 7 on:
 - Tell it in the PAST tense and name the year in the first sentence.
 - Every sentence must cause the next one ("so", "but", "that's when"). No side jokes, no scene that can be cut without breaking the story.
 - Take topics that already got millions on other channels (his model: Historically, @HeyHistorically) and tell the true story in our own words and drawings. Do not copy or reword their script.
+- Loop: first and last scene are ONE uninterrupted scene, nothing moves or pops at the cut. The voice is cut in a real silence between two words. Listen to the first 3 seconds alone: they must start with a clean word.
+- Things in a hand: the thing sits on the palm, fingers behind it, only the thumb in front (`drk` in `code/potato-thieves/stvari.py`). Never a fist in the middle of it.
 - One surprise at the end that explains the whole story, then the pause with LIKE, SHARE, FOLLOW, then the loop line.
-- Narrator from now on: voice 1, the built-in Chatterbox voice (MIT licence), with emotion set per line. Code: `code/potato-thieves/tekst.py`, `glas.py`, `vo.py`.
+- Narrator from now on: voice 2 (Stefan, Dec 28, after hearing voice 1 in a whole video): Chatterbox (MIT licence) in the colour of our first narrator (`glas2_ref.wav`), emotion set per line, 1.10x speed. Code: `code/potato-thieves/tekst.py`, `glas.py`, `vo.py`.
 - A competitor's transcript is free in the browser: open the video, "more", "Show transcript".
 - Clothes cover the top of the sleeves: `okovr` in `code/potato-thieves/stvari.py`. People in the back row keep their hands down, so no hand looks like it belongs to someone else.
 
@@ -563,12 +565,12 @@ Like, share and subscribe for more.
 
 ## 9. How to Make a Country Eat Potatoes
 
-- File: `potato-thieves.mp4` (57.6 s, vertical 1080x1920, 44 MB, seamless loop: do not trim)
+- File: `potato-thieves.mp4` (62.4 s, vertical 1080x1920, 47 MB, seamless loop: do not trim)
 - Status: HOLD. Do not schedule until Stefan approves the video, the title and the description
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
-- Cover: frame at 2800 ms (the ILLEGAL stamp)
+- Cover: frame at 3000 ms (the ILLEGAL stamp)
 - Settings per network: see "Every video from now on"
 - Title, proposed, the same on all networks (YouTube adds " #shorts"): How to Make a Country Eat Potatoes
 - Description, the same on all networks:

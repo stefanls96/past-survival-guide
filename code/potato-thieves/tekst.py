@@ -15,6 +15,5 @@ T=[("In 1748, France made potatoes illegal.","In seventeen forty eight, France m
 ("So they came back at night, and they stole it.",None,.75,.25),
 ("Then they cooked it. And they liked it.","Then they cooked it. And... they liked it!",.9,.32),
 ("Soon, everybody wanted potatoes.","Soon, everybody wanted potatoes!",1.0,.22),
-("And nobody ever asked why the soldiers didn't catch a single thief.",None,.8,.40),
-("Parmentier had ordered them not to.",P("Parmentier had ordered them not to."),.7,2.1),
-("And all of that, just because","And all of that, just because, in seventeen forty eight, France made potatoes illegal!",.8,0)]
+("So the reverse psychology worked like a charm.","So, the reverse psychology... worked like a charm!",.85,2.3),
+("And all that just because","And all that, just because... in seventeen forty eight, France made potatoes illegal!",.8,0)]

@@ -77,9 +77,12 @@ def krompir(c,x,y,s=1,rot=0,j=0,col=None):
     """a potato, about 90 wide"""
     q=random.Random(j+11);k=col or mix(KC,hx("b8804a"),q.random()*.5);c.save();c.translate(x,y);c.rotate(rot);c.scale(s,s);L=4/max(.5,s**.5)
     obj(c,lambda:(path(c,[(-46,4),(-48,-22,-24,-36,2,-33),(26,-36,48,-20,47,4),(48,26,24,35,0,32),(-24,36,-46,26,-46,4)]),c.close_path()),k,KL,L,lambda:(soft(c,-14,30,46,22,shc(k,.5),.85),soft(c,14,-20,22,9,lic(k,.7),.9),[(tap(c,[(a-7,b),(a,b+4),(a+7,b)],4,shc(k,.75),.8)) for a,b in((-24,-8),(8,6),(28,-6),(-8,20),(-2,-22))]));c.restore()
-def drk(s=1,rot=.3,j=0):
-    """potato in a hand (over the palm, the fingers go around)"""
-    return lambda c,x,y,a,b:krompir(c,x+2,y+2,s,rot,j)
+def drk(s=1,rot=.3,j=0,griz=None):
+    """potato held up in the hand: it sits ON the palm, behind it only the fingers, in front only the thumb over its lower edge. griz(c): bites"""
+    def f(c,x,y,a,b):
+        hx_,hy,r=T2.GDE[0][:3];d=20+33*s;px,py=hx_-sin(r)*d,hy+cos(r)*d;krompir(c,px,py,s,r+.10,j)
+        if griz:griz(c,px,py)
+    f.ravno=1;return f
 def gomilak(c,x,y,n,s=1,seed=1,w=46):
     """pile of potatoes, its bottom at y"""
     r_=0;k=0;m=max(1,math.ceil((math.sqrt(8*n+1)-1)/2-1e-6))

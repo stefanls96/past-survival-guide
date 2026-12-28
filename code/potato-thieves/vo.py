@@ -1,5 +1,5 @@
 """picks the best take of every line (all words heard, same voice colour, lively), puts them together and closes the loop"""
-import numpy as np,json,re,difflib,librosa,sys,torch
+import subprocess,numpy as np,json,re,difflib,librosa,sys,torch
 from pathlib import Path
 from tekst import T
 from faster_whisper import WhisperModel
@@ -16,7 +16,7 @@ for i in range(len(T)):
     B=[]
     for n,q in enumerate(R[str(i)]):s=(q["q"]>=.97)*5+12*sim[(i,n)]+.10*min(q["r"],18);B.append((s,n));print(i,n,f"q{q['q']:.2f} sim{sim[(i,n)]:.3f} r{q['r']:.1f} f{q['f']:.0f} {q['d']:.1f}s {s:.2f}")
     n=RUC.get(i,max(B)[1]);P.append(n);print("   ->",n)
-W=WhisperModel("small",device="cpu",compute_type="int8")
+W=WhisperModel("medium.en",device="cpu",compute_type="int8")
 def times(a,words):
     x,_=W.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),language="en",word_timestamps=True);h=[(cl(q.word),float(q.start)) for y in x for q in y.words];sw=[cl(q) for q in words];t=[None]*len(sw)
     for b in difflib.SequenceMatcher(None,sw,[q[0] for q in h],autojunk=False).get_matching_blocks():
@@ -34,17 +34,25 @@ def times(a,words):
         k+=1
     return t,miss
 def obr(a):
+    a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-f","f32le","-ar","24000","-ac","1","-i","-","-af","atempo=1.10","-f","f32le","-"],input=a.astype(np.float32).tobytes(),capture_output=True,check=True).stdout,np.float32)   # a little quicker, same pitch
     a=librosa.resample(a,orig_sr=24000,target_sr=SR);on=np.where(np.abs(a)>.012*np.abs(a).max())[0];a=a[max(0,on[0]-900):on[-1]+2600].copy();a*=.1/np.sqrt((a[np.abs(a)>.01]**2).mean());z=np.linspace(0,1,500);a[:500]*=z;a[-1500:]*=np.linspace(1,0,1500);return a
-# the last take says "And all of that, just because, in 1748, France made potatoes illegal": cut before "1748"
-full=obr(A[(17,P[17])]);FT="And all of that, just because in 1748, France made potatoes illegal.".split();tt,mi=times(full,FT);print("loop take",[(a,round(b,2)) for a,b in zip(FT,tt)],mi)
-c1=int(tt[6]*SR);i0=max(0,c1-int(.16*SR));e=np.convolve(full[i0:c1+int(.10*SR)]**2,np.ones(300)/300,"same");cut=i0+int(np.argmin(e[150:-150]))+150;print("cut at",cut/SR,"next word",tt[6],"level",float(np.sqrt(e.min())))
+# the last take says "And all that just because in 1748, France made potatoes illegal": cut before "in 1748"
+full=obr(A[(len(T)-1,P[-1])]);FT="And all that just because in 1748, France made potatoes illegal.".split();tt,mi=times(full,FT);print("loop take",[(a,round(b,2)) for a,b in zip(FT,tt)],mi)
+# the cut goes into the real silence between "because" and "in" (never into the quiet "k" of "be-cause")
+q_=int(.01*SR);rm=np.array([np.sqrt((full[k*q_:(k+1)*q_]**2).mean()) for k in range(int((tt[5]+.5)*100))]);lo=rm<.004;best=(0,0);k=int(tt[4]*100)
+while k<len(lo):
+    m=k
+    while m<len(lo) and lo[m]:m+=1
+    best=max(best,(m-k,k));k=m+1
+assert best[0]>=10,"no pause after because, take another take";cut=(best[1]+best[0]-3)*q_;tt[5]=max(tt[5],cut/SR+.03);print("pause",best[0]/100,"s, cut at",round(cut/SR,2),"in",tt[5])
+full=np.concatenate([full[:cut],np.zeros(int(.14*SR),full.dtype),full[cut:]]);cut+=int(.14*SR);tt=[z if q<5 else z+.14 for q,z in enumerate(tt)]   # "because..." hangs a moment
 M=[];O=[];TX=[];t=0.
 def put(a,tx,T0,g):
     global t
     M.append(dict(s=t,e=t+len(a)/SR,who="n",w=[(cl(q),t+z) for q,z in zip(tx.split(),T0)]));O.extend([a,np.zeros(int(g*SR))]);t+=len(a)/SR+int(g*SR)/SR;TX.append(tx)
-put(full[cut:]," ".join(FT[7:] if 0 else FT[7:]) if 0 else "In 1748, France made potatoes illegal.",[max(0,z-cut/SR) for z in tt[6:]],T[0][3])
-for i in range(1,17):
+put(full[cut:],"In 1748, France made potatoes illegal.",[max(0,z-cut/SR) for z in tt[5:]],T[0][3])
+for i in range(1,len(T)-1):
     a=obr(A[(i,P[i])]);tx=T[i][0];T0,mi=times(a,tx.split());print(f"{t:5.1f}",tx[:60],("MISSING "+str(mi)) if mi else "",flush=True);put(a,tx,T0,T[i][3])
-put(full[:cut],"And all of that, just because",tt[:6],0)
+put(full[:cut],"And all that just because",tt[:5],0)
 v=np.concatenate(O);n=int(np.ceil(t*30));d=n/30-t;v=np.concatenate([v[:-cut],np.zeros(n*SR//30-len(v)),v[-cut:]]);M[-1]["s"]+=d;M[-1]["e"]+=d;M[-1]["w"]=[(a,b+d) for a,b in M[-1]["w"]]
 np.save("vo.npy",v.astype(np.float32));json.dump(M,open("vo.json","w"));json.dump(TX,open("txt.json","w"));print("length",n/30)

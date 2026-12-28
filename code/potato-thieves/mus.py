@@ -1,7 +1,7 @@
 import sys;sys.path.insert(0,"../lik")
 from muz import *
 E0=json.load(open("ev.json"));S=lambda i:M[i]["s"];NB=round(D/2.05);B=D/(NB*4);W_=lambda i,w,n=0:[t for a,t in M[i]["w"] if a.startswith(w)][n]
-bar=lambda t:int(t/(4*B));noc=lambda t:S(12)-.1<=t<S(13)-.1 or S(15)-.1<=t<S(17)-.1;zat=lambda t:S(3)-.1<=t<S(6)-.1
+bar=lambda t:int(t/(4*B));noc=lambda t:S(12)-.1<=t<S(13)-.1 or S(15)-.1<=t<S(16)-.1;zat=lambda t:S(3)-.1<=t<S(6)-.1
 def harp(m,d=1.2):                                                      # harpsichord: bright plucked string, right for the 1700s
     p=int(SR/f(m));b=r.uniform(-1,1,p);o=np.zeros(int(d*SR));b[:]=b-.5*np.roll(b,max(1,p//7))
     for k in range(0,len(o),p):q=min(p,len(o)-k);o[k:k+q]=b[:q];b=.4975*(b+np.roll(b,1))
@@ -20,4 +20,4 @@ for i in range(NB):
         for b in range(8):add(harp(H[(0,2,1,3,2,3,1,2)[b]],.7),t+b*B/2,.13 if not dark else .10)
         if not dark:[add(harp(m,1.),t+b*B,.17) for b,m in MEL[i%4]]
         else:add(pad((H[0],H[1]),4*B+.4),t,.05)
-zavrsi(.30,mute=((M[16]["e"]-.05,M[16]["e"]+.10,.5),(W_(5,"potatoes")-.12,W_(5,"potatoes")+.05,.2),(S(9),M[9]["e"]+.2,.45),(W_(8,"realized")-.05,W_(8,"realized")+.35,.15)))
+zavrsi(.30,mute=((M[15]["e"]-.05,M[15]["e"]+.10,.6),(W_(5,"potatoes")-.12,W_(5,"potatoes")+.05,.2),(S(9),M[9]["e"]+.2,.45),(W_(8,"realized")-.05,W_(8,"realized")+.35,.15)))

@@ -2,7 +2,7 @@
 # Renders out.mp4. "build.sh voice" first records the narration again (glas.py) and picks the takes (vo.py).
 set -e
 cd "$(dirname "$0")"
-if [ "$1" = voice ]; then python3 glas.py 3; python3 vo.py 2:3 15:2; fi
+if [ "$1" = voice ]; then python3 glas.py 3; python3 vo.py 1:2 2:1 4:1 6:2 8:1 9:2 10:2 13:0 14:2 15:0 16:2; fi
 python3 render.py s 0 > /dev/null   # writes ev.json, the times of the sounds
 python3 mus.py
 python3 ../lik/vrh.py mix.wav 3.8

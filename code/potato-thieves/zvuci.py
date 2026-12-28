@@ -12,7 +12,7 @@ def cvrcak(t,d,g=.02):
 def zvizduk(t,N,g=.05):
     for m,d in N:q=np.arange(int(d*SR))/SR;sfx(np.sin(2*np.pi*f(m)*q+.25*np.sin(2*np.pi*5.5*q))*np.minimum(1,np.minimum(q,d-q)/.02),t,g);t+=d+.02
 # arrest, stamp
-k=g_(0,"illegal");[cipela(D-.92+q*.15,.20) for q in range(6)];tup(.02,.35);lanac(.05,.02);sw(300,900,.35,.10,k+.02);pecat(k-.01,.75)
+k=g_(0,"illegal");sw(300,700,.18,.06,g_(0,"france"));lanac(g_(0,"france")+.1,.03);pop(g_(0,"1748")-.12,.12);sw(300,900,.35,.10,k+.02);pecat(k-.01,.75)
 k=g_(1,"leprosy");ljudi("gasp",k-.04,.34);sw(420,1100,.25,.10,k);tup(k+.95,.30)
 k=g_(1,"so",0,-.1);[(lopta(k+.47+.18*q,.16,1.3)) for q in range(5)];[njam(k+.25+.35*q) for q in range(5)];groktanje(g_(1,"pigs"),.40);groktanje(g_(1,"pigs")+.40,.30)
 # war, prison
@@ -32,7 +32,6 @@ cvrcak(S(12)-.05,Z(12)-S(12)+.2,.018);sova(S(12)+.15,.10);[cipela(S(12)+.1+.33*q
 # food
 plamen(S(13)-.05,g_(13,"and")-S(13),.10);[voda(S(13),1.0,.05)];k=g_(13,"and")+.24;noise(1200,6000,.10,.28,k,28);[njam(k+.28+.26*q,.14) for q in range(3) if k+.28+.26*q<g_(13,"liked")];zv4(g_(13,"liked"),.09)
 ljudi([q for q in CR.files if "cheer" in q or "ura" in q or "hura" in q][0] if [q for q in CR.files if "cheer" in q or "ura" in q or "hura" in q] else CR.files[-1],S(14)+.05,.30);[pop(S(14)+.2+.22*q,.08) for q in range(7)]
-# the guard
-cvrcak(S(15)-.05,Z(16)-S(15)+2.0,.016);[cipela(S(15)+.1+.36*q,.05) for q in range(10)];zvizduk(g_(15,"single")+.05,((79,.16),(76,.12),(79,.12),(84,.34)),.035)
-skripa(S(16)+.05,.5,.05);[cipela(S(16)+.8+.34*q,.06) for q in range(9)]
-for q,z in enumerate((Z(16)+.10,Z(16)+.32,Z(16)+.54)):sw(420,1300,.16,.09,z-.02);pop(z+.30,.16);sfx(modes([((1046,1318,1568)[q],1),((2093,2637,3136)[q],.4)],.35,9),z+.31,.07)
+# the trick worked
+cvrcak(S(15)-.05,Z(15)-S(15)+2.0,.016);sova(S(15)+.25,.06);[cipela(S(15)+.2+.36*q,.05) for q in range(13)];zv4(g_(15,"worked"),.09);sfx(modes([(1568,1),(2093,.6),(3136,.4)],.7,5),g_(15,"charm"),.07)
+for q,z in enumerate((Z(15)+.12,Z(15)+.36,Z(15)+.60)):sw(420,1300,.16,.09,z-.02);pop(z+.30,.16);sfx(modes([((1046,1318,1568)[q],1),((2093,2637,3136)[q],.4)],.35,9),z+.31,.07)
