@@ -94,7 +94,7 @@ Rules for videos from Jan 7 on:
 - Titles to try: first person ("I Mailed Myself to Freedom"). A history channel in those Shorts gets 1 to 1.2 million views with "I" titles.
 - Use one simple number early that everybody understands, and show it big on the screen.
 - Something must move or change on screen all the time, also while nobody speaks.
-- QUESTION RULE (Stefan, Dec 28): the question in the description and in the first comment is about the VIEWER'S own everyday life and can be answered in one word: "Do you like potatoes?", "Are you a good liar?". Never a "would you have..." from the story, never a choice between two things from the video, never a question that needs thinking or having seen the end. Never "comment WORD and I will send you a link".
+- QUESTION RULE (Stefan, Dec 28): the question in the description and in the first comment is short and simple, everyone can answer it at once, AND it is clearly about this video. His examples: "Do you like potatoes?" (potato), "Have you ever visited this ship museum?" (warship), "How would you escape?" (box), "How do you think he pulled this off?" (spy). Not a general question without a link to the video ("Are you a good liar?"), not a strange "would you have..." and not a choice between two small details. Never "comment WORD and I will send you a link".
 - Use the approved drawing style (`code/lik`). Backgrounds can be simple, but everything must make sense.
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
@@ -410,7 +410,7 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (64.3 s, vertical 1080x1920, 38 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Are you a good liar?" in the description AND as the first comment, instead of the old one.
+- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "How do you think he pulled this off?" in the description AND as the first comment, instead of the old one.
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -422,7 +422,7 @@ Sponge or broken pot: what would you choose?
 ```
 He was paid to spy on London. He had never been there. 🕵️
 
-Are you a good liar?
+How do you think he pulled this off?
 
 Based on a true story.
 
@@ -430,7 +430,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
-- First comment: Are you a good liar?
+- First comment: How do you think he pulled this off?
 - Invented for fun: the phone call ("How sick?"), that Berlin felt bad. The wine line is close to his real report, not word for word.
 
 ### Sources
@@ -445,7 +445,7 @@ Like, share and follow for more.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66.7 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 30, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 500 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Are you afraid of small spaces?" in the description AND as the first comment, instead of the old one.
+- Status: SCHEDULED in Metricool for Dec 30, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 500 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "How would you escape?" in the description AND as the first comment, instead of the old one.
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -457,7 +457,7 @@ Like, share and follow for more.
 ```
 His friends nailed the lid shut and mailed him to Philadelphia. 📦
 
-Are you afraid of small spaces?
+How would you escape?
 
 Based on a true story.
 
@@ -465,7 +465,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #blackhistory #storytime #historyfacts
-- First comment: Are you afraid of small spaces?
+- First comment: How would you escape?
 - Invented for fun: that he falls right back into the box (he did faint), "Who cares".
 
 ### Sources
@@ -482,7 +482,7 @@ Like, share and follow for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (63.9 s, vertical 1080x1920, 43 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:45 Belgrade, do not use an older download: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Do you get seasick?" in the description AND as the first comment, instead of the old one.
+- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:45 Belgrade, do not use an older download: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Have you ever visited this ship museum?" in the description AND as the first comment, instead of the old one.
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -494,7 +494,7 @@ Like, share and follow for more.
 ```
 Enemy planes everywhere, so the captain said: cut down the trees. 🌴
 
-Do you get seasick?
+Have you ever visited this ship museum?
 
 Based on a true story.
 
@@ -502,7 +502,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
-- First comment: Do you get seasick?
+- First comment: Have you ever visited this ship museum?
 - Invented for fun: the pilot, "Which ones?", the laughing captains.
 
 ### Sources
