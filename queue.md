@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is item 9 (potato), made on Dec 28, on HOLD until Stefan approves it. The long video (item 7) stays today at 18:00.
+5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is item 9 (potato), made and approved by Stefan on Dec 28, READY to schedule. The long video (item 7) stays today at 18:00.
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
@@ -58,7 +58,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 6 | `island-warship.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 9 | `potato-thieves.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, waiting for Stefan's yes |
+| 9 | `potato-thieves.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -566,13 +566,13 @@ Like, share and subscribe for more.
 ## 9. How to Make a Country Eat Potatoes
 
 - File: `potato-thieves.mp4` (62.4 s, vertical 1080x1920, 47 MB, seamless loop: do not trim)
-- Status: HOLD. Do not schedule until Stefan approves the video, the title and the description
+- Status: READY. Stefan approved it on Dec 28, not scheduled yet
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 3000 ms (the ILLEGAL stamp)
 - Settings per network: see "Every video from now on"
-- Title, proposed, the same on all networks (YouTube adds " #shorts"): How to Make a Country Eat Potatoes
+- Title, the same on all networks (YouTube adds " #shorts"): How to Make a Country Eat Potatoes
 - Description, the same on all networks:
 
 ```
