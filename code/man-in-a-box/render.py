@@ -239,5 +239,12 @@ def scene(c,i,t):
         if dz and not gone:zvezde(c,BX+10,BY-(H2+560)*S+40*ft,t)
         if gone:prah(c,BX,BY-H2*S,hh,200,110)
         Lb("FREE!",540,290,230,t,EV["free"]-.3,YL,EV["out"]);return SU(540,1040,640) if not gone else SU(540,1100,640)
+# LIKE, SHARE, FOLLOW in the pause between the last line and the loop line (lik/pauza.py makes the pause)
+import lik as lik_
+from lss import lss
+E3=M[-2]["e"];W3=(E3+.12,E3+.36,E3+.60);scene_=scene
+def scene(c,i,t):
+    if E3<t<M[-1]["s"]:lik_.TX.append((lambda c,tt:lss(c,t,W3,M[-1]["s"]-.34,540,190,.86,1,"FOLLOW"),0,0,0,t,0,0,0))
+    return scene_(c,i,t)
 if __name__=="__main__":
     json.dump(dict(EV,SH=SH),open("ev.json","w"));go(scene,SH,cam)

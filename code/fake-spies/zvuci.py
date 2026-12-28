@@ -40,3 +40,5 @@ def orden(t,g=.10):zvon(t,g,1500);sfx(th(150,70,.12,26),t,.30);zv4(t+.05,.035)
 for k_ in("m1","m2"):sw(900,300,.22,.08,E[k_]-.05);orden(E[k_]+.12,.10)
 pop(E["same"]);ljudi("ooh",E["same"]-.02,.40)
 pop(E["photo"]);sw(180,900,D-S_[24]-.75,.10,S_[24]+.72)
+# like, share, follow
+for q,z in enumerate(M[-2]["e"]+x for x in(.12,.36,.60)):sw(420,1300,.16,.09,z-.02);pop(z+.30,.16);sfx(modes([((1046,1318,1568)[q],1),((2093,2637,3136)[q],.4)],.35,9),z+.31,.07)

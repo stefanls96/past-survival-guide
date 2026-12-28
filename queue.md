@@ -18,7 +18,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
-9. Call to action (Stefan, Dec 27): NEW shorts say "Like, share and follow for more." in the description and LIKE, SHARE, FOLLOW in the video, because only YouTube has "subscribe". Long videos keep "subscribe". Items 4, 5, 6, 7 and 8 stay as they are.
+9. Call to action (Stefan, Dec 27): NEW shorts say "Like, share and follow for more." in the description and LIKE, SHARE, FOLLOW in the video, because only YouTube has "subscribe". Long videos keep "subscribe". Items 4, 5 and 6 have it too since Dec 28; 7 and 8 stay as they are.
 
 **Every video from now on**
 
@@ -409,8 +409,8 @@ Sponge or broken pot: what would you choose?
 
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
-- File: `fake-spies.mp4` (61 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool on the old date (Dec 30). MOVE the existing post to Dec 31, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- File: `fake-spies.mp4` (64.3 s, vertical 1080x1920, 38 MB, seamless loop: do not trim)
+- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -426,7 +426,7 @@ Which lie would you never believe: the wine in Glasgow, or the widow's pension?
 
 Based on a true story.
 
-Like, share and subscribe for more.
+Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
@@ -444,8 +444,8 @@ Like, share and subscribe for more.
 
 ## 5. Shipped Himself in a Box to Escape Slavery
 
-- File: `man-in-a-box.mp4` (66 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool on the old date (Dec 29). MOVE the existing post to Dec 30, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- File: `man-in-a-box.mp4` (66.7 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
+- Status: SCHEDULED in Metricool for Dec 30, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 500 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -461,7 +461,7 @@ Would you stay in that box for 27 hours?
 
 Based on a true story.
 
-Like, share and subscribe for more.
+Like, share and follow for more.
 ```
 
 - Hashtags: #history #blackhistory #storytime #historyfacts
@@ -481,8 +481,8 @@ Like, share and subscribe for more.
 
 ## 6. Is It an Island? Is It a Warship?
 
-- File: `island-warship.mp4` (61 s, vertical 1080x1920, 42 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool on the old date (Dec 28). MOVE the existing post to Dec 29, 20:30. The final file (new narrator, LIKE SHARE FOLLOW at the end) comes later on Dec 28; this line will say FINAL FILE READY when it is here.
+- File: `island-warship.mp4` (63.9 s, vertical 1080x1920, 43 MB, seamless loop: do not trim)
+- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -498,7 +498,7 @@ Would you stay on the ship, or leave with the other half?
 
 Based on a true story.
 
-Like, share and subscribe for more.
+Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts

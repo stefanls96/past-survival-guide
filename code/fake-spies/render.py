@@ -198,6 +198,13 @@ def scene(c,i,t):
         else:
             h=t-g0;person(c,(815,GY),.90,JUAN,t,ex("grin",look=(.0,0)) if h>.25 else ex("smug",look=(-.2,0)),fl=-1,ra=(120,330),rh="mah",la=(-120,330),lh="mah",seed=2);sackm(c,812,1130,1.0);puff(c,830,1000,h,300,14,(.88,.88,1),4,.55);puff(c,830,1300,h,260,12,(.88,.88,1),7,.5)
         Lb("SO SORRY...",540,300,146,t,EV["cry"],hx("9fdcf5"),EV["give"]);Lb("A PENSION",540,300,170,t,EV["give"]+.05,YL,k);Lb("FOR HIS WIDOW",540,300,122,t,k,YL,SH[22]);Lb("NO WIDOW.",540,300,176,t,g0,RED);return DY(500 if i==21 else 800,1000,620)
-    a,b=EV["m1"],EV["m2"];award(c,t,sk(t,a,.26,0,.18),sk(t,b,.26,0,.18),ex("smile",look=(.3,-.1)) if t<a else ex("smug",look=(-.7,-.2)) if t<b else ex("grin",look=(.9,-.2)) if t<EV["same"] else ex("grin",look=(.1,0)),a,b);Lb("FROM GERMANY",540,320,116,t,a+.05,YL,b);Lb("FROM BRITAIN",540,320,120,t,b+.05,YL,EV["same"]);Lb("SAME JOB",540,320,190,t,EV["same"],OR);return foc(540,820,640,(.68,.62,.70),(.42,.34,.18),.38)
+    a,b=EV["m1"],EV["m2"];award(c,t,sk(t,a,.26,0,.18),sk(t,b,.26,0,.18),ex("smile",look=(.3,-.1)) if t<a else ex("smug",look=(-.7,-.2)) if t<b else ex("grin",look=(.9,-.2)) if t<EV["same"] else ex("grin",look=(.1,0)),a,b);Lb("FROM GERMANY",540,320,116,t,a+.05,YL,b);Lb("FROM BRITAIN",540,320,120,t,b+.05,YL,EV["same"]);Lb("SAME JOB",540,320,190,t,EV["same"],OR,M[18]["e"]+.14);return foc(540,820,640,(.68,.62,.70),(.42,.34,.18),.38)
+# LIKE, SHARE, FOLLOW in the pause between the last line and the loop line (lik/pauza.py makes the pause)
+import lik as lik_
+from lss import lss
+E3=M[-2]["e"];W3=(E3+.12,E3+.36,E3+.60);scene_=scene
+def scene(c,i,t):
+    if E3<t<M[-1]["s"]:lik_.TX.append((lambda c,tt:lss(c,t,W3,M[-1]["s"]-.34,540,190,.86,1,"FOLLOW"),0,0,0,t,0,0,0))
+    return scene_(c,i,t)
 if __name__=="__main__":
     json.dump(dict(EV,SH=SH),open("ev.json","w"));go(scene,SH,cam)

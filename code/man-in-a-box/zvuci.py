@@ -38,3 +38,5 @@ sw(300,900,.25,.10,E["up"]);zv4(E["free"]-.3,.11);ljudi("cheer",E["free"]-.3,.55
 for q in range(4):sw(900+150*(q%2),700,.10,.05,E["out"]+.12*q)
 sw(800,140,.4,.13,E["fall"]);drvo(E["land"],.9,.6);sfx(th(110,38,.45,9),E["land"],.7);ljudi("gasp",E["land"]+.05,.35)
 for q in range(6):drvo(D-1.0+q*.17,.14,1.3)
+# like, share, follow
+for q,z in enumerate(M[-2]["e"]+x for x in(.12,.36,.60)):sw(420,1300,.16,.09,z-.02);pop(z+.30,.16);sfx(modes([((1046,1318,1568)[q],1),((2093,2637,3136)[q],.4)],.35,9),z+.31,.07)

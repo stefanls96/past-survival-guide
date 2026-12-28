@@ -191,7 +191,7 @@ def scene(c,i,t):
             person(c,lambda t:(kf(t,[(SH[24],-140),(SH[24]+1.5,150,"out")]),1400),.62,DIGGER,t,ex("smile",look=(.9,-.2)),walk=1-dr(t,SH[24]+1.3,.2),seed=2);person(c,(SX+190*SS,SY-40*SS),.36,RADN[2],t,ex("grin",look=(.5*sin(t*2),0)),ra=(206,-20+30*sin(t*11)),rh="mah",seed=4,shad=0) if t>EV["walk"]-.1 else 0
             [person(c,(x,1400-30*abs(sin(t*7+j))),.44,KID[j],t,ex("laugh",look=(.6,-.6)),ra=(196,-10),la=(-196,-10),rh="mah",lh="mah",seed=j+2,shad=1400) for j,x in enumerate((330,860))];tabla2(c,620,1180,bk(dr(t,EV["mus"],.25))*.9,"MUSEUM","OPEN TODAY");Lb("REAL SHIP",540,290,170,t,EV["mus"]+.2,YL)
         else:
-            tabla2(c,300,1150,1.25,"NO TREES","SINCE 1942") if 0 else 0;person(c,(790,1400),.80,DIGGER,t,ex("sad",look=(-.8,-.3)),fl=-1,ra=(180,300),la=(-180,300),rh="mah",lh="mah",seed=2);tabla2(c,300,1130,bk(dr(t,EV["notr"],.2))*1.25,"TREES","NOT INCLUDED");Lb("0 TREES",540,290,190,t,EV["notr"]+.1,RED)
+            tabla2(c,300,1150,1.25,"NO TREES","SINCE 1942") if 0 else 0;person(c,(790,1400),.80,DIGGER,t,ex("sad",look=(-.8,-.3)),fl=-1,ra=(180,300),la=(-180,300),rh="mah",lh="mah",seed=2);tabla2(c,300,1130,bk(dr(t,EV["notr"],.2))*1.25,"TREES","NOT INCLUDED");Lb("0 TREES",540,290,190,t,EV["notr"]+.1,RED,M[14]["e"]+.14)
         return DA()
     e=sm(cl((T+1.05)/.80));back(c,T,"day")
     if e>0:c.push_group();back(c,T,"war");c.pop_group_to_source();c.paint_with_alpha(e)
@@ -200,5 +200,12 @@ def scene(c,i,t):
     bombe(c,T);oy=760*sm(cl(u/.45))
     if oy<750:mol(c,0,oy);tabla2(c,300,1130+oy,1.25,"TREES","NOT INCLUDED");person(c,(790,1400+oy),.80,DIGGER,t,ex("wow",look=(-.5,-.8)),fl=-1,seed=2)
     Lb("NOWHERE TO HIDE",540,290,118,t,END-.62,YL);l=lambda a,b:a+(b-a)*e;return foc(540,1060,680,(l(.84,.78),l(.84,.70),l(.90,.82)),(l(.26,.34),l(.21,.24),.12),l(.28,.32))
+# LIKE, SHARE, FOLLOW in the pause between the last line and the loop line (lik/pauza.py makes the pause)
+import lik as lik_
+from lss import lss
+E3=M[-2]["e"];W3=(E3+.12,E3+.36,E3+.60);scene_=scene
+def scene(c,i,t):
+    if E3<t<M[-1]["s"]:lik_.TX.append((lambda c,tt:lss(c,t,W3,M[-1]["s"]-.34,540,190,.86,1,"FOLLOW"),0,0,0,t,0,0,0))
+    return scene_(c,i,t)
 if __name__=="__main__":
     json.dump(dict(EV,SH=SH,BO=BO),open("ev.json","w"));go(scene,SH,cam)
