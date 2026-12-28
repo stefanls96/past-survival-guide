@@ -48,3 +48,7 @@ drvo(E["notr"]+.05,.9,.7);sfx(modes([(311,1),(294,.6)],.5,6),E["notr"]+.15,.10)
 sw(900,200,.5,.09,S_[26]+.05);sw(200,1100,.6,.08,D-.75)
 # like, share, follow
 for q,z in enumerate(M[-2]["e"]+x for x in(.12,.36,.60)):sw(420,1300,.16,.09,z-.02);pop(z+.30,.16);sfx(modes([((1046,1318,1568)[q],1),((2093,2637,3136)[q],.4)],.35,9),z+.31,.07)
+# keep the word "deck" clear (it sounded like "death" under the leaves)
+q_=np.arange(n)/SR;fx*=1-.85*np.clip(np.minimum((q_-W(4,"where"))/.08,(W(4,"used")+.12-q_)/.12),0,1)
+# the same for "captain is" at the very start
+fx*=1-.65*np.clip(np.minimum((q_-W(0,"captain")+.02)/.06,(W(0,"trapped")+.05-q_)/.10),0,1)
