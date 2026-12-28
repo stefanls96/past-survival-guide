@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW ORDER, Stefan, Dec 28 at 19:20: the potato (item 9) goes TONIGHT, Mon Dec 28, 20:30, and the other three move one day: warship (item 6) Tue Dec 29, box (item 5) Wed Dec 30, spy (item 4) Thu Dec 31. One short a day at 20:30. The Metricool posts are already on these days (checked Dec 28, 19:32). STILL TO DO: replace the video files of items 6, 5 and 4 and the last line of their descriptions, see each item. This replaces every older order.
+5. Order now: warship (item 6) Tue Dec 29, box (item 5) Wed Dec 30, spy (item 4) Thu Dec 31, one short a day at 20:30. The potato went out on Dec 28. The final video files are already in Metricool (checked Dec 28, 20:29). STILL TO DO: put the new simple question into the description and the first comment of these three posts.
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
@@ -58,7 +58,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
-| 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -94,7 +94,7 @@ Rules for videos from Jan 7 on:
 - Titles to try: first person ("I Mailed Myself to Freedom"). A history channel in those Shorts gets 1 to 1.2 million views with "I" titles.
 - Use one simple number early that everybody understands, and show it big on the screen.
 - Something must move or change on screen all the time, also while nobody speaks.
-- End with a question that is easy to answer in a comment. Never "comment WORD and I will send you a link".
+- QUESTION RULE (Stefan, Dec 28): the question in the description and in the first comment is about the VIEWER'S own everyday life and can be answered in one word: "Do you like potatoes?", "Are you a good liar?". Never a "would you have..." from the story, never a choice between two things from the video, never a question that needs thinking or having seen the end. Never "comment WORD and I will send you a link".
 - Use the approved drawing style (`code/lik`). Backgrounds can be simple, but everything must make sense.
 - Write `PLAN.md` before drawing: movement, light, camera and sound for every shot. Characters lean back before a move, clothes and hands settle after it, and people take real steps. The brightest spot is what the viewer should look at. Every important move has a sound.
 - Hands: use the new fist, relaxed hand and pointing hand in `code/lik/telo2.py` (Dec 25). An arm that carries something keeps the elbow low and close to the body, never sticking out like a hook. Videos finished before that stay as they are.
@@ -410,7 +410,7 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (64.3 s, vertical 1080x1920, 38 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
+- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Are you a good liar?" in the description AND as the first comment, instead of the old one.
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -422,7 +422,7 @@ Sponge or broken pot: what would you choose?
 ```
 He was paid to spy on London. He had never been there. 🕵️
 
-Which lie would you never believe: the wine in Glasgow, or the widow's pension?
+Are you a good liar?
 
 Based on a true story.
 
@@ -430,7 +430,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #spy #historyfacts
-- First comment: Which lie would you never believe: the wine in Glasgow, or the widow's pension?
+- First comment: Are you a good liar?
 - Invented for fun: the phone call ("How sick?"), that Berlin felt bad. The wine line is close to his real report, not word for word.
 
 ### Sources
@@ -445,7 +445,7 @@ Like, share and follow for more.
 ## 5. Shipped Himself in a Box to Escape Slavery
 
 - File: `man-in-a-box.mp4` (66.7 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 30, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 500 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
+- Status: SCHEDULED in Metricool for Dec 30, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 500 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Are you afraid of small spaces?" in the description AND as the first comment, instead of the old one.
 - Day: Wednesday, December 30, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -457,7 +457,7 @@ Like, share and follow for more.
 ```
 His friends nailed the lid shut and mailed him to Philadelphia. 📦
 
-Would you stay in that box for 27 hours?
+Are you afraid of small spaces?
 
 Based on a true story.
 
@@ -465,7 +465,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #blackhistory #storytime #historyfacts
-- First comment: Would you stay in that box for 27 hours?
+- First comment: Are you afraid of small spaces?
 - Invented for fun: that he falls right back into the box (he did faint), "Who cares".
 
 ### Sources
@@ -482,7 +482,7 @@ Like, share and follow for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (63.9 s, vertical 1080x1920, 43 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:45 Belgrade, do not use an older download: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post.
+- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:45 Belgrade, do not use an older download: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Do you get seasick?" in the description AND as the first comment, instead of the old one.
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -494,7 +494,7 @@ Like, share and follow for more.
 ```
 Enemy planes everywhere, so the captain said: cut down the trees. 🌴
 
-Would you stay on the ship, or leave with the other half?
+Do you get seasick?
 
 Based on a true story.
 
@@ -502,7 +502,7 @@ Like, share and follow for more.
 ```
 
 - Hashtags: #history #ww2 #navy #historyfacts
-- First comment: Would you stay on the ship, or leave with the other half?
+- First comment: Do you get seasick?
 - Invented for fun: the pilot, "Which ones?", the laughing captains.
 
 ### Sources
@@ -569,7 +569,7 @@ Like, share and subscribe for more.
 ## 9. How to Make a Country Eat Potatoes
 
 - File: `potato-thieves.mp4` (60.9 s, vertical 1080x1920, 46 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for tonight, Dec 28, 20:30 (seen there at 19:32). Nothing to change.
+- Status: PUBLISHED on Dec 28, 20:30 on all four networks. Stefan changed the question by hand. Do not touch it
 - Day: Monday, December 28, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -612,5 +612,6 @@ Like, share and follow for more.
 | `roman-toilet.mp4` | What Romans Used Instead of Toilet Paper | Dec 26, 2026 | [YouTube](https://www.youtube.com/shorts/AEyzTdjkO_0), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7723697540222192917), [Instagram](https://www.instagram.com/reel/DhbG_LwqHZ0/), [Facebook](https://facebook.com/reel/29077008545310461) |
 | `viking-diary.mp4` | Living With the Vikings as an Arab (long) | Dec 27, 2026 | [YouTube](https://www.youtube.com/watch?v=7yMQ4N3IdBM), [Facebook](https://facebook.com/122094170421604921/posts/1590829822852911) |
 | `viking-bowl.mp4` | 12 Vikings, 1 Washing Bowl | Dec 27, 2026 | [YouTube](https://www.youtube.com/shorts/0FmCoLFsv7k), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724068766010707207), [Instagram](https://www.instagram.com/reel/Dhdr3showt-/), [Facebook](https://facebook.com/reel/1724144039303214) |
+| `potato-thieves.mp4` | How to Make a Country Eat Potatoes | Dec 28, 2026 | [YouTube](https://www.youtube.com/shorts/p_92RV_hT6Q), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724439825876520198), [Instagram](https://www.instagram.com/reel/DhgQvWtBfV0/), [Facebook](https://facebook.com/reel/1486774086938733) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.
