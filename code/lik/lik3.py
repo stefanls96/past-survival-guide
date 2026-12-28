@@ -1,7 +1,7 @@
 """approved 2D look for every costume: same person() call as lik.py, new body, joints, walk and cloth that follows"""
 from telo2 import *
 import telo2 as T2
-GOLD=hx("e0b254")
+GOLD=hx("e0b254");POSLE=[None]
 def sk(t,t0,d=.30,pre=.14,am=.13,over=1.0):
     """0 -> small move back -> 1 with overshoot -> rest. this is what makes a move feel alive"""
     if t<t0-pre:return 0.
@@ -188,6 +188,7 @@ def person(c,pos,s,P,t,F=None,fl=1,walk=0,la=None,ra=None,lh="fist",rh="fist",le
     c.restore();c.save();c.translate(0,br*.5);hat(c,P,a,b,2);c.restore()
     for side,tg in((-1,la),(1,ra)):
         if side in _nap:_ruk(side,tg)
+    if _nap and POSLE[0]:POSLE[0](c,P)                                  # clothes that lie over the root of that sleeve
     if K:obj(c,lambda:E(c,22,224,12,12),GOLD,hx("5a3a10"),L*.8,lambda:soft(c,18,219,6,6,(1,1,.9),.9))
     c.restore();mx.LW=3.4
 lik_person=person

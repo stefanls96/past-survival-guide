@@ -14,7 +14,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 2. The three older draft posts for it were deleted by Stefan.
 3. Do not say that the next videos wait for Buffer.
 4. Test done on Dec 27, 05:17: the app went from 8 to 7 after the Roman toilet post. One post for all four networks counts as ONE. Nothing has to be paid. December has 7 posts left.
-5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is not made yet. The long video (item 7) stays today at 18:00.
+5. NEW ORDER, Stefan, Dec 27: a clip from the long video goes TODAY at 20:30 and everything else moves one day. One short a day at 20:30: bowl clip (item 8) TODAY, warship (item 6) Dec 28, box (item 5) Dec 29, spy (item 4) Dec 30. The short for Dec 31 is item 9 (potato), made on Dec 28, on HOLD until Stefan approves it. The long video (item 7) stays today at 18:00.
 6. DONE by Duet on Dec 27: clip scheduled, warship moved, box and spy scheduled.
 7. DONE: the long video has the final file. Nothing is left to change before Dec 31.
 8. December has 7 posts left: 5 shorts and the long video use 6.
@@ -58,6 +58,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 6 | `island-warship.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 5 | `man-in-a-box.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 9 | `potato-thieves.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD, waiting for Stefan's yes |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -112,6 +113,16 @@ Rules for videos from Jan 7 on:
 - Some parts are boring. Before drawing, mark every stretch of about 20 seconds without a new event, joke or surprise, and cut or change it.
 - The voices of the king and the other characters are bad. Try several voices for each character and send Stefan short samples before the whole recording. If none is good, the narrator says the line.
 - Drawing mistakes: arms on the wrong side of the body, hands visible through papers. Check every shot with a hand target or a held thing at FULL size, at the start, middle and end of the move, not only on small overview sheets.
+
+### How Stefan wants stories from now on (Dec 28)
+
+- Tell it in the PAST tense and name the year in the first sentence.
+- Every sentence must cause the next one ("so", "but", "that's when"). No side jokes, no scene that can be cut without breaking the story.
+- Take topics that already got millions on other channels (his model: Historically, @HeyHistorically) and tell the true story in our own words and drawings. Do not copy or reword their script.
+- One surprise at the end that explains the whole story, then the pause with LIKE, SHARE, FOLLOW, then the loop line.
+- Narrator from now on: voice 1, the built-in Chatterbox voice (MIT licence), with emotion set per line. Code: `code/potato-thieves/tekst.py`, `glas.py`, `vo.py`.
+- A competitor's transcript is free in the browser: open the video, "more", "Show transcript".
+- Clothes cover the top of the sleeves: `okovr` in `code/potato-thieves/stvari.py`. People in the back row keep their hands down, so no hand looks like it belongs to someone else.
 
 ### Learned until Dec 26 (use for reworking items 4-6 and for everything after)
 
@@ -547,6 +558,41 @@ Like, share and subscribe for more.
 - First comment: What do you think is living in that bowl?
 - After it is out on YouTube, Stefan adds the long video by hand as "Related video" in YouTube Studio.
 - Based on Ibn Fadlan's report (the shared bowl). Invented: that the bowl came to him, the eyes. Sources: `draft-long-vikings.md`
+
+---
+
+## 9. How to Make a Country Eat Potatoes
+
+- File: `potato-thieves.mp4` (57.6 s, vertical 1080x1920, 44 MB, seamless loop: do not trim)
+- Status: HOLD. Do not schedule until Stefan approves the video, the title and the description
+- Day: Thursday, December 31, 2026, 20:30
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- Story: single video, no other parts
+- Cover: frame at 2800 ms (the ILLEGAL stamp)
+- Settings per network: see "Every video from now on"
+- Title, proposed, the same on all networks (YouTube adds " #shorts"): How to Make a Country Eat Potatoes
+- Description, the same on all networks:
+
+```
+France banned potatoes. So one man put armed guards around a field of them. 🥔
+
+Would you have stolen one?
+
+Based on a true story.
+
+Like, share and follow for more.
+```
+
+- Hashtags: #history #france #potato #historyfacts
+- First comment: Would you have stolen one?
+- Careful with replies: the ban, the prison and the field are recorded. The trick with the guards is the popular version and some historians think it is a legend. Sources give 1781 or 1787 for the field.
+
+### Sources
+
+- Ban 1748 to 1772, leprosy, pig feed, guards: https://www.connexionfrance.com/article/Mag/French-Facts/France-banned-potatoes-due-to-health-concerns
+- Prison in Prussia, the field at Sablons, doubts about the guards: https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier
+- Overview: https://www.nationalgeographic.com/history/article/potato-history-france-western-europe
+- Guards told to let thieves go: https://www.farmersalmanac.com/parmentier-made-potatoes-popular-28537
 
 ---
 
