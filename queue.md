@@ -55,7 +55,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 3 | `roman-toilet.mp4` | Sat, Dec 26, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | PUBLISHED |
 | 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
-| 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
@@ -482,7 +482,7 @@ Like, share and follow for more.
 ## 6. Is It an Island? Is It a Warship?
 
 - File: `island-warship.mp4` (63.9 s, vertical 1080x1920, 43 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 29, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:45 Belgrade, do not use an older download: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 4000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "Have you ever visited this ship museum?" in the description AND as the first comment, instead of the old one.
+- Status: PUBLISHED on Dec 29, 20:30 on all four networks. Do not touch it
 - Day: Tuesday, December 29, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
@@ -613,5 +613,11 @@ Like, share and follow for more.
 | `viking-diary.mp4` | Living With the Vikings as an Arab (long) | Dec 27, 2026 | [YouTube](https://www.youtube.com/watch?v=7yMQ4N3IdBM), [Facebook](https://facebook.com/122094170421604921/posts/1590829822852911) |
 | `viking-bowl.mp4` | 12 Vikings, 1 Washing Bowl | Dec 27, 2026 | [YouTube](https://www.youtube.com/shorts/0FmCoLFsv7k), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724068766010707207), [Instagram](https://www.instagram.com/reel/Dhdr3showt-/), [Facebook](https://facebook.com/reel/1724144039303214) |
 | `potato-thieves.mp4` | How to Make a Country Eat Potatoes | Dec 28, 2026 | [YouTube](https://www.youtube.com/shorts/p_92RV_hT6Q), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724439825876520198), [Instagram](https://www.instagram.com/reel/DhgQvWtBfV0/), [Facebook](https://facebook.com/reel/1486774086938733) |
+| `island-warship.mp4` | Is It an Island? Is It a Warship? | Dec 29, 2026 | [YouTube](https://www.youtube.com/shorts/X-jQgLdcB5E), [TikTok](https://www.tiktok.com/@pastsurvivalguide/video/7724810946106920199), [Instagram](https://www.instagram.com/reel/Dhi1fIyA8Cx/), [Facebook](https://facebook.com/reel/1702749294852522) |
 
 `medieval-winter-night-youtube.mp4` is a joined version of both parts. It was not published and is not in the queue.
+
+## Numbers, Dec 30, 01:10 Belgrade
+
+Views YouTube / Instagram / TikTok / Facebook: inn 1257 / 1379 / 763 / 373; Christmas 1134 / 442 / 820 / 137; Roman toilet 1213 / 1724 / 225 / 331; viking bowl 1305 / 1470 / 228 / 206; potato 1194 / 1317 / 221 / 780; warship after 4.5 hours 193 / 171 / 133 / no data yet. Long video 17 on YouTube.
+Still watching on TikTok after 3 seconds: inn 55%, Christmas 44%, Roman 48%, bowl 43%, potato 40%, warship 29%. 76 to 96% of the TikTok viewers are in Serbia. Followers: YouTube 6, Instagram 5, TikTok 3.
