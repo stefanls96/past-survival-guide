@@ -69,6 +69,13 @@ The box post (item 5) went out on Instagram, TikTok and Facebook. YouTube failed
 - The spy (item 4, Dec 31, 20:30) will probably fail on YouTube too. If Stefan uploads it to YouTube himself, take YouTube out of the Metricool post first, so it cannot go out twice.
 - January: 4 YouTube videos a month are not enough. Agree with Stefan how YouTube gets its videos.
 
+### Script rules, agreed with Stefan on Dec 31, 2026
+
+- The first sentence is short and says something odd right away, like "In 1748, France made potatoes illegal." A year at the start is fine, Stefan likes it.
+- The oddest picture is on screen from the first second.
+- Scenes connect with "but" or "so", never with "and then".
+- Pick stories like the potato one: one person, one problem, a clever trick.
+
 ## Weekly plan (agreed Dec 24, 2026)
 
 Only items in the table above are ready to post. This is the plan for what comes next.
