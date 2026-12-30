@@ -59,7 +59,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD until Stefan has watched it and says yes |
+| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -620,9 +620,10 @@ Like, share and follow for more.
 ## 10. The King Who Ate Poison Every Day
 
 - File: `poison-king.mp4` (51.2 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: HOLD. The video is finished, Stefan approved the text, but he has not watched the video yet. When he says yes, show him the schedule, then schedule it
+- Status: READY. Stefan watched the video and likes it (Dec 31, 2026). Show him the schedule, then schedule it. Do not change the video or its opening
 - Day: Friday, January 1, 2027, 20:30 (proposal)
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- YouTube: Metricool allowed only 4 YouTube videos a month on the free plan in December. After the post goes out, check that YouTube really got it and tell Stefan. He does not want to upload by hand
 - Check first: Metricool showed 3 posts left for December. Look whether a post for Jan 1 that is scheduled in December counts for December or for January, and tell Stefan
 - Story: single video, no other parts
 - Cover: frame at 2850 ms (POISONED!)
