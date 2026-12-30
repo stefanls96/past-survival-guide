@@ -23,7 +23,7 @@ This replaces everything older, including "items 4-6 go through Buffer".
 **Every video from now on**
 
 1. Use Metricool, not Buffer. The free plan is enough: 20 posts per calendar month, one per video.
-2. Make ONE post with all networks of that item selected, never one post per network.
+2. Make ONE post with all networks of that item selected, never one post per network. ALWAYS add YouTube FIRST, then the other networks, in the same post. Never leave YouTube for last (Stefan, Dec 31, 2026).
 3. The description, hashtags and first comment are the same on all networks.
 4. Set per network inside that one post:
    - YouTube: type Short (or video for a long one), title, public, category Education, not made for kids.
@@ -59,7 +59,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | READY |
+| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | READY |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
