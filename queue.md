@@ -57,16 +57,16 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
 | 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | READY |
+| 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | SCHEDULED |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
 The box post (item 5) went out on Instagram, TikTok and Facebook. YouTube failed with: "Due to high demand, Metricool Free accounts can temporarily publish 4 YouTube videos a month."
 
 - Item 5 is now live on YouTube too, uploaded outside Metricool: https://www.youtube.com/shorts/H2nzxc_EXZE . Metricool still shows the error; do not retry it, or it goes out twice. The other networks: https://www.instagram.com/reel/DhlaOvhh9s1/ , https://www.tiktok.com/@pastsurvivalguide/video/7725182216959036680 , https://facebook.com/reel/1208159501662935
-- The spy (item 4, Dec 31, 20:30) will probably fail on YouTube too. If Stefan uploads it to YouTube himself, take YouTube out of the Metricool post first, so it cannot go out twice.
+- Item 10 on Dec 31 may fail on YouTube for the same reason. The spy (item 4) is now on Jan 1.
 - January: 4 YouTube videos a month are not enough. Agree with Stefan how YouTube gets its videos.
 
 ### Script rules, agreed with Stefan on Dec 31, 2026
@@ -426,8 +426,8 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (64.3 s, vertical 1080x1920, 38 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Dec 31, 20:30 (if the post is still on the old date, move it). FINAL FILE READY since Dec 28, 19:30 Belgrade: new narrator, LIKE SHARE FOLLOW at the end. Duet: download the file again and, in the existing post, replace the video, set the cover to 1000 ms and change the last line of the description to "Like, share and follow for more." The title stays. No second post. NEW QUESTION since Dec 28, 21:05: "How do you think he pulled this off?" in the description AND as the first comment, instead of the old one.
-- Day: Thursday, December 31, 2026, 20:30
+- Status: SCHEDULED in Metricool for Fri, Jan 1, 2027, 20:30. Moved there on Dec 31 at Stefan's request (done by Claude chat). Do not schedule it again
+- Day: Friday, January 1, 2027, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
 - Cover: frame at 1000 ms
@@ -620,11 +620,11 @@ Like, share and follow for more.
 ## 10. The King Who Ate Poison Every Day
 
 - File: `poison-king.mp4` (51.2 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: READY. Stefan watched the video and likes it (Dec 31, 2026). Show him the schedule, then schedule it. Do not change the video or its opening
-- Day: Friday, January 1, 2027, 20:30 (proposal)
+- Status: SCHEDULED in Metricool for Thu, Dec 31, 2026, 20:30, all four networks in one post (done by Claude chat at Stefan's request). Do not schedule it again. Do not change the video or its opening
+- Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - YouTube: Metricool allowed only 4 YouTube videos a month on the free plan in December. After the post goes out, check that YouTube really got it and tell Stefan. He does not want to upload by hand
-- Check first: Metricool showed 3 posts left for December. Look whether a post for Jan 1 that is scheduled in December counts for December or for January, and tell Stefan
+- The December limit of 4 YouTube videos is probably used up, so YouTube may fail for this one
 - Story: single video, no other parts
 - Cover: frame at 2850 ms (POISONED!)
 - Settings per network: see "Every video from now on"
