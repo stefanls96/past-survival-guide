@@ -56,10 +56,18 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 7 | `viking-diary.mp4` | Sun, Dec 27, 2026, 18:00 | YouTube, Facebook | long video, 10:06 | PUBLISHED |
 | 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
 | 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED on Instagram, TikTok, Facebook. YouTube FAILED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD until Stefan has watched it and says yes |
+
+### YouTube limit in Metricool, seen on Dec 30, 22:15
+
+The box post (item 5) went out on Instagram, TikTok and Facebook. YouTube failed with: "Due to high demand, Metricool Free accounts can temporarily publish 4 YouTube videos a month."
+
+- Item 5 is missing on YouTube only. Do not repost it on the other networks: https://www.instagram.com/reel/DhlaOvhh9s1/ , https://www.tiktok.com/@pastsurvivalguide/video/7725182216959036680 , https://facebook.com/reel/1208159501662935
+- The spy (item 4, Dec 31, 20:30) will probably fail on YouTube too. If Stefan uploads it to YouTube himself, take YouTube out of the Metricool post first, so it cannot go out twice.
+- January: 4 YouTube videos a month are not enough. Agree with Stefan how YouTube gets its videos.
 
 ## Weekly plan (agreed Dec 24, 2026)
 
