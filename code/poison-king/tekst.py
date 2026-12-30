@@ -1,0 +1,17 @@
+# (text, how it is spelled for the voice, emotion, silence after). No extra commas, dots or ! for the voice: it chops the sentence there.
+T=[('In 120 BC, a king was poisoned at his own dinner party.','In one twenty B C, a king was poisoned at his own dinner party.',0.65,0.30),
+('His son was only a boy, but he had a good idea who did it. His mother.','His son was only a boy, but he had a good idea who did it. His mother.',0.7,0.38),
+('And now she was in charge of his dinner.','And now she was in charge of his dinner.',0.7,0.38),
+('So he ran away and hid in the mountains.','So he ran away and hid in the mountains.',0.65,0.30),
+('But he knew that one day, he would have to go home and eat.','But he knew that one day, he would have to go home and eat.',0.65,0.36),
+('So every morning, he swallowed a tiny bit of poison. Just enough to feel sick.','So every morning, he swallowed a tiny bit of poison. Just enough to feel sick.',0.7,0.30),
+('The next day, a little more.','The next day, a little more.',0.7,0.34),
+('And after years of this, his body got used to it.','And after years of this, his body got used to it.',0.65,0.36),
+('So he went home, locked up his mother, and took the throne.','So he went home, locked up his mother, and took the throne.',0.7,0.36),
+('To scare his enemies, he drank poison in front of all his guests. And finished his dinner.','To scare his enemies, he drank poison in front of all his guests. And finished his dinner.',0.75,0.42),
+('After that, nobody even tried.','After that, nobody even tried.',0.7,0.34),
+('For fifty years, he was the safest man at any table.','For fifty years, he was the safest man at any table.',0.7,0.38),
+('Until his own son wanted the throne.','Until his own son wanted the throne.',0.7,0.34),
+('And his son knew that poison was useless.','And his son knew that poison was useless.',0.7,0.40),
+('So he brought an army.','So he brought an army.',0.75,2.3),
+('And all that because','And all that because... In one twenty B C, a king was poisoned at his own dinner party.',0.65,0)]

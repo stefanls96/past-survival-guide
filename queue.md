@@ -59,6 +59,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 4 | `fake-spies.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
+| 10 | `poison-king.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | HOLD until Stefan has watched it and says yes |
 
 ## Weekly plan (agreed Dec 24, 2026)
 
@@ -598,6 +599,41 @@ Like, share and follow for more.
 - Prison in Prussia, the field at Sablons, doubts about the guards: https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier
 - Overview: https://www.nationalgeographic.com/history/article/potato-history-france-western-europe
 - Guards told to let thieves go: https://www.farmersalmanac.com/parmentier-made-potatoes-popular-28537
+
+---
+
+## 10. The King Who Ate Poison Every Day
+
+- File: `poison-king.mp4` (51.2 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
+- Status: HOLD. The video is finished, Stefan approved the text, but he has not watched the video yet. When he says yes, show him the schedule, then schedule it
+- Day: Friday, January 1, 2027, 20:30 (proposal)
+- Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
+- Check first: Metricool showed 3 posts left for December. Look whether a post for Jan 1 that is scheduled in December counts for December or for January, and tell Stefan
+- Story: single video, no other parts
+- Cover: frame at 2850 ms (POISONED!)
+- Settings per network: see "Every video from now on"
+- Title, the same on all networks (YouTube adds " #shorts"): The King Who Ate Poison Every Day
+- Description, the same on all networks:
+
+```
+His father was poisoned at dinner. So he ate a little poison every day, until poison stopped working on him. 👑
+
+Do you trust your family's cooking?
+
+Based on a true story.
+
+Like, share and follow for more.
+```
+
+- Hashtags: #history #poison #ancienthistory #historyfacts
+- First comment: Do you trust your family's cooking?
+- Careful with replies: the king is Mithridates VI of Pontus. His father was poisoned at a banquet around 120 BC. Who did it is not known; his mother is only the suspect. The daily doses and the years in the mountains come from ancient writers. Drinking poison in front of guests is probably a legend. His real end was darker and is left out on purpose. If somebody asks whether this works: no, do not try it.
+
+### Sources
+
+- Life, father, mother, son Pharnaces: https://en.wikipedia.org/wiki/Mithridates_VI_Eupator
+- Overview: https://www.worldhistory.org/Mithridates_VI/
+- Poison and antidotes: https://www.worldhistory.org/article/906/
 
 ---
 

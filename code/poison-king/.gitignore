@@ -1,0 +1,8 @@
+takes/
+*.npy
+*.wav
+*.mp4
+*.jpg
+ev.json
+__pycache__/
+!glas_ref.wav
