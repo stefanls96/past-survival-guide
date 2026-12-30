@@ -621,3 +621,5 @@ Like, share and follow for more.
 
 Views YouTube / Instagram / TikTok / Facebook: inn 1257 / 1379 / 763 / 373; Christmas 1134 / 442 / 820 / 137; Roman toilet 1213 / 1724 / 225 / 331; viking bowl 1305 / 1470 / 228 / 206; potato 1194 / 1317 / 221 / 780; warship after 4.5 hours 193 / 171 / 133 / no data yet. Long video 17 on YouTube.
 Still watching on TikTok after 3 seconds: inn 55%, Christmas 44%, Roman 48%, bowl 43%, potato 40%, warship 29%. 76 to 96% of the TikTok viewers are in Serbia. Followers: YouTube 6, Instagram 5, TikTok 3.
+
+Correction, 01:13, from Stefan's own screens (the Facebook numbers above were late): Facebook potato 2828, warship 1091 after under 5 hours, inn 429, Roman toilet 392, 2 AM 238, first video 238, long video 227, viking bowl 221, Christmas 152. YouTube, Instagram and TikTok match.
