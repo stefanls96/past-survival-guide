@@ -675,3 +675,8 @@ Views YouTube / Instagram / TikTok / Facebook: inn 1257 / 1379 / 763 / 373; Chri
 Still watching on TikTok after 3 seconds: inn 55%, Christmas 44%, Roman 48%, bowl 43%, potato 40%, warship 29%. 76 to 96% of the TikTok viewers are in Serbia. Followers: YouTube 6, Instagram 5, TikTok 3.
 
 Correction, 01:13, from Stefan's own screens (the Facebook numbers above were late): Facebook potato 2828, warship 1091 after under 5 hours, inn 429, Roman toilet 392, 2 AM 238, first video 238, long video 227, viking bowl 221, Christmas 152. YouTube, Instagram and TikTok match.
+
+## Numbers, Dec 31, 09:05 Belgrade (Stefan's screens)
+
+Views Facebook / Instagram / YouTube / TikTok: man in a box 5679 / 1245 / 200 / 220 (about 12.5 hours; YouTube about 2 hours less); warship 2489 / 177 / 313 / 188; potato 2843 / 1317 / 1196 / 221; viking bowl 221 / 1470 / 1314 / 228; Roman toilet 392 / 1724 / 1213 / 1071; Christmas 152 / 442 / 1134 / 820; inn 429 / 1379 / 1256 / 763; 2 AM 238 / 1690 / 801 / 3; first video 238 / 491 / 41 / 3. Long video 227 on Facebook, 31 on YouTube.
+Man in a box: Instagram average watch 28.6 s and 29 likes, TikTok 48% still watching after 3 seconds, 9.5% to the end.
