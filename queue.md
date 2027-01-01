@@ -57,7 +57,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 8 | `viking-bowl.mp4` | Sun, Dec 27, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | clip from the long video | PUBLISHED |
 | 6 | `island-warship.mp4` | Tue, Dec 29, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED on Instagram, TikTok, Facebook. YouTube FAILED (December limit) |
 
@@ -426,7 +426,7 @@ Sponge or broken pot: what would you choose?
 ## 4. One Man Fooled Hitler With 27 Fake Agents
 
 - File: `fake-spies.mp4` (64.3 s, vertical 1080x1920, 38 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Fri, Jan 1, 2027, 20:30. Moved there on Dec 31 at Stefan's request (done by Claude chat). Do not schedule it again
+- Status: PUBLISHED on Jan 1, 2027, 20:30 on all four networks: https://www.youtube.com/shorts/lWtp6VflBqY , https://www.instagram.com/reel/DhqjycFoDCw/ , https://www.tiktok.com/@pastsurvivalguide/video/7725924152000251925 , https://facebook.com/reel/1480243167474279 . YouTube worked again in Metricool, so the limit of 4 a month counts from Jan 1; 1 of 4 is used
 - Day: Friday, January 1, 2027, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - Story: single video, no other parts
