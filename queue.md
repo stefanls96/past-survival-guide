@@ -59,7 +59,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | SCHEDULED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | SCHEDULED |
+| 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED on Instagram, TikTok, Facebook. YouTube FAILED (December limit) |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -620,7 +620,7 @@ Like, share and follow for more.
 ## 10. The King Who Ate Poison Every Day
 
 - File: `poison-king.mp4` (51.2 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: SCHEDULED in Metricool for Thu, Dec 31, 2026, 20:30, all four networks in one post (done by Claude chat at Stefan's request). Do not schedule it again. Do not change the video or its opening
+- Status: PUBLISHED on Dec 31, 20:30 on Instagram (https://www.instagram.com/reel/Dhn-_AEN6Rc/), TikTok (https://www.tiktok.com/@pastsurvivalguide/video/7725553044263275783) and Facebook (https://facebook.com/reel/1543450047703107). YouTube FAILED because of the December limit. Still missing on YouTube only; ask Stefan before posting it there. Do not repost it on the other networks
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - YouTube: Metricool allowed only 4 YouTube videos a month on the free plan in December. After the post goes out, check that YouTube really got it and tell Stefan. He does not want to upload by hand
@@ -680,3 +680,7 @@ Correction, 01:13, from Stefan's own screens (the Facebook numbers above were la
 
 Views Facebook / Instagram / YouTube / TikTok: man in a box 5679 / 1245 / 200 / 220 (about 12.5 hours; YouTube about 2 hours less); warship 2489 / 177 / 313 / 188; potato 2843 / 1317 / 1196 / 221; viking bowl 221 / 1470 / 1314 / 228; Roman toilet 392 / 1724 / 1213 / 1071; Christmas 152 / 442 / 1134 / 820; inn 429 / 1379 / 1256 / 763; 2 AM 238 / 1690 / 801 / 3; first video 238 / 491 / 41 / 3. Long video 227 on Facebook, 31 on YouTube.
 Man in a box: Instagram average watch 28.6 s and 29 likes, TikTok 48% still watching after 3 seconds, 9.5% to the end.
+
+## Numbers, Jan 1, 2027, 04:50 Belgrade
+
+Poison king after about 8 hours: Facebook 5529 (23 likes, 21 s average), Instagram 221 (19 s), TikTok 228 (10.5 s, 9% to the end), not on YouTube. Man in a box: Instagram 1253, YouTube 273, TikTok 222. Warship: YouTube 340. YouTube still 6 subscribers.
