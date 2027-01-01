@@ -59,7 +59,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 5 | `man-in-a-box.mp4` | Wed, Dec 30, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED on Instagram, TikTok, Facebook. YouTube FAILED (December limit) |
+| 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -620,7 +620,7 @@ Like, share and follow for more.
 ## 10. The King Who Ate Poison Every Day
 
 - File: `poison-king.mp4` (51.2 s, vertical 1080x1920, 36 MB, seamless loop: do not trim)
-- Status: PUBLISHED on Dec 31, 20:30 on Instagram (https://www.instagram.com/reel/Dhn-_AEN6Rc/), TikTok (https://www.tiktok.com/@pastsurvivalguide/video/7725553044263275783) and Facebook (https://facebook.com/reel/1543450047703107). YouTube FAILED because of the December limit. Still missing on YouTube only; ask Stefan before posting it there. Do not repost it on the other networks
+- Status: PUBLISHED on Dec 31, 20:30 on Instagram (https://www.instagram.com/reel/Dhn-_AEN6Rc/), TikTok (https://www.tiktok.com/@pastsurvivalguide/video/7725553044263275783) and Facebook (https://facebook.com/reel/1543450047703107). YouTube failed in Metricool, so Stefan uploaded it himself on Jan 1, about 21:00, with his own title "The King Who Poisoned Himself #shorts": https://www.youtube.com/shorts/6vXbPtIBrCo . Do not retry it in Metricool and do not repost it anywhere
 - Day: Thursday, December 31, 2026, 20:30
 - Networks: YouTube, Instagram, TikTok, Facebook, in ONE Metricool post
 - YouTube: Metricool allowed only 4 YouTube videos a month on the free plan in December. After the post goes out, check that YouTube really got it and tell Stefan. He does not want to upload by hand
