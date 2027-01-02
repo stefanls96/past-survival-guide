@@ -61,6 +61,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 11 | `dancing-plague.mp4` | Sat, Jan 2, 2027, 18:00 | YouTube FIRST, then Facebook | long video, 8:23 | READY |
+| 12 | `dancing-foot.mp4` | Sat, Jan 2, 2027, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | clip from the long video | HOLD, Stefan has to watch it first |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -657,7 +658,7 @@ Like, share and follow for more.
 ## 11. LONG VIDEO: the dancing plague of 1518
 
 - File: `dancing-plague.mp4` (8:23, HORIZONTAL 1920x1080, 94783307 bytes)
-- Status: READY. Stefan watched and approved the video on Jan 2. Same evening plan as for the Vikings: the long video at 18:00, a vertical clip from it at 20:30 (the clip is being made, item 12 will follow)
+- Status: READY. Stefan watched and approved the video on Jan 2. Same evening plan as for the Vikings: the long video at 18:00, a vertical clip from it at 20:30 (item 12)
 - Day: Saturday, January 2, 2027, 18:00
 - Networks: YouTube FIRST, then Facebook, in ONE Metricool post. This uses one of the 3 YouTube places left for January
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
@@ -699,6 +700,32 @@ Like, share and subscribe for more.
 
 True: the start on July 14, more than thirty dancers within days, up to 400, hot blood as the diagnosis, guild halls, stages, musicians and strong men, the ban until September with violins at weddings, the three-day ride to Saverne, red shoes with crosses and holy water. Later chronicles tell of the name Troffea, the stages and up to 15 deaths a day; the records of the city name no deaths.
 Invented: Hans, his wife, Otto, the soup, the rain, the inn, the last scene.
+
+---
+
+## 12. CLIP: your foot won't stop dancing
+
+- File: `dancing-foot.mp4` (44.8 s, vertical 1080x1920, 31220959 bytes, seamless loop: do not trim)
+- Status: HOLD until Stefan has watched it
+- Day: Saturday, January 2, 2027, 20:30, after the long video (item 11, 18:00)
+- Networks: YouTube FIRST, then Instagram, TikTok, Facebook, in ONE Metricool post. With item 11 it uses 2 of the 3 YouTube places left for January
+- Cover: frame at 3600 ms ("DAY 4")
+- Settings per network: see "Every video from now on"
+- Title, the same on all networks (YouTube adds " #shorts"): Your Foot Won't Stop Dancing
+- Description, the same on all networks:
+
+```
+Your neighbor has been dancing for four days. Now your foot is tapping. 👞
+
+The whole story is on our YouTube channel: It's 1518, and You Can't Escape the Dancing Plague
+
+Like, share and follow for more.
+```
+
+- Hashtags: #history #medieval #dancingplague #historyfacts
+- First comment: Would you climb on the stage or run?
+- After both are out on YouTube, Stefan adds the long video by hand as "Related video" in YouTube Studio.
+- Facts and sources: item 11
 
 ---
 
