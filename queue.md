@@ -60,6 +60,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED |
+| 11 | `dancing-plague.mp4` | Sat, Jan 2, 2027, 20:30 | YouTube FIRST, then Facebook | long video, 8:23 | HOLD, Stefan has to watch it first |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -650,6 +651,54 @@ Like, share and follow for more.
 - Life, father, mother, son Pharnaces: https://en.wikipedia.org/wiki/Mithridates_VI_Eupator
 - Overview: https://www.worldhistory.org/Mithridates_VI/
 - Poison and antidotes: https://www.worldhistory.org/article/906/
+
+---
+
+## 11. LONG VIDEO: the dancing plague of 1518
+
+- File: `dancing-plague.mp4` (8:23, HORIZONTAL 1920x1080, 94783307 bytes)
+- Status: HOLD until Stefan has watched the video and approved it
+- Day he wants: Saturday, January 2, 2027, 20:30
+- Networks: YouTube FIRST, then Facebook, in ONE Metricool post. This uses one of the 3 YouTube places left for January
+- Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
+- Thumbnail: `dancing-plague-thumbnail.jpg` (1280x720)
+- Title, chosen by Stefan: It's 1518, and You Can't Escape the Dancing Plague
+- Description:
+
+```
+Your neighbor has been dancing for four days. There is no music. And now your foot is tapping. 👞
+
+0:00 The neighbor
+0:46 The doctors have an idea
+1:29 It happened before
+2:10 A stage and a band
+2:57 Your foot
+3:35 On the stage
+4:44 Four hundred dancers
+5:16 The brilliant plan
+6:01 The wagon
+6:35 The red shoes
+7:13 Why did it happen?
+8:00 Home
+
+Based on a true story: the dancing plague of Strasbourg, 1518. Hans, his wife and Otto are invented, and so are the jokes. How many people died is still disputed.
+
+Like, share and subscribe for more.
+```
+
+- Hashtags: #history #medieval #dancingplague
+- First comment: Be honest: did your foot move?
+
+### Sources
+
+- https://en.wikipedia.org/wiki/Dancing_plague_of_1518
+- https://en.wikipedia.org/wiki/Dancing_mania (bridge over the Meuse in 1278, monk of Schaffhausen in 1428)
+- https://publicdomainreview.org/essay/the-dancing-plague-of-1518/ (Paracelsus, hot blood, stages, wagon, red shoes)
+- https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania
+- https://strasbourgwalk.com/strasbourg-dancing-plague/
+
+True: the start on July 14, more than thirty dancers within days, up to 400, hot blood as the diagnosis, guild halls, stages, musicians and strong men, the ban until September with violins at weddings, the three-day ride to Saverne, red shoes with crosses and holy water. Later chronicles tell of the name Troffea, the stages and up to 15 deaths a day; the records of the city name no deaths.
+Invented: Hans, his wife, Otto, the soup, the rain, the inn, the last scene.
 
 ---
 
