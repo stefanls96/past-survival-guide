@@ -60,7 +60,7 @@ On Dec 28 after 20:30, when the Roman video is 48 hours old, write down for ever
 | 4 | `fake-spies.mp4` | Fri, Jan 1, 2027, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 9 | `potato-thieves.mp4` | Mon, Dec 28, 2026, 20:30 | YouTube, Instagram, TikTok, Facebook | single video | PUBLISHED |
 | 10 | `poison-king.mp4` | Thu, Dec 31, 2026, 20:30 | YouTube FIRST, then Instagram, TikTok, Facebook | single video | PUBLISHED |
-| 11 | `dancing-plague.mp4` | Sat, Jan 2, 2027, 20:30 | YouTube FIRST, then Facebook | long video, 8:23 | HOLD, Stefan has to watch it first |
+| 11 | `dancing-plague.mp4` | Sat, Jan 2, 2027, 18:00 | YouTube FIRST, then Facebook | long video, 8:23 | READY |
 
 ### YouTube limit in Metricool, seen on Dec 30, 22:15
 
@@ -657,8 +657,8 @@ Like, share and follow for more.
 ## 11. LONG VIDEO: the dancing plague of 1518
 
 - File: `dancing-plague.mp4` (8:23, HORIZONTAL 1920x1080, 94783307 bytes)
-- Status: HOLD until Stefan has watched the video and approved it
-- Day he wants: Saturday, January 2, 2027, 20:30
+- Status: READY. Stefan watched and approved the video on Jan 2. Same evening plan as for the Vikings: the long video at 18:00, a vertical clip from it at 20:30 (the clip is being made, item 12 will follow)
+- Day: Saturday, January 2, 2027, 18:00
 - Networks: YouTube FIRST, then Facebook, in ONE Metricool post. This uses one of the 3 YouTube places left for January
 - Type: normal video, NOT a Short, public, category Education, not made for kids. No "#shorts" in the title
 - Thumbnail: `dancing-plague-thumbnail.jpg` (1280x720)
