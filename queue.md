@@ -687,7 +687,7 @@ Like, share and subscribe for more.
 ```
 
 - Hashtags: #history #medieval #dancingplague
-- First comment: Be honest: did your foot move?
+- First comment: What song would you dance to for four days?
 
 ### Sources
 
